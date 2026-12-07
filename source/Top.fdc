@@ -1,0 +1,388 @@
+create_clock -name {clk} [get_ports {clk}] -period {20.000} -waveform {0.000 10.000}
+
+define_attribute {p:clk} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:clk} {PAP_IO_LOC} {H18}
+define_attribute {p:clk} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:clk} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:clk} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_clk} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:ad_clk} {PAP_IO_LOC} {R10}
+define_attribute {p:ad_clk} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_clk} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_clk} {PAP_IO_DRIVE} {8}
+define_attribute {p:ad_clk} {PAP_IO_NONE} {TRUE}
+define_attribute {p:ad_clk} {PAP_IO_SLEW} {SLOW}
+
+define_attribute {p:ad_otr} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_otr} {PAP_IO_LOC} {V10}
+define_attribute {p:ad_otr} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_otr} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_otr} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[0]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[0]} {PAP_IO_LOC} {T13}
+define_attribute {p:ad_data[0]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[0]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[0]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[1]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[1]} {PAP_IO_LOC} {U13}
+define_attribute {p:ad_data[1]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[1]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[1]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[2]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[2]} {PAP_IO_LOC} {V13}
+define_attribute {p:ad_data[2]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[2]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[2]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[3]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[3]} {PAP_IO_LOC} {U12}
+define_attribute {p:ad_data[3]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[3]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[3]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[4]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[4]} {PAP_IO_LOC} {V12}
+define_attribute {p:ad_data[4]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[4]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[4]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[5]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[5]} {PAP_IO_LOC} {R11}
+define_attribute {p:ad_data[5]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[5]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[5]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[6]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[6]} {PAP_IO_LOC} {T11}
+define_attribute {p:ad_data[6]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[6]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[6]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[7]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[7]} {PAP_IO_LOC} {U11}
+define_attribute {p:ad_data[7]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[7]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[7]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[8]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[8]} {PAP_IO_LOC} {V11}
+define_attribute {p:ad_data[8]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[8]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[8]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:ad_data[9]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:ad_data[9]} {PAP_IO_LOC} {U10}
+define_attribute {p:ad_data[9]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:ad_data[9]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:ad_data[9]} {PAP_IO_NONE} {TRUE}
+
+
+
+define_attribute {p:uart_tx} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:uart_tx} {PAP_IO_LOC} {F11}
+define_attribute {p:uart_tx} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:uart_tx} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:uart_tx} {PAP_IO_DRIVE} {4}
+define_attribute {p:uart_tx} {PAP_IO_NONE} {TRUE}
+define_attribute {p:uart_tx} {PAP_IO_SLEW} {SLOW}
+
+define_attribute {p:uart_rx} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:uart_rx} {PAP_IO_LOC} {G11}
+define_attribute {p:uart_rx} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:uart_rx} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:uart_rx} {PAP_IO_NONE} {TRUE}
+
+
+
+define_attribute {p:seg_sel[3]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_sel[3]} {PAP_IO_LOC} {N16}
+define_attribute {p:seg_sel[3]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_sel[3]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_sel[3]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_sel[3]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_sel[3]} {PAP_IO_SLEW} {SLOW}
+
+define_attribute {p:seg_sel[2]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_sel[2]} {PAP_IO_LOC} {L13}
+define_attribute {p:seg_sel[2]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_sel[2]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_sel[2]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_sel[2]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_sel[2]} {PAP_IO_SLEW} {SLOW}
+
+define_attribute {p:seg_sel[1]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_sel[1]} {PAP_IO_LOC} {J17}
+define_attribute {p:seg_sel[1]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_sel[1]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_sel[1]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_sel[1]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_sel[1]} {PAP_IO_SLEW} {SLOW}
+
+define_attribute {p:seg_sel[0]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_sel[0]} {PAP_IO_LOC} {H17}
+define_attribute {p:seg_sel[0]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_sel[0]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_sel[0]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_sel[0]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_sel[0]} {PAP_IO_SLEW} {SLOW}
+
+# a
+define_attribute {p:seg_data[0]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[0]} {PAP_IO_LOC} {J14}
+define_attribute {p:seg_data[0]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[0]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[0]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[0]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[0]} {PAP_IO_SLEW} {SLOW}
+# b
+define_attribute {p:seg_data[1]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[1]} {PAP_IO_LOC} {H13}
+define_attribute {p:seg_data[1]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[1]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[1]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[1]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[1]} {PAP_IO_SLEW} {SLOW}
+# c
+define_attribute {p:seg_data[2]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[2]} {PAP_IO_LOC} {J15}
+define_attribute {p:seg_data[2]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[2]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[2]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[2]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[2]} {PAP_IO_SLEW} {SLOW}
+# d
+define_attribute {p:seg_data[3]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[3]} {PAP_IO_LOC} {L12}
+define_attribute {p:seg_data[3]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[3]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[3]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[3]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[3]} {PAP_IO_SLEW} {SLOW}
+# e
+define_attribute {p:seg_data[4]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[4]} {PAP_IO_LOC} {L16}
+define_attribute {p:seg_data[4]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[4]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[4]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[4]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[4]} {PAP_IO_SLEW} {SLOW}
+#f
+define_attribute {p:seg_data[5]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[5]} {PAP_IO_LOC} {M14}
+define_attribute {p:seg_data[5]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[5]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[5]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[5]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[5]} {PAP_IO_SLEW} {SLOW}
+#g
+define_attribute {p:seg_data[6]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[6]} {PAP_IO_LOC} {H14}
+define_attribute {p:seg_data[6]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[6]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[6]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[6]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[6]} {PAP_IO_SLEW} {SLOW}
+#dp
+define_attribute {p:seg_data[7]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:seg_data[7]} {PAP_IO_LOC} {M16}
+define_attribute {p:seg_data[7]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:seg_data[7]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:seg_data[7]} {PAP_IO_DRIVE} {4}
+define_attribute {p:seg_data[7]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:seg_data[7]} {PAP_IO_SLEW} {SLOW}
+
+
+
+
+define_attribute {p:rstn} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:rstn} {PAP_IO_LOC} {F3}
+define_attribute {p:rstn} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:rstn} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:rstn} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[0]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[0]} {PAP_IO_LOC} {J5}
+define_attribute {p:sw[0]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[0]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[0]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[1]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[1]} {PAP_IO_LOC} {H2}
+define_attribute {p:sw[1]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[1]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[1]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[2]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[2]} {PAP_IO_LOC} {J6}
+define_attribute {p:sw[2]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[2]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[2]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[3]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[3]} {PAP_IO_LOC} {H6}
+define_attribute {p:sw[3]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[3]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[3]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[4]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[4]} {PAP_IO_LOC} {G2}
+define_attribute {p:sw[4]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[4]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[4]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[5]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[5]} {PAP_IO_LOC} {G5}
+define_attribute {p:sw[5]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[5]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[5]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[6]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[6]} {PAP_IO_LOC} {F2}
+define_attribute {p:sw[6]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[6]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[6]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:sw[7]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:sw[7]} {PAP_IO_LOC} {G6}
+define_attribute {p:sw[7]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:sw[7]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:sw[7]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:keys[6]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:keys[6]} {PAP_IO_LOC} {G1}
+define_attribute {p:keys[6]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:keys[6]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:keys[6]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:keys[5]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:keys[5]} {PAP_IO_LOC} {G3}
+define_attribute {p:keys[5]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:keys[5]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:keys[5]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:keys[4]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:keys[4]} {PAP_IO_LOC} {H5}
+define_attribute {p:keys[4]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:keys[4]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:keys[4]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:keys[3]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:keys[3]} {PAP_IO_LOC} {F1}
+define_attribute {p:keys[3]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:keys[3]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:keys[3]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:keys[2]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:keys[2]} {PAP_IO_LOC} {H3}
+define_attribute {p:keys[2]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:keys[2]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:keys[2]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:keys[1]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:keys[1]} {PAP_IO_LOC} {H1}
+define_attribute {p:keys[1]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:keys[1]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:keys[1]} {PAP_IO_NONE} {TRUE}
+
+define_attribute {p:keys[0]} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:keys[0]} {PAP_IO_LOC} {J3}
+define_attribute {p:keys[0]} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:keys[0]} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:keys[0]} {PAP_IO_NONE} {TRUE}
+
+
+define_attribute {p:led[7]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[7]} {PAP_IO_LOC} {A8}
+define_attribute {p:led[7]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[7]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[7]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[7]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[7]} {PAP_IO_SLEW} {SLOW}
+define_attribute {p:led[6]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[6]} {PAP_IO_LOC} {C8}
+define_attribute {p:led[6]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[6]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[6]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[6]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[6]} {PAP_IO_SLEW} {SLOW}
+define_attribute {p:led[5]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[5]} {PAP_IO_LOC} {D8}
+define_attribute {p:led[5]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[5]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[5]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[5]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[5]} {PAP_IO_SLEW} {SLOW}
+define_attribute {p:led[4]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[4]} {PAP_IO_LOC} {E8}
+define_attribute {p:led[4]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[4]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[4]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[4]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[4]} {PAP_IO_SLEW} {SLOW}
+define_attribute {p:led[3]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[3]} {PAP_IO_LOC} {F8}
+define_attribute {p:led[3]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[3]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[3]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[3]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[3]} {PAP_IO_SLEW} {SLOW}
+define_attribute {p:led[2]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[2]} {PAP_IO_LOC} {F7}
+define_attribute {p:led[2]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[2]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[2]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[2]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[2]} {PAP_IO_SLEW} {SLOW}
+define_attribute {p:led[1]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[1]} {PAP_IO_LOC} {E6}
+define_attribute {p:led[1]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[1]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[1]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[1]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[1]} {PAP_IO_SLEW} {SLOW}
+define_attribute {p:led[0]} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:led[0]} {PAP_IO_LOC} {E5}
+define_attribute {p:led[0]} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:led[0]} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:led[0]} {PAP_IO_DRIVE} {4}
+define_attribute {p:led[0]} {PAP_IO_NONE} {TRUE}
+define_attribute {p:led[0]} {PAP_IO_SLEW} {SLOW}
+
+# -----------------------------------------------------------------------------
+# CDC exception: picosoc read address
+#   soc_rd_addr_hold (clk) -> soc_rd_addr_core (core_clk)
+#   该总线由 pulse_sync 请求/应答握手保护：地址在 clk 域锁存后一直保持到
+#   core 域读完成并回 ack，core 域在同步后的请求脉冲处采样。
+#   它不是单周期数据通路，按异步多 bit 总线处理，避免无意义的 setup/hold
+#   检查（报告中的 -0.359 ns setup / -0.415 ns hold 违例）。
+# -----------------------------------------------------------------------------
+set_false_path -from [get_cells {*soc_rd_addr_hold*}] -to [get_cells {*soc_rd_addr_core*}]
+
+# picosoc 读数据 core -> clk 同样由 ack 握手保护，数据在 ack 前保持稳定。
+set_false_path -from [get_cells {*soc_rd_data_core*}] -to [get_cells {*soc_rd_data_clk*}]
+
+# src_sel 是单 bit 慢速电平，src_sel_sync 是 core 域 2FF 同步器。
+set_false_path -from [get_cells {src_sel}] -to [get_cells {src_sel_sync[1:0]}]
+
+# -----------------------------------------------------------------------------
+# 布局布线速度优化 1：clk 与 PLL core_clk 声明为异步时钟组
+#   两个域之间的信号均已通过 2FF / pulse_sync / 握手 / 双时钟 BRAM 处理。
+#   声明异步后，工具不再对跨域路径做 timing-driven 优化，可减少 PnR 压力。
+#   生成时钟名由 PDS 自动推断，这里用 *CLKOUT0_Inferred 通配匹配。
+# -----------------------------------------------------------------------------
+set_clock_groups -name async_clk_core_clk -asynchronous \
+    -group [get_clocks {clk}] \
+    -group [get_clocks {*CLKOUT0_Inferred}]
+
+# -----------------------------------------------------------------------------
+# 布局布线速度优化 2：measure_freq* -> freq*_khz 的 20bit 除法放宽到 2 拍
+#   measure_freq* 只在 measure_done 时更新，kHz 显示允许 1 拍瞬态。
+#   该路径是当前 50MHz 域较紧的一条，放宽后可减少布线压力。
+# -----------------------------------------------------------------------------
+set_multicycle_path 2 -setup -from [get_cells {*measure_freq*}] -to [get_cells {*freq*_khz*}]
+set_multicycle_path 1 -hold  -from [get_cells {*measure_freq*}] -to [get_cells {*freq*_khz*}]
+
