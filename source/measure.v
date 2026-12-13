@@ -71,7 +71,7 @@ module goertzel_measurement #(
         $readmemh("../source/goertzel_2cos_q16.mem", coeff_rom);
     end
 
-    reg  [9:0]        bin;           // 当前扫描 bin（16..820）
+    reg  [9:0]        bin;           // currently scanned bin（16..820）
     reg               core_start;
     reg               core_valid;
     reg  signed [17:0] core_data;
@@ -117,17 +117,15 @@ module goertzel_measurement #(
     reg [9:0] bin0;
     reg [9:0] bin1;
     reg [9:0] bin2;
+    reg [65:0] radicand;
+    reg [65:0] amp;
 
     sqrt u_sqrt (
         .clk(clk),
         .rst_n(rst_n),
-        .num0(power0),
-        .num1(power1),
-        .num2(power2),
+        .radicand(radicand),
         .start(sqrt_start),
-        .ans0(amp0),
-        .ans1(amp1),
-        .ans2(amp2),
+        .ans(amp),
         .done(sqrt_done)
     );
    
@@ -170,23 +168,26 @@ module goertzel_measurement #(
             S_DRAIN:begin
                 if(core_done) begin
                     state <= (bin == BIN_MAX) ? S_PUBLISH : S_LOAD;
-                    if(core_done && u_core.power > power0) begin
-                        {power2, power1, power0} <= {power1, power0, u_core.power};
+                    if(core_done && core_power > power0) begin
+                        {power2, power1, power0} <= {power1, power0, core_power};
                         {bin2, bin1, bin0} <= {bin1, bin0, bin};
                     end
                 end
             end
             S_PUBLISH: begin
-                {freq2, freq1, freq0} = {bin2*FREQ_RES, bin1*FREQ_RES, bin2*FREQ_RES};
+                {freq2, freq1, freq0} <= {bin2*FREQ_RES, bin1*FREQ_RES, bin2*FREQ_RES};
                 sqrt_start <= 1;
                 state <= S_PUB_WAIT;
                 bin <= bin + 1;
             end
             S_PUB_WAIT: begin
-                if(sqrt_done) begin
-                    sqrt_start <= 1'b0;
-                    state <= S_DONE;
-                end
+                radicand = power0;
+                if(sqrt_done) amp0 = amp;
+                radicand = power1;
+                if(sqrt_done) amp1 = amp;
+                radicand = power2;
+                if(sqrt_done) amp2 = amp;
+                state <= S_DONE;
             end
             S_DONE: begin
                 done <= 1'b1;
@@ -200,5 +201,16 @@ module goertzel_measurement #(
             endcase
         end
     end
+
+endmodule
+
+module sqrt(
+    input clk,
+    input rst_n,
+    input start,
+    input [65:0] radicand,
+    output done,
+    output ans
+);
 
 endmodule
