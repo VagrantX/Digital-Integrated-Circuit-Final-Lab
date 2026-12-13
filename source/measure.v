@@ -110,7 +110,7 @@ module goertzel_measurement #(
     localparam FREQ_RES = FS_DEC / FRAME_LEN;
     reg [$clog2(FRAME_LEN):0] cnt;
     reg sqrt_start;
-    reg sqrt_done;
+    wire sqrt_done;
     reg [65:0] power0;
     reg [65:0] power1;
     reg [65:0] power2;
@@ -119,6 +119,8 @@ module goertzel_measurement #(
     reg [9:0] bin2;
 
     sqrt u_sqrt (
+        .clk(clk),
+        .rst_n(rst_n),
         .num0(power0),
         .num1(power1),
         .num2(power2),
@@ -135,6 +137,7 @@ module goertzel_measurement #(
             ready <= 1'b0;
             done  <= 1'b0;
             // TODO: reset bin/cnt/core control/peak pipeline internal regs
+            sqrt_start <= 1'b0;
             bin <= BIN_MIN;
             cnt <= 0;
             freq0 <= 32'd0; freq1 <= 32'd0; freq2 <= 32'd0;

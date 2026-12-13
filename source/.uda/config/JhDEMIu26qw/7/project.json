@@ -1,0 +1,92 @@
+{
+  "general": {
+    "llmTbPath": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/llm_testbench",
+    "upgradeDesignPath": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/upgrade_design",
+    "generateSvaPath": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/gen_sva",
+    "internalSvaPath": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/gen_intl_sva",
+    "uvmTbPath": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/gen_uvmtb",
+    "upgradeUvmTbPath": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/upgrade_uvmtb",
+    "docGenerationPath": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/spec_generation"
+  },
+  "testbench": {
+    "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/testbench",
+    "script": "/smedata/stuhome/huangteach/user005/.vscode/extensions/univista.univista-design-agent-2.0.3/pyScripts/vTbgenerator.py",
+    "radios": [
+      {
+        "default": true,
+        "path": "/smedata/stuhome/huangteach/user005/.vscode/extensions/univista.univista-design-agent-2.0.3/pyScripts/vTbgenerator.py",
+        "name": "vTbgenerator.py"
+      }
+    ],
+    "ins_script": "/smedata/stuhome/huangteach/user005/.vscode/extensions/univista.univista-design-agent-2.0.3/pyScripts/vInstance_Gen.py",
+    "ins_radios": [
+      {
+        "default": true,
+        "path": "/smedata/stuhome/huangteach/user005/.vscode/extensions/univista.univista-design-agent-2.0.3/pyScripts/vInstance_Gen.py",
+        "name": "vInstance_Gen.py"
+      }
+    ]
+  },
+  "rulesConfig": {
+    "chat": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "generateCode": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "exploreQoR": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "refineTiming": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "refineArea": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "instantiate": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "generateTbByLLM": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "generateSVA": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "generateInternalSVA": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "generateUVMTb": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "upgradeUVMTb": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    },
+    "lintCode": {
+      "enable": true,
+      "num": 1,
+      "sort": []
+    }
+  }
+}

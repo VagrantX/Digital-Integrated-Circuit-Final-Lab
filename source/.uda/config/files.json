@@ -1,0 +1,34 @@
+{
+  "project": {
+    "name": "Digital_Integrated_Circuit_Final_Lab",
+    "uuid": "512d82f8-688b-4c2c-838a-cd737aab2ba4",
+    "directory": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source"
+  },
+  "files": [
+    {
+      "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/measure.v",
+      "checked": true
+    },
+    {
+      "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/SegWrapper.v",
+      "checked": true
+    },
+    {
+      "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/core.v",
+      "checked": true
+    },
+    {
+      "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/sqrt.v",
+      "checked": true
+    }
+  ],
+  "fileListPaths": [],
+  "rtlTopInfo": {
+    "path": "",
+    "module": ""
+  },
+  "tbInfo": {
+    "path": "",
+    "module": ""
+  }
+}
