@@ -1,0 +1,25 @@
+
+
+
+
+
+
+
+
+C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/axil_ram.v|C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/define.vh|
+
+
+
+C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v|C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/define.vh|
+C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc.v|C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/define.vh|
+
+
+
+
+
+C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/ipml_sdpram_v1_6_BRAM.v|C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/BRAM_init_param.v|
+
+
+
+
+

@@ -1,0 +1,106 @@
+##### Written on 2026/12/13 13:26:03 ###############################
+
+
+##### INFO ##################################################
+
+Current device : 
+	PGL22G-6MBG324
+
+Top Module : 
+	Top
+
+Constraint File(s) : 
+	C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc
+
+##### SUMMARY ######################################################
+
+Found 0 error(s), 8 critical warning(s), 0 warning(s), out of 306 constraint(s)
+
+
+Inapplicable constraints(except overwritten constraints):
+********************************************
+
+define_attribute {p:uart_tx} {PAP_IO_LOC} {F11}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 86)] | Port uart_tx has been placed at location F11, whose type is share pin.
+
+define_attribute {p:uart_rx} {PAP_IO_LOC} {G11}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 94)] | Port uart_rx has been placed at location G11, whose type is share pin.
+
+define_attribute {p:seg_data[1]} {PAP_IO_LOC} {H13}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 143)] | Port seg_data[1] has been placed at location H13, whose type is share pin.
+
+define_attribute {p:seg_data[6]} {PAP_IO_LOC} {H14}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 183)] | Port seg_data[6] has been placed at location H14, whose type is share pin.
+
+define_attribute {p:led[7]} {PAP_IO_LOC} {A8}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 299)] | Port led[7] has been placed at location A8, whose type is share pin.
+
+define_attribute {p:led[6]} {PAP_IO_LOC} {C8}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 306)] | Port led[6] has been placed at location C8, whose type is share pin.
+
+define_attribute {p:led[5]} {PAP_IO_LOC} {D8}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 313)] | Port led[5] has been placed at location D8, whose type is share pin.
+
+define_attribute {p:led[4]} {PAP_IO_LOC} {E8}
+	C: ConstraintEditor-2002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.fdc(line number: 320)] | Port led[4] has been placed at location E8, whose type is share pin.
+
+
+Constraints with issues:
+********************************************
+
+get_clocks *CLKOUT0_Inferred
+	C: SDC-2017: Nothing implicitly matched '*CLKOUT0_Inferred'.
+
+
+Issues without commands:
+********************************************
+
+
+Unconstrained ports:
+********************************************
+
+
+Constraints with matching wildcard expressions:
+********************************************
+
+set_false_path -from [get_cells {*soc_rd_addr_hold*}] -to [get_cells {*soc_rd_addr_core*}]
+	I: The pattern '*soc_rd_addr_hold*' in command 'get_cells *soc_rd_addr_hold*' match 1 objects below:
+	I: instance soc_rd_addr_hold[13:0]
+
+set_false_path -from [get_cells {*soc_rd_addr_hold*}] -to [get_cells {*soc_rd_addr_core*}]
+	I: The pattern '*soc_rd_addr_core*' in command 'get_cells *soc_rd_addr_core*' match 1 objects below:
+	I: instance soc_rd_addr_core[13:0]
+
+set_false_path -from [get_cells {*soc_rd_data_core*}] -to [get_cells {*soc_rd_data_clk*}]
+	I: The pattern '*soc_rd_data_core*' in command 'get_cells *soc_rd_data_core*' match 1 objects below:
+	I: instance soc_rd_data_core[9:0]
+
+set_false_path -from [get_cells {*soc_rd_data_core*}] -to [get_cells {*soc_rd_data_clk*}]
+	I: The pattern '*soc_rd_data_clk*' in command 'get_cells *soc_rd_data_clk*' match 1 objects below:
+	I: instance soc_rd_data_clk[31:0]
+
+set_multicycle_path 1 -hold  -from [get_cells {*measure_freq*}] -to [get_cells {*freq*_khz*}]
+	I: The pattern '*measure_freq*' in command 'get_cells *measure_freq*' match 3 objects below:
+	I: instance measure_freq0[31:0]
+	I: instance measure_freq1[31:0]
+	I: instance measure_freq2[31:0]
+
+set_multicycle_path 1 -hold  -from [get_cells {*measure_freq*}] -to [get_cells {*freq*_khz*}]
+	I: The pattern '*freq*_khz*' in command 'get_cells *freq*_khz*' match 3 objects below:
+	I: instance freq0_khz[12:0]
+	I: instance freq1_khz[12:0]
+	I: instance freq2_khz[12:0]
+
+set_multicycle_path 2 -setup -from [get_cells {*measure_freq*}] -to [get_cells {*freq*_khz*}]
+	I: The pattern '*measure_freq*' in command 'get_cells *measure_freq*' match 3 objects below:
+	I: instance measure_freq0[31:0]
+	I: instance measure_freq1[31:0]
+	I: instance measure_freq2[31:0]
+
+set_multicycle_path 2 -setup -from [get_cells {*measure_freq*}] -to [get_cells {*freq*_khz*}]
+	I: The pattern '*freq*_khz*' in command 'get_cells *freq*_khz*' match 3 objects below:
+	I: instance freq0_khz[12:0]
+	I: instance freq1_khz[12:0]
+	I: instance freq2_khz[12:0]
+
+

@@ -40,19 +40,64 @@ module goertzel_core #(
     //======================================================================
     // TODO: implement Goertzel recursion core
     //======================================================================
-    assign state1 = 33'sd0; // TODO
-    assign state2 = 33'sd0; // TODO
-
+    reg signed [32:0] s1 ;
+    reg signed [32:0] s2;
+    reg signed [34:0] s_new ;
+    reg signed [84:0] power_wide;
+    reg signed [17:0] coeff_reg;
+    reg [$clog2(FRAME_LEN):0] cnt;
+    assign state1 = s1; // TODO
+    assign state2 = s2; // TODO
+    
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
             power <= 66'd0;
             error <= 1'b0;
             busy  <= 1'b0;
             done  <= 1'b0;
+            s1 <= 33'sd0;
+            s2 <= 33'sd0;
+            cnt <= 0;
+            coeff_reg <= 18'sd0;
         end else begin
             done <= 1'b0;
             // TODO: start / sample_valid / drain logic
-            
+            if(start) begin
+                power <= 66'd0;
+                error <= 1'b0;
+                busy <= 1'b0;
+                done  <= 1'b0;
+                s1 <= 33'sd0;
+                s2 <= 33'sd0;
+                cnt <= 0;
+                coeff_reg <= coefficient;
+            end
+            else begin
+                if(error)begin
+                    busy <= 1'b0;
+                end
+                else if(cnt == FRAME_LEN) begin
+                    power_wide = s1*s1 + s2*s2 - ((coeff_reg*s1*s2)>>>16);
+                    if(|power_wide[84:66]) begin
+                        error <= 1'b1;
+                    end
+                    else begin
+                        power <= power_wide[65:0];
+                        done <= 1'b1;
+                    end
+                    busy <= 1'b0;
+                end
+                else if(sample_valid) begin
+                    busy <= 1'b1;
+                    cnt <= cnt + 1;
+                    s_new = (sample_data>>>2) + ((coeff_reg * s1)>>>16) - s2;
+                    if(s_new[34:33] != {2{s_new[32]}}) begin
+                        error <= 1'b1;
+                    end
+                    s2 <= s1;
+                    s1 <= s_new[32:0];
+                end
+            end
         end
     end
 
