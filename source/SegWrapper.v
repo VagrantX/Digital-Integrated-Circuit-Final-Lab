@@ -67,10 +67,72 @@ always @(posedge clk) begin
       endcase
 end
 
+reg [3:0] seg_num_0 = 4'b0;
+reg [3:0] seg_num_1 = 4'b0;
+reg [3:0] seg_num_2 = 4'b0;
+reg [3:0] seg_num_3 = 4'b0;
+reg [13:0] abs = 13'b0;
 
-always @(posedge clk) begin
-    seg_data <= {1'b1, 7'b100_0000};
+always @(*) begin
+   case(mode)
+      MODE_UNSIGNED:begin
+         seg_num_0 = value / 1000;
+         seg_num_1 = value % 1000 / 100;
+         seg_num_2 = value % 100 / 10;
+         seg_num_3 = value % 10;
+      end
+      MODE_SIGNED:begin
+         abs = ~value + 1'b1;
+         seg_num_0 = abs / 1000;
+         seg_num_1 = abs % 1000 / 100;
+         seg_num_2 = abs % 100 / 10;
+         seg_num_3 = abs % 10;
+      end
+      MODE_HEX:begin
+         seg_num_0 = {3'b1,value[12]};
+         seg_num_1 = value[11:8];
+         seg_num_2 = value[7:4];
+         seg_num_3 = value[3:0];
+      end
+   endcase
 end
 
+reg [3:0] sel_num = 4'b0;
+always @(*) begin
+    case(seg_sel)
+        `SEG_SEL_0:sel_num = seg_num_0;
+        `SEG_SEL_1:sel_num = seg_num_1;
+        `SEG_SEL_2:sel_num = seg_num_2;
+        `SEG_SEL_3:sel_num = seg_num_3;
+    endcase
+end
+
+always @(*) begin
+	case(sel_num)
+		4'd0: seg_data = 8'b1100_0000;
+		4'd1: seg_data = 8'b1111_1001;
+		4'd2: seg_data = 8'b1010_0100;
+		4'd3: seg_data = 8'b1011_0000;
+		4'd4: seg_data = 8'b1001_1001;
+		4'd5: seg_data = 8'b1001_0010;
+		4'd6: seg_data = 8'b1000_0010;
+		4'd7: seg_data = 8'b1111_1000;
+		4'd8: seg_data = 8'b1000_0000;
+		4'd9: seg_data = 8'b1001_0000;
+		4'ha: seg_data = 8'b1000_1000;
+		4'hb: seg_data = 8'b1000_0011;
+		4'hc: seg_data = 8'b1100_0110;
+		4'hd: seg_data = 8'b1010_0001;
+		4'he: seg_data = 8'b1000_0110;
+		4'hf: seg_data = 8'b1000_1110;
+		default:seg_data = 8'b1100_0000;
+	endcase
+   if(mode == MODE_SIGNED && seg_sel == 0) begin
+      seg_data = {1'b0, seg_data[6:0]};
+   end
+   else begin
+      seg_data = seg_data;
+   end
+end
 
 endmodule
