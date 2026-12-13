@@ -101,9 +101,9 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:1s</data>
-            <data>0h:0m:1s</data>
-            <data>0h:0m:4s</data>
+            <data>0h:0m:0s</data>
+            <data>0h:0m:0s</data>
+            <data>0h:0m:3s</data>
             <data>134</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
@@ -119,49 +119,49 @@
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Control.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Control.v(line number: 1)] Analyzing module Control (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Control.v(line number: 2)] Analyzing module Control (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v(line number: 23)] Analyzing module goertzel_core (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v(line number: 24)] Analyzing module goertzel_core (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v(line number: 1)] Analyzing module fir_decimator_x4 (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v(line number: 2)] Analyzing module fir_decimator_x4 (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/KeyDebounce.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/KeyDebounce.v(line number: 1)] Analyzing module KeyDebounce (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/KeyDebounce.v(line number: 2)] Analyzing module KeyDebounce (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 24)] Analyzing module goertzel_measurement (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 25)] Analyzing module goertzel_measurement (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/pulse_sync.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/pulse_sync.v(line number: 19)] Analyzing module pulse_sync (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/pulse_sync.v(line number: 20)] Analyzing module pulse_sync (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v(line number: 7)] Analyzing module SegWrapper (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v(line number: 8)] Analyzing module SegWrapper (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.v(line number: 5)] Analyzing module Top (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.v(line number: 6)] Analyzing module Top (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/axil_ram.v</data>
@@ -170,19 +170,19 @@
             <data message="4">Found Verilog include file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/define.vh</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/axil_ram.v(line number: 10)] Analyzing module axil_ram (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/axil_ram.v(line number: 11)] Analyzing module axil_ram (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/optuart.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/optuart.v(line number: 28)] Analyzing module optuart (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/optuart.v(line number: 29)] Analyzing module optuart (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/perip_axil.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/perip_axil.v(line number: 18)] Analyzing module perip_axil (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/perip_axil.v(line number: 19)] Analyzing module perip_axil (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v</data>
@@ -221,31 +221,31 @@
             <data message="5">Public-4030: File 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/define.vh' has been added. It is skipped.</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc.v(line number: 19)] Analyzing module picosoc (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc.v(line number: 20)] Analyzing module picosoc (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_bram.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_bram.v(line number: 17)] Analyzing module picosoc_bram (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_bram.v(line number: 18)] Analyzing module picosoc_bram (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_regs.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_regs.v(line number: 10)] Analyzing module picosoc_regs (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_regs.v(line number: 11)] Analyzing module picosoc_regs (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/uart_axil.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/uart_axil.v(line number: 9)] Analyzing module uart_axil (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/uart_axil.v(line number: 10)] Analyzing module uart_axil (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/uart_rx.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/uart_rx.v(line number: 12)] Analyzing module uart_rx (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/uart_rx.v(line number: 13)] Analyzing module uart_rx (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/uart_tx.v</data>
@@ -578,7 +578,7 @@
             <data message="4">Module &quot;Top&quot; is set as top module.</data>
         </row>
         <row>
-            <data message="7">Verilog-4083: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 173)] Parameter done can not be found in instantiated module goertzel_core</data>
+            <data message="7">Verilog-4083: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 174)] Parameter done can not be found in instantiated module goertzel_core</data>
         </row>
     </table>
 </tables>

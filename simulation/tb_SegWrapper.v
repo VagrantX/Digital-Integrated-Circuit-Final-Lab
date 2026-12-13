@@ -5,7 +5,7 @@ module tb_SegWrapper;
 
     SegWrapper #(
         .CLK_FREQ(CLK_FREQ),
-        .SEG_FLASH_DUR(SEG_FLASH_DUR),
+        .SEG_FLASH_DUR(SEG_FLASH_DUR)
     ) u_SegWrapper (
         .clk(clk),
         .rstn(rstn),
