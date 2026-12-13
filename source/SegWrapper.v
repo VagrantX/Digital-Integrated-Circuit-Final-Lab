@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 `define SEG_SEL_NULL  4'b0000
 `define SEG_SEL_0     4'b0001
 `define SEG_SEL_1     4'b0010

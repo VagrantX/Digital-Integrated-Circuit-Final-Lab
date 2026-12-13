@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module Control #(
     // clock frequency(Mhz), 50 MHz
    parameter CLK_FREQ = 50_000_000

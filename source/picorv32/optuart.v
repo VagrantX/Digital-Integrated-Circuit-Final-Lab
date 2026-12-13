@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 /*
  * optuart - 优化版 UART（寄存器接口与 simpleuart 完全一致）
  *

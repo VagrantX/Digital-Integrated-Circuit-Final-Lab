@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 //=====================================================================
 // goertzel_core
 //   Bare Goertzel single-bin core (no window). Completes recursion and
@@ -66,7 +67,6 @@ module goertzel_core #(
                 power <= 66'd0;
                 error <= 1'b0;
                 busy <= 1'b0;
-                done  <= 1'b0;
                 s1 <= 33'sd0;
                 s2 <= 33'sd0;
                 cnt <= 0;

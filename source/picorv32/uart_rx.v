@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 /*
  * uart_rx - 带多数表决采样的 UART 接收模块
  *

@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 `ifndef SIMULATION
 `define RISCV_DEBUG
 `endif

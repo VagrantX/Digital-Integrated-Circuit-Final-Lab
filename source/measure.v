@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 //=====================================================================
 // goertzel_measurement
 //   Full Goertzel spectral scan: instantiates goertzel_core and scans
@@ -65,17 +66,11 @@ module goertzel_measurement #(
     reg [2:0] state;
     assign busy = (state == S_RUN);
 
-    //----------------------------------------------------------------
-    // Coeff ROM: 2cos(theta)*2^16, address = bin (provided, do not remove)
-    //----------------------------------------------------------------
     reg signed [17:0] coeff_rom [0:ROM_DEPTH-1];
     initial begin
         $readmemh("../source/goertzel_2cos_q16.mem", coeff_rom);
     end
 
-    //----------------------------------------------------------------
-    // goertzel_core (same FRAME_LEN), for scanning bin
-    //----------------------------------------------------------------
     reg  [9:0]        bin;           // 当前扫描 bin（16..820）
     reg               core_start;
     reg               core_valid;
@@ -112,19 +107,93 @@ module goertzel_measurement #(
     //   - core ignores valid on its start cycle; need at least 1 dead cycle
     //   - treat overflow bins (core error) as power 0
     //======================================================================
+    localparam FREQ_RES = FS_DEC / FRAME_LEN;
+    reg [$clog2(FRAME_LEN):0] cnt;
+    reg sqrt_start;
+    reg sqrt_done;
+    reg [65:0] power0;
+    reg [65:0] power1;
+    reg [65:0] power2;
+    reg [9:0] bin0;
+    reg [9:0] bin1;
+    reg [9:0] bin2;
+
+    sqrt u_sqrt (
+        .num0(power0),
+        .num1(power1),
+        .num2(power2),
+        .start(sqrt_start),
+        .ans0(amp0),
+        .ans1(amp1),
+        .ans2(amp2),
+        .done(sqrt_done)
+    );
+   
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n || !start) begin
             state <= S_LOAD;
-            freq0 <= 32'd0; freq1 <= 32'd0; freq2 <= 32'd0;
-            amp0  <= 32'd0; amp1  <= 32'd0; amp2  <= 32'd0;
             ready <= 1'b0;
             done  <= 1'b0;
             // TODO: reset bin/cnt/core control/peak pipeline internal regs
-        end else begin
+            bin <= BIN_MIN;
+            cnt <= 0;
+            freq0 <= 32'd0; freq1 <= 32'd0; freq2 <= 32'd0;
+            power0 <=66'd0; power1 <= 66'd0; power2 <= 66'd0;
+            bin0 <= 10'd0; bin1 <= 10'd0; bin2 <= 10'd0;
+        end 
+        else begin
             done <= 1'b0;
             case (state)
             // TODO: implement states
-            default: state <= S_LOAD;
+            S_LOAD: begin
+                core_coeff <= coeff_rom[bin];
+                core_start <= 1;
+                state <= S_RUN0;
+            end
+            S_RUN0: begin
+                core_start <= 0;
+                core_valid <= 0;
+                cnt <= 0;
+                state <= S_RUN;
+            end
+            S_RUN: begin
+                if(cnt == FRAME_LEN) state <= S_DRAIN;
+                else begin
+                    core_valid <= filter_valid;
+                    core_data <= filter_data;
+                    cnt <= cnt + 1;
+                end
+            end
+            S_DRAIN:begin
+                if(core_done) begin
+                    state <= (bin == BIN_MAX) ? S_PUBLISH : S_LOAD;
+                    if(core_done && u_core.power > power0) begin
+                        {power2, power1, power0} <= {power1, power0, u_core.power};
+                        {bin2, bin1, bin0} <= {bin1, bin0, bin};
+                    end
+                end
+            end
+            S_PUBLISH: begin
+                {freq2, freq1, freq0} = {bin2*FREQ_RES, bin1*FREQ_RES, bin2*FREQ_RES};
+                sqrt_start <= 1;
+                state <= S_PUB_WAIT;
+                bin <= bin + 1;
+            end
+            S_PUB_WAIT: begin
+                if(sqrt_done) begin
+                    sqrt_start <= 1'b0;
+                    state <= S_DONE;
+                end
+            end
+            S_DONE: begin
+                done <= 1'b1;
+                ready <= 1'b1;
+                bin <= BIN_MIN;
+                state <= S_LOAD;
+            end
+            default: begin
+                state <= S_LOAD;
+            end
             endcase
         end
     end

@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module fir_decimator_x4 (
     input  wire               clk,
     input  wire               rst_n,

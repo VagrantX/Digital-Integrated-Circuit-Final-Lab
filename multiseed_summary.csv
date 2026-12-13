@@ -3,28 +3,28 @@ project name,SME212_PROJ.LITE.pds
 
 Single Seed:
 Seed,State,Convergence,Setup(Slow),Setup(Fast),Hold(Slow),Hold(Fast),Recovery(Slow),Recovery(Fast),Removal(Slow),Removal(Fast),PBM-GP,PBM-PreGP,PBM-PostGP,LP,Total Placement Cpu Time,Detailed routing,Total Routing Cpu Time,Wire Length After Post-GP,Wire Length After LP,Wire Length After DP,Routing Arc Length,Worst Slack After GP Timing,Worst Slack After LP Timing,Worst Slack Before RP,Worst Slack Before DP,Worst Slack After DP,Worst Slack After Placement,Worst Slack After TA By Preroute,TNS After DP,TNS Before Route,Setup(Slow) Total Failing TNS,Setup(Slow) Total Failing Endpoints,Hold(Slow) Total Failing THS,Hold(Slow) Total Failing Endpoints,Power
-single,OK,OK,6.815,7.535,0.132,0.123,16.270,16.837,0.472,0.436,NA,NA,NA,0.14,11.41,16.88,22.22,NA,NA,NA,64158,NA,NA,6896,NA,NA,6896,NA,NA,0,0.000,0,0.000,0,NA
-Pass Rate/Convergence Rate,100.00%,100.00%
+single,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Pass Rate/Convergence Rate,0.00%,0.00%
 
 Synthesize:
-control_set,88
+control_set,NA
 Synthesize Performance Summary:
 slack category,Synthesize Setup WNS,Synthesize Setup TNS,Synthesize Recovery WNS,Synthesize Recovery TNS
-slack value,5.790,0.000,17.245,0.000
-Synthesize Process Cpu Time,0h:0m:20s
+slack value,NA,NA,NA,NA
+Synthesize Process Cpu Time,NA
 
 Device Map:
 Device Map Resource Usage Summary:
 Logic Utilization,LUT,FF,DRM,APM,Distributed RAM,HSSTHP,USCM,HCKB,RCKB
-Used,3822,1823,22,0,192,NA,2,NA,0
-Available,17536,26304,48,30,4440,NA,20,NA,24
-Utilization(%),22%,7%,46%,0%,5%,NA,10%,NA,0%
-Device Map Process Cpu Time,0h:0m:7s
+Used,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Available,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Utilization(%),NA,NA,NA,NA,NA,NA,NA,NA,NA
+Device Map Process Cpu Time,NA
 
 Project Configurations:
 top module,Top
 compile,
-synthesize," -ads "
+synthesize,
 device map,
 place & route,
 

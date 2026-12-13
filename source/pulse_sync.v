@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 // =============================================================================
 // pulse_sync — Single-pulse cross-clock-domain (CDC) synchronizer
 //
