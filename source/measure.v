@@ -111,21 +111,25 @@ module goertzel_measurement #(
     reg [$clog2(FRAME_LEN):0] cnt;
     reg sqrt_start;
     wire sqrt_done;
-    reg [65:0] power0;
-    reg [65:0] power1;
-    reg [65:0] power2;
+    reg [65:0] pw0;
+    reg [65:0] pw1;
+    reg [65:0] pw2;
+    reg [65:0] pw_left;
+    reg [65:0] pw_mid;
+    reg [65:0] pw_right;
+    reg [65:0] pw_max;
     reg [9:0] bin0;
     reg [9:0] bin1;
     reg [9:0] bin2;
     reg [65:0] radicand;
-    reg [65:0] amp;
+    reg [65:0] ans;
 
     sqrt u_sqrt (
         .clk(clk),
         .rst_n(rst_n),
         .radicand(radicand),
         .start(sqrt_start),
-        .ans(amp),
+        .ans(ans),
         .done(sqrt_done)
     );
    
@@ -139,7 +143,9 @@ module goertzel_measurement #(
             bin <= BIN_MIN;
             cnt <= 0;
             freq0 <= 32'd0; freq1 <= 32'd0; freq2 <= 32'd0;
-            power0 <=66'd0; power1 <= 66'd0; power2 <= 66'd0;
+            pw0 <= 66'd0; pw1 <= 66'd0; pw2 <= 66'd0;
+            pw_left <= 66'd0; pw_mid <= 66'd0; pw_right <= 66'd0;
+            pw_max <= 66'd0;
             bin0 <= 10'd0; bin1 <= 10'd0; bin2 <= 10'd0;
         end 
         else begin
@@ -167,26 +173,55 @@ module goertzel_measurement #(
             end
             S_DRAIN:begin
                 if(core_done) begin
-                    state <= (bin == BIN_MAX) ? S_PUBLISH : S_LOAD;
-                    if(core_done && core_power > power0) begin
-                        {power2, power1, power0} <= {power1, power0, core_power};
-                        {bin2, bin1, bin0} <= {bin1, bin0, bin};
+                    {pw_left, pw_mid, pw_right} = {pw_mid, pw_right, core_power};
+                    if(core_power > pw_max) pw_max <= core_power;
+                    if(pw_mid > pw_left && pw_mid >pw_right) begin
+                        if(pw_mid > pw0) begin
+                            {pw0, pw1, pw2} <= {pw_mid, pw1, pw2};
+                            {bin0, bin1, bin2} <= {bin, bin0, bin1};
+                        end
+                        else if(pw_mid > pw1) begin
+                            {pw0, pw1, pw2} <= {pw0, pw_mid, pw1};
+                            {bin0, bin1, bin2} <= {bin0, bin, bin1};
+                        end
+                        else if(pw_mid > pw2) begin
+                            {pw0, pw1, pw2} <= {pw0, pw1, pw_mid}; 
+                            {bin0, bin1, bin2} <= {bin0, bin1, bin};
+                        end
+                    end
+                    if(bin == BIN_MAX) begin
+                        if(pw0 < pw_max / 4) begin
+                            {pw0, pw1, pw2} = {pw1, pw2, {66{1'b0}}};
+                            {bin0, bin1, bin2} = {bin1, bin2, {10{1'b0}}};
+                        end
+                        if(pw1 < pw_max / 4) begin
+                            {pw0, pw1, pw2} = {pw0, pw2, {66{1'b0}}};
+                            {bin0, bin1, bin2} = {bin0, bin2, {10{1'b0}}};
+                        end
+                        if(pw2 < pw_max / 4) begin
+                            {pw0, pw1, pw2} = {pw0, pw1, {66{1'b0}}};
+                            {bin0, bin1, bin2} = {bin0, bin1, {10{1'b0}}};
+                        end
+                        state <= S_PUBLISH;
+                    end
+                    else begin
+                        state <= S_LOAD;
                     end
                 end
             end
             S_PUBLISH: begin
                 {freq2, freq1, freq0} <= {bin2*FREQ_RES, bin1*FREQ_RES, bin2*FREQ_RES};
                 sqrt_start <= 1;
-                state <= S_PUB_WAIT;
                 bin <= bin + 1;
+                state <= S_PUB_WAIT;
             end
             S_PUB_WAIT: begin
-                radicand = power0;
-                if(sqrt_done) amp0 = amp;
-                radicand = power1;
-                if(sqrt_done) amp1 = amp;
-                radicand = power2;
-                if(sqrt_done) amp2 = amp;
+                radicand = pw0;
+                if(sqrt_done) amp0 = 2/FRAME_LEN*ans;
+                radicand = pw1;
+                if(sqrt_done) amp1 = 2/FRAME_LEN*ans;
+                radicand = pw2;
+                if(sqrt_done) amp2 = 2/FRAME_LEN*ans;
                 state <= S_DONE;
             end
             S_DONE: begin

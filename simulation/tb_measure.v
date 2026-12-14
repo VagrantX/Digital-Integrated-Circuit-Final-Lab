@@ -34,7 +34,7 @@ module tb_measure;
 
     reg signed [17:0] mem [0:4095];   // 单帧样本，逐 bin 平铺喂入
 
-    integer fin, i, tmp, b, k;
+    integer fin, tmp, b, k;
 
     goertzel_measurement #(
         .FRAME_LEN (4096),
