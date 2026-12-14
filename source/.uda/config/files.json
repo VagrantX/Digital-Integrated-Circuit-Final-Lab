@@ -18,7 +18,11 @@
       "checked": true
     },
     {
-      "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/sqrt.v",
+      "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/Top.v",
+      "checked": true
+    },
+    {
+      "path": "/smedata/stuhome/huangteach/user005/FinalProj/Digital-Integrated-Circuit-Final-Lab/source/pulse_sync.v",
       "checked": true
     }
   ],
