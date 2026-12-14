@@ -223,15 +223,15 @@ module goertzel_measurement #(
                                 {bin0, bin1, bin2} = {bin0, bin1, peak_bin};
                             end
                         end
-                        if(pw0 < pw_max / 4) begin
+                        if(pw0 < pw_max <<< THRESH_SHIFT) begin
                             {pw0, pw1, pw2} = {pw1, pw2, {66{1'b0}}};
                             {bin0, bin1, bin2} = {bin1, bin2, {10{1'b0}}};
                         end
-                        if(pw1 < pw_max / 4) begin
+                        if(pw1 < pw_max <<< THRESH_SHIFT) begin
                             {pw0, pw1, pw2} = {pw0, pw2, {66{1'b0}}};
                             {bin0, bin1, bin2} = {bin0, bin2, {10{1'b0}}};
                         end
-                        if(pw2 < pw_max / 4) begin
+                        if(pw2 < pw_max <<< THRESH_SHIFT) begin
                             {pw0, pw1, pw2} = {pw0, pw1, {66{1'b0}}};
                             {bin0, bin1, bin2} = {bin0, bin1, {10{1'b0}}};
                         end
