@@ -107,7 +107,9 @@ module goertzel_measurement #(
     //   - core ignores valid on its start cycle; need at least 1 dead cycle
     //   - treat overflow bins (core error) as power 0
     //======================================================================
-    localparam FREQ_RES = FS_DEC / FRAME_LEN;
+    localparam FREQ_RES   = FS_DEC / FRAME_LEN;
+    // power -> amplitude de-scaling: sqrt(power) / FRAME_LEN/2 / 16
+    localparam integer AMP_SHIFT = $clog2(FRAME_LEN / 2);
     reg [$clog2(FRAME_LEN):0] cnt;
     reg sqrt_start;
     wire sqrt_done;
@@ -118,11 +120,14 @@ module goertzel_measurement #(
     reg [65:0] pw_mid;
     reg [65:0] pw_right;
     reg [65:0] pw_max;
+    reg [65:0] pw_cur;         // power of the bin just drained (0 on overflow)
+    reg [9:0]  peak_bin;       // bin that pw_mid belongs to (pipeline is 1 late)
     reg [9:0] bin0;
     reg [9:0] bin1;
     reg [9:0] bin2;
     reg [65:0] radicand;
-    reg [65:0] ans;
+    reg [32:0] ans;
+    reg [1:0]  sqrt_idx;       // which Top-3 slot is being square-rooted
 
     sqrt u_sqrt (
         .clk(clk),
@@ -138,22 +143,29 @@ module goertzel_measurement #(
             state <= S_LOAD;
             ready <= 1'b0;
             done  <= 1'b0;
-            // TODO: reset bin/cnt/core control/peak pipeline internal regs
+            // reset bin/cnt/core control/peak pipeline internal regs
+            core_start <= 1'b0;
+            core_valid <= 1'b0;
+            core_data  <= 18'sd0;
             sqrt_start <= 1'b0;
+            sqrt_idx   <= 2'd0;
+            radicand   <= 66'd0;
             bin <= BIN_MIN;
             cnt <= 0;
             freq0 <= 32'd0; freq1 <= 32'd0; freq2 <= 32'd0;
+            amp0  <= 32'd0; amp1  <= 32'd0; amp2  <= 32'd0;
             pw0 <= 66'd0; pw1 <= 66'd0; pw2 <= 66'd0;
             pw_left <= 66'd0; pw_mid <= 66'd0; pw_right <= 66'd0;
             pw_max <= 66'd0;
             bin0 <= 10'd0; bin1 <= 10'd0; bin2 <= 10'd0;
-        end 
+        end
         else begin
             done <= 1'b0;
             case (state)
             // TODO: implement states
             S_LOAD: begin
                 core_coeff <= coeff_rom[bin];
+                core_valid <= 1'b0;          // never let a stale valid leak in
                 core_start <= 1;
                 state <= S_RUN0;
             end
@@ -172,24 +184,45 @@ module goertzel_measurement #(
                 end
             end
             S_DRAIN:begin
-                if(core_done) begin
-                    {pw_left, pw_mid, pw_right} = {pw_mid, pw_right, core_power};
-                    if(core_power > pw_max) pw_max <= core_power;
-                    if(pw_mid > pw_left && pw_mid >pw_right) begin
+                if(core_done || core_error) begin
+                    // overflow bins carry no usable power: force 0
+                    pw_cur = core_error ? 66'd0 : core_power;
+                    {pw_left, pw_mid, pw_right} = {pw_mid, pw_right, pw_cur};
+                    if(pw_cur > pw_max) pw_max <= pw_cur;
+                    // pw_mid is the power of the previous bin (1-cycle pipeline)
+                    peak_bin = bin - 10'd1;
+                    if(peak_bin >= BIN_MIN && pw_mid > pw_left && pw_mid >pw_right) begin
                         if(pw_mid > pw0) begin
-                            {pw0, pw1, pw2} <= {pw_mid, pw1, pw2};
-                            {bin0, bin1, bin2} <= {bin, bin0, bin1};
+                            {pw0, pw1, pw2} = {pw_mid, pw0, pw1};
+                            {bin0, bin1, bin2} = {peak_bin, bin0, bin1};
                         end
                         else if(pw_mid > pw1) begin
-                            {pw0, pw1, pw2} <= {pw0, pw_mid, pw1};
-                            {bin0, bin1, bin2} <= {bin0, bin, bin1};
+                            {pw0, pw1, pw2} = {pw0, pw_mid, pw1};
+                            {bin0, bin1, bin2} = {bin0, peak_bin, bin1};
                         end
                         else if(pw_mid > pw2) begin
-                            {pw0, pw1, pw2} <= {pw0, pw1, pw_mid}; 
-                            {bin0, bin1, bin2} <= {bin0, bin1, bin};
+                            {pw0, pw1, pw2} = {pw0, pw1, pw_mid};
+                            {bin0, bin1, bin2} = {bin0, bin1, peak_bin};
                         end
                     end
                     if(bin == BIN_MAX) begin
+                        // boundary bin has no right neighbour: it is a peak
+                        // when it exceeds the bin to its left
+                        peak_bin = bin;
+                        if(pw_right >= pw_left) begin
+                            if(pw_right > pw0) begin
+                                {pw0, pw1, pw2} = {pw_right, pw0, pw1};
+                                {bin0, bin1, bin2} = {peak_bin, bin0, bin1};
+                            end
+                            else if(pw_right > pw1) begin
+                                {pw0, pw1, pw2} = {pw0, pw_right, pw1};
+                                {bin0, bin1, bin2} = {bin0, peak_bin, bin1};
+                            end
+                            else if(pw_right > pw2) begin
+                                {pw0, pw1, pw2} = {pw0, pw1, pw_right};
+                                {bin0, bin1, bin2} = {bin0, bin1, peak_bin};
+                            end
+                        end
                         if(pw0 < pw_max / 4) begin
                             {pw0, pw1, pw2} = {pw1, pw2, {66{1'b0}}};
                             {bin0, bin1, bin2} = {bin1, bin2, {10{1'b0}}};
@@ -205,24 +238,39 @@ module goertzel_measurement #(
                         state <= S_PUBLISH;
                     end
                     else begin
+                        bin <= bin + 1;
                         state <= S_LOAD;
                     end
                 end
             end
             S_PUBLISH: begin
-                {freq2, freq1, freq0} <= {bin2*FREQ_RES, bin1*FREQ_RES, bin2*FREQ_RES};
-                sqrt_start <= 1;
-                bin <= bin + 1;
+                // latch the Top-3 frequencies, then launch sqrt on Top-1
+                freq0 <= bin0 * FREQ_RES;
+                freq1 <= bin1 * FREQ_RES;
+                freq2 <= bin2 * FREQ_RES;
+                radicand <= pw0;
+                sqrt_idx <= 2'd0;
+                sqrt_start <= 1'b1;
                 state <= S_PUB_WAIT;
             end
             S_PUB_WAIT: begin
-                radicand = pw0;
-                if(sqrt_done) amp0 = (ans>>>FRAME_LEN/2)>>>4;
-                radicand = pw1;
-                if(sqrt_done) amp1 = (ans>>>FRAME_LEN/2)>>>4;
-                radicand = pw2;
-                if(sqrt_done) amp2 = (ans>>>FRAME_LEN/2)>>>4;
-                state <= S_DONE;
+                // sqrt() needs ~33 clocks; run the 3 slots strictly in turn
+                sqrt_start <= 1'b0;                 // start is a 1-cycle pulse
+                if (sqrt_done) begin
+                    case (sqrt_idx)
+                    2'd0:    amp0 <= (ans >>> AMP_SHIFT) >>> 4;
+                    2'd1:    amp1 <= (ans >>> AMP_SHIFT) >>> 4;
+                    default: amp2 <= (ans >>> AMP_SHIFT) >>> 4;
+                    endcase
+                    if (sqrt_idx == 2'd2) begin
+                        state <= S_DONE;
+                    end
+                    else begin
+                        sqrt_idx <= sqrt_idx + 2'd1;
+                        radicand <= (sqrt_idx == 2'd0) ? pw1 : pw2;
+                        sqrt_start <= 1'b1;         // launch next conversion
+                    end
+                end
             end
             S_DONE: begin
                 done <= 1'b1;
@@ -239,13 +287,81 @@ module goertzel_measurement #(
 
 endmodule
 
+//=====================================================================
+// sqrt
+//   Sequential restoring (digit-by-digit) unsigned square root.
+//   radicand : 66-bit unsigned, ans : 33-bit unsigned (= floor(sqrt(radicand)))
+//   Timing   : start is a 1-cycle pulse; the module is busy for 33 cycles
+//              (one root bit per cycle) and then emits a 1-cycle done pulse.
+//              ans is valid in the same cycle that done is high.
+//
+//   Algorithm (one bit of root per clock):
+//     rem  = partial remainder, root = partial result
+//     each step : rem' = 4*rem + next 2 radicand bits
+//                 trial = 4*root + 1
+//                 if rem' >= trial : rem = rem' - trial, root = 2*root + 1
+//                 else             : rem = rem',          root = 2*root
+//=====================================================================
 module sqrt(
-    input clk,
-    input rst_n,
-    input start,
-    input [65:0] radicand,
-    output done,
-    output [32:0] ans
+    input  wire        clk,
+    input  wire        rst_n,
+    input  wire        start,
+    input  wire [65:0] radicand,
+    output reg         done,
+    output reg  [32:0] ans
 );
+    localparam integer ITER = 33;   // one output bit per cycle (66-bit input)
 
+    reg [65:0] rad_sh;              // remaining radicand, MSB pair consumed first
+    reg [35:0] rem;                 // partial remainder (never exceeds 36 bits)
+    reg [32:0] root;                // partial root
+    reg [5:0]  cnt;                 // iterations remaining
+    reg        busy;
+
+    // bring in the next two radicand bits (4*rem + pair)
+    wire [35:0] rem_ext = {rem[33:0], rad_sh[65:64]};
+    // trial divisor for this digit = 4*root + 1
+    wire [35:0] trial   = {1'b0, root, 2'b01};
+    wire        ge      = (rem_ext >= trial);
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            rad_sh <= 66'd0;
+            rem    <= 36'd0;
+            root   <= 33'd0;
+            cnt    <= 6'd0;
+            busy   <= 1'b0;
+            ans    <= 33'd0;
+            done   <= 1'b0;
+        end
+        else begin
+            done <= 1'b0;
+            if (start) begin
+                rad_sh <= radicand;
+                rem    <= 36'd0;
+                root   <= 33'd0;
+                cnt    <= ITER;
+                busy   <= 1'b1;
+                ans    <= 33'd0;
+            end
+            else if (busy) begin
+                if (ge) begin
+                    rem  <= rem_ext - trial;
+                    root <= {root[31:0], 1'b1};
+                end
+                else begin
+                    rem  <= rem_ext;
+                    root <= {root[31:0], 1'b0};
+                end
+                rad_sh <= {rad_sh[63:0], 2'b00};
+                cnt    <= cnt - 6'd1;
+                if (cnt == 6'd1) begin
+                    // last digit: root contains the complete result
+                    ans  <= ge ? {root[31:0], 1'b1} : {root[31:0], 1'b0};
+                    busy <= 1'b0;
+                    done <= 1'b1;
+                end
+            end
+        end
+    end
 endmodule
