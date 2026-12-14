@@ -217,11 +217,11 @@ module goertzel_measurement #(
             end
             S_PUB_WAIT: begin
                 radicand = pw0;
-                if(sqrt_done) amp0 = 2/FRAME_LEN*ans;
+                if(sqrt_done) amp0 = (ans>>>FRAME_LEN/2)>>>4;
                 radicand = pw1;
-                if(sqrt_done) amp1 = 2/FRAME_LEN*ans;
+                if(sqrt_done) amp1 = (ans>>>FRAME_LEN/2)>>>4;
                 radicand = pw2;
-                if(sqrt_done) amp2 = 2/FRAME_LEN*ans;
+                if(sqrt_done) amp2 = (ans>>>FRAME_LEN/2)>>>4;
                 state <= S_DONE;
             end
             S_DONE: begin
@@ -245,7 +245,7 @@ module sqrt(
     input start,
     input [65:0] radicand,
     output done,
-    output ans
+    output [32:0] ans
 );
 
 endmodule

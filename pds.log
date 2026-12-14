@@ -5590,3 +5590,72 @@ E: Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measur
 Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
 I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
 E: Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 127)] Connection ans for output of module instantiation is not wire
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 127)] Connection ans for output of module instantiation is not wire
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 127)] Connection ans for output of module instantiation is not wire
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4005: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 221)] Syntax error near if
+E: Parsing ERROR.
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4039: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 220)] Identifier shift is not declared
+E: Parsing ERROR.
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 127)] Connection ans for output of module instantiation is not wire
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4039: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 220)] Identifier shift is not declared
+E: Parsing ERROR.
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4005: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 220)] Syntax error near localparam
+E: Parsing ERROR.
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 127)] Connection ans for output of module instantiation is not wire
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v". 
+E: Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 127)] Connection ans for output of module instantiation is not wire
