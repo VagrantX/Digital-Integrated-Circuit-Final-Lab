@@ -584,7 +584,7 @@ module Top #(
         .wr_clk(core_clk),              // input
         .wr_rst(~core_rstn),            // input
         .rd_addr(rd_filtered_addr),     // input [11:0]
-        .rd_data(rd_filtered_q12),     // output [17:0]
+        .rd_data(rd_filtered_data),     // output [17:0]
         .rd_clk(clk),                   // input
         .rd_rst(~sys_rstn)              // input
     );
@@ -725,7 +725,7 @@ module Top #(
         if (display_mode) begin // display_mode == 1 -- 显示 filter 输出数据
             if (display_filter_mode) begin
                 seg_display_mode = SEG_MODE_SIGNED;
-                seg_display_value = rd_filtered_data;
+                seg_display_value = rd_filtered_q12;
             end
             else begin
                 seg_display_mode = SEG_MODE_HEX;

@@ -30,9 +30,7 @@ module Control #(
 
     wire key0_pressdown = keys_d1[0] && ~keys_stabled[0];
     wire key1_pressdown = keys_d1[1] && ~keys_stabled[1];
-    wire key2_pressdown = keys_d1[2] && ~keys_stabled[2];
     wire key3_pressdown = keys_d1[3] && ~keys_stabled[3];
-    wire key4_pressdown = keys_d1[4] && ~keys_stabled[4];
     wire key5_pressdown = keys_d1[5] && ~keys_stabled[5];
     wire key6_pressdown = keys_d1[6] && ~keys_stabled[6];
 
@@ -69,7 +67,7 @@ module Control #(
     assign display_filter_addr = {filter_addr_counter, sw[3:0]};
 
     // key[4] -- view filter address (default) / data (long press)
-    assign display_filter_mode = key4_pressdown;
+    assign display_filter_mode = ~keys_stabled[4];
 
 
     // key[3] --- view harmonic signal 0/1/2/3
@@ -90,7 +88,7 @@ module Control #(
     assign display_signal_idx = display_mode ? 0 : signal_select; // TODO: replace with correct logic
 
     // key[2] -- view harmonic signal frequency (default) / amplitude (long press)
-    assign display_signal_mode = key2_pressdown;
+    assign display_signal_mode = ~keys_stabled[2];
 
     // key[1] -- measurement start / reset
     reg measure_start_r = 1'b0;
