@@ -212,7 +212,7 @@ endmodule
  end
 ```
 
-### 3. 调试与最终采纳的逻辑说明
+### 3. 调试与最终采纳
 
 * **任务汇报**
 
@@ -246,6 +246,9 @@ RESULT (done, ready=1):
 Top-1 matches the strongest bin (197 ? 120.17 kHz, amplitude 83); Top-2's power is well above the pw_max/4 threshold so it now reports a non-zero amplitude (65). The third slot is correctly suppressed because it is under the relative threshold. A boundary variant with BIN_MAX=197 (peak exactly on the last scanned bin) also publishes the same Top-3, and the run finishes with 0 errors.
 ```
 
-* **采纳理由**：
+* **个人思考与反思总结：**
+* 学会了部分powershell命令，例如cat、echo等等；
+* 发现了原先代码中的bug，并进行反思总结；
+* 学习sqrt模块的写法，掌握开方的算法
 
 ---
