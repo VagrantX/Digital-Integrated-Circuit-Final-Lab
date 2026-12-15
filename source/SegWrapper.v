@@ -93,8 +93,6 @@ always @(*) begin
    seg_data[7] = ~is_negative;
 end
 
-endmodule
-
 function [15:0] bin_to_bcd;
    input [12:0] binary;
 
@@ -119,3 +117,4 @@ function [15:0] bin_to_bcd;
       bin_to_bcd = bcd;
    end
 endfunction
+endmodule

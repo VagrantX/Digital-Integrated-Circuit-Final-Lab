@@ -251,3 +251,9 @@ Action compile: CPU time elapsed is 0h:0m:0s
 Action compile: Process CPU time elapsed is 0h:0m:0s
 Current time: Tue Dec 15 23:06:37 2026
 Action compile: Peak memory pool usage is 133 MB
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v". 
+Parse module hierarchy of project 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/temp_projects/Main_Flow/Main_Flow.pds' (ADS Parser)
+I: Flow-6004: Design file modified: "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v". 
