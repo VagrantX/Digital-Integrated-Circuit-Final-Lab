@@ -575,7 +575,7 @@ module Top #(
     wire signed [17:0]  rd_filtered_data; // Q12.6, 18 bits signed
 
     wire signed [11:0] rd_filtered_q12 = (rd_filtered_data < 0) ?
-        -((-rd_filtered_data + 18'd32) >> 6) : ((rd_filtered_data + 18'sd32) >> 6);
+        -((-rd_filtered_data + 18'd32) >> 6) : ((rd_filtered_data + 18'sd32) >> 6);//这里q12没有被使用
 
     BRAM2 u_filtered_data (
         .wr_data(wr_filtered_data),     // input [17:0]
@@ -584,7 +584,7 @@ module Top #(
         .wr_clk(core_clk),              // input
         .wr_rst(~core_rstn),            // input
         .rd_addr(rd_filtered_addr),     // input [11:0]
-        .rd_data(rd_filtered_data),     // output [17:0]
+        .rd_data(rd_filtered_q12),     // output [17:0]
         .rd_clk(clk),                   // input
         .rd_rst(~sys_rstn)              // input
     );
