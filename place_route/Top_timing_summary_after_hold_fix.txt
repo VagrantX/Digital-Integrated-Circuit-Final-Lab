@@ -5,14 +5,14 @@ Setup Summary(Slow Corner):
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                          6.888       0.000              0           8992
+ clk                    clk                          6.763       0.000              0           9321
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                        clk                          8.392       0.000              0              1
+                        clk                          7.981       0.000              0            115
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                    43.450       0.000              0            196
+                                                    28.248       0.000              0           5161
  clk                    clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     7.312       0.000              0              3
+                                                     6.904       0.000              0              5
 ====================================================================================================
 
 Hold Summary(Slow Corner):
@@ -20,14 +20,14 @@ Hold Summary(Slow Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                          0.127       0.000              0           8992
+ clk                    clk                          0.156       0.000              0           9321
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                        clk                          0.352       0.000              0              1
+                        clk                          0.212       0.000              0            115
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     0.364       0.000              0            196
+                                                     0.209       0.000              0           5161
  clk                    clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     0.399       0.000              0              3
+                                                     0.198       0.000              0              5
 ====================================================================================================
 
 Recovery Summary(Slow Corner):
@@ -35,10 +35,10 @@ Recovery Summary(Slow Corner):
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                         16.336       0.000              0             38
+ clk                    clk                         15.776       0.000              0            166
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                    46.573       0.000              0             46
+                                                    45.088       0.000              0           1136
 ====================================================================================================
 
 Removal Summary(Slow Corner):
@@ -46,10 +46,10 @@ Removal Summary(Slow Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                          0.721       0.000              0             38
+ clk                    clk                          0.817       0.000              0            166
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     0.455       0.000              0             46
+                                                     0.321       0.000              0           1136
 ====================================================================================================
 
 Minimum Pulse Width Summary(Slow Corner):
@@ -64,14 +64,14 @@ Setup Summary(Fast Corner):
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                          7.587       0.000              0           8992
+ clk                    clk                          7.508       0.000              0           9321
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                        clk                          8.817       0.000              0              1
+                        clk                          8.503       0.000              0            115
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                    44.588       0.000              0            196
+                                                    32.497       0.000              0           5161
  clk                    clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     7.651       0.000              0              3
+                                                     7.245       0.000              0              5
 ====================================================================================================
 
 Hold Summary(Fast Corner):
@@ -79,14 +79,14 @@ Hold Summary(Fast Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                          0.120       0.000              0           8992
+ clk                    clk                          0.183       0.000              0           9321
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                        clk                          0.343       0.000              0              1
+                        clk                          0.222       0.000              0            115
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     0.317       0.000              0            196
+                                                     0.185       0.000              0           5161
  clk                    clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     0.403       0.000              0              3
+                                                     0.209       0.000              0              5
 ====================================================================================================
 
 Recovery Summary(Fast Corner):
@@ -94,10 +94,10 @@ Recovery Summary(Fast Corner):
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                         16.877       0.000              0             38
+ clk                    clk                         16.475       0.000              0            166
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                    47.055       0.000              0             46
+                                                    45.876       0.000              0           1136
 ====================================================================================================
 
 Removal Summary(Fast Corner):
@@ -105,10 +105,10 @@ Removal Summary(Fast Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- clk                    clk                          0.652       0.000              0             38
+ clk                    clk                          0.730       0.000              0            166
  clk|u_pll/u_pll_e1/CLKOUT0_Inferred
                         clk|u_pll/u_pll_e1/CLKOUT0_Inferred
-                                                     0.418       0.000              0             46
+                                                     0.346       0.000              0           1136
 ====================================================================================================
 
 Minimum Pulse Width Summary(Fast Corner):

@@ -146,6 +146,9 @@
             <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 25)] Analyzing module goertzel_measurement (library work)</data>
         </row>
         <row>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 297)] Analyzing module sqrt (library work)</data>
+        </row>
+        <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/pulse_sync.v</data>
         </row>
         <row>
@@ -5296,7 +5299,13 @@
     FRAME_LEN = 32'b00000000000000000001000000000000</data>
         </row>
         <row>
-            <data message="7">Verilog-4072: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 121)] sqrt is referenced to undefined module</data>
+            <data message="4">Verilog-0004: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 131)] Elaborating instance u_sqrt</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 297)] Elaborating module sqrt</data>
+        </row>
+        <row>
+            <data message="7">Verilog-4042: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 160)] Cannot mix blocking and non-blocking assignments to variable pw_left</data>
         </row>
     </table>
 </tables>

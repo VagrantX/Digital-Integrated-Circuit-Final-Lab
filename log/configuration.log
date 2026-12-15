@@ -204,3 +204,148 @@ Cable index 0:USB Cable II/fffffffffffffffe
 [Debug] [2026-12-13 13:28:39] Log::Print : The done bit is 1
 [Debug] [2026-12-13 13:28:39] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
 [Info] [2026-12-13 13:29:03] /***************************End Configration***************************/
+[Info] [2026-12-14 20:23:59] /***************************Start Configuration***************************/
+[Info] [2026-12-14 20:23:59] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-14 20:23:59] Version: 146967
+[Info] [2026-12-14 20:24:00] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-14 20:24:00] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-14 20:24:03] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-14 20:24:03] Client Local host name:Vagrant
+[Debug] [2026-12-14 20:24:03] Client Local Address:10.25.105.228
+[Debug] [2026-12-14 20:24:03] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-14 20:24:03] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-14 20:24:03] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-14 20:24:03] Finish.
+[Info] [2026-12-14 20:24:03] Connect server succeeded
+[Debug] [2026-12-14 20:24:03] Send RPC:1
+[Debug] [2026-12-14 20:24:03] Send cmd [check version information:40004] OK
+[Debug] [2026-12-14 20:24:03] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-14 20:24:04] Send RPC:2
+[Debug] [2026-12-14 20:24:04] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-14 20:24:04] Begin to send initialize chain cmd...
+[Debug] [2026-12-14 20:24:04] Send RPC:3
+[Debug] [2026-12-14 20:24:04] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-14 20:24:04] End to send initialize chain cmd.
+[Debug] [2026-12-14 20:24:04] COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-12-14 20:24:04] Log::Print : COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-12-14 20:24:05] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-12-14 20:24:05] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-14 20:24:05] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-12-14 20:24:06] begin the exec of open cable cmd...
+[Debug] [2026-12-14 20:24:06] Begin to deal with chain from server...
+[Debug] [2026-12-14 20:24:06] Begin to set user chain...
+[Debug] [2026-12-14 20:24:06] End to set user chain.
+[Debug] [2026-12-14 20:24:06] Begin to update graphic item and tree item ...
+[Debug] [2026-12-14 20:24:06] End to update graphic item and tree item ...
+[Debug] [2026-12-14 20:24:06] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-14 20:24:06] Log::Print : PGL22G
+[Debug] [2026-12-14 20:24:06] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-14 20:24:08] set OpenLastPath: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit
+[Debug] [2026-12-14 20:24:08] begin to get device info from CFG file...
+[Debug] [2026-12-14 20:24:08] end to get device info from CFG file...
+[Debug] [2026-12-14 20:24:08] Begin to update graphic item and tree item ...
+[Debug] [2026-12-14 20:24:08] End to update graphic item and tree item ...
+[Debug] [2026-12-14 20:24:08] Begin to update graphic item and tree item ...
+[Debug] [2026-12-14 20:24:08] End to update graphic item and tree item ...
+[Debug] [2026-12-14 20:24:08] End to deal wiht chain from server.
+[Debug] [2026-12-14 20:24:08] end the exec of open cable cmd.
+[Debug] [2026-12-14 20:24:08] COMMAND[Open config cable] execute successfully, takes 4.2 secs.
+[Debug] [2026-12-14 20:24:08] Log::Print : COMMAND[Open config cable] execute successfully, takes 4.2 secs.
+[Debug] [2026-12-14 20:24:12] Begin to send programming cmd...
+[Debug] [2026-12-14 20:24:12] Send RPC:4
+[Debug] [2026-12-14 20:24:12] Begin to send program data.
+[Debug] [2026-12-14 20:24:12] End to send program data.
+[Debug] [2026-12-14 20:24:12] Send cmd [Program:20002] OK
+[Debug] [2026-12-14 20:24:12] The value of Progress is 6
+[Debug] [2026-12-14 20:24:13] The value of Progress is 10
+[Debug] [2026-12-14 20:24:13] The value of Progress is 15
+[Debug] [2026-12-14 20:24:13] The value of Progress is 20
+[Debug] [2026-12-14 20:24:13] The value of Progress is 25
+[Debug] [2026-12-14 20:24:13] The value of Progress is 30
+[Debug] [2026-12-14 20:24:13] The value of Progress is 35
+[Debug] [2026-12-14 20:24:13] The value of Progress is 40
+[Debug] [2026-12-14 20:24:13] The value of Progress is 45
+[Debug] [2026-12-14 20:24:13] The value of Progress is 50
+[Debug] [2026-12-14 20:24:13] The value of Progress is 55
+[Debug] [2026-12-14 20:24:13] The value of Progress is 60
+[Debug] [2026-12-14 20:24:13] The value of Progress is 65
+[Debug] [2026-12-14 20:24:13] The value of Progress is 70
+[Debug] [2026-12-14 20:24:13] The value of Progress is 75
+[Debug] [2026-12-14 20:24:13] The value of Progress is 80
+[Debug] [2026-12-14 20:24:13] The value of Progress is 85
+[Debug] [2026-12-14 20:24:13] The value of Progress is 90
+[Debug] [2026-12-14 20:24:13] The value of Progress is 95
+[Debug] [2026-12-14 20:24:13] The value of Progress is 100
+[Debug] [2026-12-14 20:24:13] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-14 20:24:13] End to send programming cmd.
+[Debug] [2026-12-14 20:24:13] Log::Print : The done bit is 1
+[Debug] [2026-12-14 20:24:13] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-14 20:26:54] Begin to send programming cmd...
+[Debug] [2026-12-14 20:26:54] Send RPC:5
+[Debug] [2026-12-14 20:26:54] Begin to send program data.
+[Debug] [2026-12-14 20:26:54] End to send program data.
+[Debug] [2026-12-14 20:26:54] Send cmd [Program:20002] OK
+[Error] [2026-12-14 20:27:01] fail to exec Program cmd...
+[Debug] [2026-12-14 20:27:01] End to send programming cmd.
+[Error] [2026-12-14 20:27:01] MsgOut: JtagServer-0311: Init in IR is not high.
+[Error] [2026-12-14 20:27:01] MsgOut: Configuration-0008: The command 'Program' execute fail.
+[Debug] [2026-12-14 20:27:09] Begin to send programming cmd...
+[Debug] [2026-12-14 20:27:09] Send RPC:6
+[Debug] [2026-12-14 20:27:09] Begin to send program data.
+[Debug] [2026-12-14 20:27:09] End to send program data.
+[Debug] [2026-12-14 20:27:09] Send cmd [Program:20002] OK
+[Debug] [2026-12-14 20:27:09] The value of Progress is 6
+[Debug] [2026-12-14 20:27:09] The value of Progress is 10
+[Debug] [2026-12-14 20:27:09] The value of Progress is 15
+[Debug] [2026-12-14 20:27:09] The value of Progress is 20
+[Debug] [2026-12-14 20:27:09] The value of Progress is 25
+[Debug] [2026-12-14 20:27:09] The value of Progress is 30
+[Debug] [2026-12-14 20:27:09] The value of Progress is 35
+[Debug] [2026-12-14 20:27:09] The value of Progress is 40
+[Debug] [2026-12-14 20:27:09] The value of Progress is 45
+[Debug] [2026-12-14 20:27:09] The value of Progress is 50
+[Debug] [2026-12-14 20:27:09] The value of Progress is 55
+[Debug] [2026-12-14 20:27:09] The value of Progress is 60
+[Debug] [2026-12-14 20:27:09] The value of Progress is 65
+[Debug] [2026-12-14 20:27:09] The value of Progress is 70
+[Debug] [2026-12-14 20:27:09] The value of Progress is 75
+[Debug] [2026-12-14 20:27:09] The value of Progress is 80
+[Debug] [2026-12-14 20:27:09] The value of Progress is 85
+[Debug] [2026-12-14 20:27:09] The value of Progress is 90
+[Debug] [2026-12-14 20:27:09] The value of Progress is 95
+[Debug] [2026-12-14 20:27:09] The value of Progress is 100
+[Debug] [2026-12-14 20:27:09] COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-14 20:27:09] End to send programming cmd.
+[Debug] [2026-12-14 20:27:09] Log::Print : The done bit is 1
+[Debug] [2026-12-14 20:27:09] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-14 20:27:41] Begin to send programming cmd...
+[Debug] [2026-12-14 20:27:41] Send RPC:7
+[Debug] [2026-12-14 20:27:41] Begin to send program data.
+[Debug] [2026-12-14 20:27:41] End to send program data.
+[Debug] [2026-12-14 20:27:41] Send cmd [Program:20002] OK
+[Debug] [2026-12-14 20:27:41] The value of Progress is 6
+[Debug] [2026-12-14 20:27:41] The value of Progress is 10
+[Debug] [2026-12-14 20:27:41] The value of Progress is 15
+[Debug] [2026-12-14 20:27:41] The value of Progress is 20
+[Debug] [2026-12-14 20:27:41] The value of Progress is 25
+[Debug] [2026-12-14 20:27:41] The value of Progress is 30
+[Debug] [2026-12-14 20:27:41] The value of Progress is 35
+[Debug] [2026-12-14 20:27:41] The value of Progress is 40
+[Debug] [2026-12-14 20:27:41] The value of Progress is 45
+[Debug] [2026-12-14 20:27:41] The value of Progress is 50
+[Debug] [2026-12-14 20:27:41] The value of Progress is 55
+[Debug] [2026-12-14 20:27:41] The value of Progress is 60
+[Debug] [2026-12-14 20:27:41] The value of Progress is 65
+[Debug] [2026-12-14 20:27:41] The value of Progress is 70
+[Debug] [2026-12-14 20:27:42] The value of Progress is 75
+[Debug] [2026-12-14 20:27:42] The value of Progress is 80
+[Debug] [2026-12-14 20:27:42] The value of Progress is 85
+[Debug] [2026-12-14 20:27:42] The value of Progress is 90
+[Debug] [2026-12-14 20:27:42] The value of Progress is 95
+[Debug] [2026-12-14 20:27:42] The value of Progress is 100
+[Debug] [2026-12-14 20:27:42] COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-14 20:27:42] End to send programming cmd.
+[Debug] [2026-12-14 20:27:42] Log::Print : The done bit is 1
+[Debug] [2026-12-14 20:27:42] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
