@@ -1,0 +1,1 @@
+Verilog-4163: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v(line number: 98)] Global declarations are illegal in verilog, Enable SystemVerilog features first.
