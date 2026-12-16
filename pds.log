@@ -41270,3 +41270,242 @@ Mapping instance u_pll/u_pll_e1/goppll to PLL_82_195.
 Phase 1.1 1st GP placement started.
 Design Utilization : 40%.
 First map gop timing takes 0.36 sec
+Worst slack after clock region global placement is 2656
+Wirelength after clock region global placement is 103420 and checksum is D7F2310CC0A06947.
+1st GP placement takes 5.95 sec.
+
+Phase 1.2 Clock placement started.
+Mapping instance clkbufg_0/gopclkbufg to USCM_74_104.
+Mapping instance clkbufg_1/gopclkbufg to USCM_74_105.
+Clock placement takes 1.02 sec.
+
+Wirelength after Pre Global Placement is 365376 and checksum is B8FF199AC0322EA.
+Pre global placement takes 7.22 sec.
+
+Phase 2 Global placement started.
+Phase 2.1 Fixed placement started.
+Placed fixed group with base inst ad_clk_obuf/opit_1 on IOL_151_118.
+Placed fixed group with base inst ad_data_ibuf[0]/opit_1 on IOL_151_13.
+Placed fixed group with base inst ad_data_ibuf[1]/opit_1 on IOL_151_110.
+Placed fixed group with base inst ad_data_ibuf[2]/opit_1 on IOL_151_109.
+Placed fixed group with base inst ad_data_ibuf[3]/opit_1 on IOL_151_106.
+Placed fixed group with base inst ad_data_ibuf[4]/opit_1 on IOL_151_105.
+Placed fixed group with base inst ad_data_ibuf[5]/opit_1 on IOL_151_90.
+Placed fixed group with base inst ad_data_ibuf[6]/opit_1 on IOL_151_89.
+Placed fixed group with base inst ad_data_ibuf[7]/opit_1 on IOL_151_102.
+Placed fixed group with base inst ad_data_ibuf[8]/opit_1 on IOL_151_101.
+Placed fixed group with base inst ad_data_ibuf[9]/opit_1 on IOL_151_114.
+Placed fixed group with base inst clk_ibuf/opit_1 on IOL_151_198.
+Placed fixed group with base inst keys_ibuf[0]/opit_1 on IOL_7_206.
+Placed fixed group with base inst keys_ibuf[1]/opit_1 on IOL_7_198.
+Placed fixed group with base inst keys_ibuf[2]/opit_1 on IOL_7_205.
+Placed fixed group with base inst keys_ibuf[3]/opit_1 on IOL_7_238.
+Placed fixed group with base inst keys_ibuf[4]/opit_1 on IOL_7_234.
+Placed fixed group with base inst keys_ibuf[5]/opit_1 on IOL_7_230.
+Placed fixed group with base inst keys_ibuf[6]/opit_1 on IOL_7_214.
+Placed fixed group with base inst led_obuf[0]/opit_1 on IOL_7_326.
+Placed fixed group with base inst led_obuf[1]/opit_1 on IOL_7_325.
+Placed fixed group with base inst led_obuf[2]/opit_1 on IOL_7_294.
+Placed fixed group with base inst led_obuf[3]/opit_1 on IOL_7_293.
+Placed fixed group with base inst led_obuf[4]/opit_1 on IOL_7_366.
+Placed fixed group with base inst led_obuf[5]/opit_1 on IOL_7_361.
+Placed fixed group with base inst led_obuf[6]/opit_1 on IOL_7_362.
+Placed fixed group with base inst led_obuf[7]/opit_1 on IOL_7_349.
+Placed fixed group with base inst rstn_ibuf/opit_1 on IOL_7_229.
+Placed fixed group with base inst seg_data_obuf[0]/opit_1 on IOL_151_209.
+Placed fixed group with base inst seg_data_obuf[1]/opit_1 on IOL_151_225.
+Placed fixed group with base inst seg_data_obuf[2]/opit_1 on IOL_151_210.
+Placed fixed group with base inst seg_data_obuf[3]/opit_1 on IOL_151_161.
+Placed fixed group with base inst seg_data_obuf[4]/opit_1 on IOL_151_158.
+Placed fixed group with base inst seg_data_obuf[5]/opit_1 on IOL_151_145.
+Placed fixed group with base inst seg_data_obuf[6]/opit_1 on IOL_151_226.
+Placed fixed group with base inst seg_data_obuf[7]/opit_1 on IOL_151_157.
+Placed fixed group with base inst seg_sel_obuf[0]/opit_1 on IOL_151_197.
+Placed fixed group with base inst seg_sel_obuf[1]/opit_1 on IOL_151_173.
+Placed fixed group with base inst seg_sel_obuf[2]/opit_1 on IOL_151_162.
+Placed fixed group with base inst seg_sel_obuf[3]/opit_1 on IOL_151_133.
+Placed fixed group with base inst sw_ibuf[0]/opit_1 on IOL_7_210.
+Placed fixed group with base inst sw_ibuf[1]/opit_1 on IOL_7_197.
+Placed fixed group with base inst sw_ibuf[2]/opit_1 on IOL_7_226.
+Placed fixed group with base inst sw_ibuf[3]/opit_1 on IOL_7_233.
+Placed fixed group with base inst sw_ibuf[4]/opit_1 on IOL_7_213.
+Placed fixed group with base inst sw_ibuf[5]/opit_1 on IOL_7_241.
+Placed fixed group with base inst sw_ibuf[6]/opit_1 on IOL_7_237.
+Placed fixed group with base inst sw_ibuf[7]/opit_1 on IOL_7_242.
+Placed fixed group with base inst uart_rx_ibuf/opit_1 on IOL_151_285.
+Placed fixed group with base inst uart_tx_obuf/opit_1 on IOL_151_286.
+Placed fixed instance clkbufg_0/gopclkbufg on USCM_74_104.
+Placed fixed instance clkbufg_1/gopclkbufg on USCM_74_105.
+Placed fixed instance u_pll/u_pll_e1/goppll on PLL_82_195.
+Placed fixed instance BKCL_auto_0 on BKCL_2_268.
+Placed fixed instance BKCL_auto_1 on BKCL_2_144.
+Placed fixed instance BKCL_auto_2 on BKCL_154_268.
+Placed fixed instance BKCL_auto_3 on BKCL_154_144.
+Placed fixed instance BKCL_auto_4 on BKCL_154_20.
+Fixed placement takes 0.20 sec.
+
+Phase 2.2 Process placement started.
+Process placement takes 0.00 sec.
+
+Phase 2.3 IO placement started.
+IO placement takes 0.02 sec.
+
+Phase 2.4 2nd GP placement started.
+Run super clustering :
+	Initial slack 3092.
+	3 iterations finished.
+	Final slack 6368.
+Super clustering done.
+Design Utilization : 40%.
+Worst slack after global placement is 5705
+2nd GP placement takes 4.70 sec.
+
+Wirelength after global placement is 109551 and checksum is F109310FAF1B90C4.
+Global placement takes 4.94 sec.
+
+Phase 3 Post global placement started.
+Phase 3.1 Macro cell placement started.
+I: Process macros using "Greedy".
+Wirelength after macro cell placement is 116983 and checksum is 5C7C8A7A67CCDE76.
+Macro cell placement takes 0.00 sec.
+
+Phase 3.2 3rd GP placement started.
+Run super clustering :
+	Initial slack 3092.
+	3 iterations finished.
+	Final slack 6368.
+Super clustering done.
+Design Utilization : 40%.
+Worst slack after post global placement is 5696
+3rd GP placement takes 4.31 sec.
+
+Wirelength after post global placement is 119776 and checksum is 5352C1059EC5C43B.
+Post global placement takes 4.31 sec.
+
+Phase 4 Legalization started.
+The average distance in LP is 0.403226.
+Wirelength after legalization is 124229 and checksum is DA032C0BC0A9655E.
+Legalization takes 0.28 sec.
+
+Phase 5 Timing-driven detailed placement started.
+Phase 5.1 Replication placement started.
+Worst slack before Replication Place is 6724.
+Replication placement takes 0.33 sec.
+
+Wirelength after replication placement is 124229 and checksum is DA032C0BC0A9655E.
+Phase 5.2 DP placement started.
+Legalized cost 6724.000000.
+The detailed placement ends at 0th iteration.
+DP placement takes 0.23 sec.
+
+Wirelength after detailed placement is 124229 and checksum is DA032C0BC0A9655E.
+Timing-driven detailed placement takes 0.59 sec.
+
+Worst slack is 6939, TNS after placement is 0.
+Placement done.
+Total placement takes 20.39 sec.
+Finished placement.
+
+Routing started.
+Building routing graph takes 0.62 sec.
+Worst slack is 6939, TNS before global route is 0.
+Processing design graph takes 0.75 sec.
+Total memory for routing:
+	52.882530 M.
+Total nets for routing : 11115.
+Global Routing step 1 processed 0 nets, it takes 0.06 sec.
+Rcf routing step 1 processed 0 nets, it takes 0.00 sec.
+Rcf routing step 2 processed 0 nets, it takes 0.00 sec.
+Rcf routing step 3 processed 0 nets, it takes 0.00 sec.
+Unrouted nets 0 at the end of iteration 0.
+Global Routing step 1 processed 28 nets, it takes 0.02 sec.
+Unrouted nets 47 at the end of iteration 0.
+Unrouted nets 32 at the end of iteration 1.
+Unrouted nets 29 at the end of iteration 2.
+Unrouted nets 27 at the end of iteration 3.
+Unrouted nets 24 at the end of iteration 4.
+Unrouted nets 22 at the end of iteration 5.
+Unrouted nets 22 at the end of iteration 6.
+Unrouted nets 16 at the end of iteration 7.
+Unrouted nets 14 at the end of iteration 8.
+Unrouted nets 13 at the end of iteration 9.
+Unrouted nets 12 at the end of iteration 10.
+Unrouted nets 8 at the end of iteration 11.
+Unrouted nets 6 at the end of iteration 12.
+Unrouted nets 4 at the end of iteration 13.
+Unrouted nets 4 at the end of iteration 14.
+Unrouted nets 4 at the end of iteration 15.
+Unrouted nets 4 at the end of iteration 16.
+Unrouted nets 6 at the end of iteration 17.
+Unrouted nets 3 at the end of iteration 18.
+Unrouted nets 2 at the end of iteration 19.
+Unrouted nets 2 at the end of iteration 20.
+Unrouted nets 2 at the end of iteration 21.
+Unrouted nets 1 at the end of iteration 22.
+Unrouted nets 1 at the end of iteration 23.
+Unrouted nets 1 at the end of iteration 24.
+Unrouted nets 1 at the end of iteration 25.
+Unrouted nets 1 at the end of iteration 26.
+Unrouted nets 1 at the end of iteration 27.
+Unrouted nets 1 at the end of iteration 28.
+Unrouted nets 1 at the end of iteration 29.
+Unrouted nets 1 at the end of iteration 30.
+Unrouted nets 1 at the end of iteration 31.
+Unrouted nets 1 at the end of iteration 32.
+Unrouted nets 1 at the end of iteration 33.
+Unrouted nets 1 at the end of iteration 34.
+Unrouted nets 1 at the end of iteration 35.
+Unrouted nets 1 at the end of iteration 36.
+Unrouted nets 1 at the end of iteration 37.
+Unrouted nets 1 at the end of iteration 38.
+Unrouted nets 1 at the end of iteration 39.
+Unrouted nets 1 at the end of iteration 40.
+Unrouted nets 0 at the end of iteration 41.
+Global Routing step 2 processed 142 nets, it takes 3.69 sec.
+Unrouted nets 273 at the end of iteration 0.
+Unrouted nets 134 at the end of iteration 1.
+Unrouted nets 89 at the end of iteration 2.
+Unrouted nets 50 at the end of iteration 3.
+Unrouted nets 30 at the end of iteration 4.
+Unrouted nets 26 at the end of iteration 5.
+Unrouted nets 19 at the end of iteration 6.
+Unrouted nets 10 at the end of iteration 7.
+Unrouted nets 9 at the end of iteration 8.
+Unrouted nets 2 at the end of iteration 9.
+Unrouted nets 0 at the end of iteration 10.
+Global Routing step 3 processed 461 nets, it takes 2.56 sec.
+Global routing takes 6.31 sec.
+Total 13259 subnets.
+    forward max bucket size 2775 , backward 265.
+        Unrouted nets 9291 at the end of iteration 0.
+    route iteration 0, CPU time elapsed 2.390625 sec.
+    forward max bucket size 3256 , backward 345.
+        Unrouted nets 7875 at the end of iteration 1.
+    route iteration 1, CPU time elapsed 2.359375 sec.
+    forward max bucket size 4919 , backward 610.
+        Unrouted nets 6600 at the end of iteration 2.
+    route iteration 2, CPU time elapsed 2.375000 sec.
+    forward max bucket size 4327 , backward 1026.
+        Unrouted nets 5585 at the end of iteration 3.
+    route iteration 3, CPU time elapsed 2.843750 sec.
+    forward max bucket size 3193 , backward 1392.
+        Unrouted nets 4838 at the end of iteration 4.
+    route iteration 4, CPU time elapsed 2.937500 sec.
+    forward max bucket size 2491 , backward 1099.
+        Unrouted nets 4160 at the end of iteration 5.
+    route iteration 5, CPU time elapsed 2.921875 sec.
+    forward max bucket size 2644 , backward 1257.
+        Unrouted nets 4069 at the end of iteration 6.
+    route iteration 6, CPU time elapsed 2.453125 sec.
+    forward max bucket size 976 , backward 1290.
+        Unrouted nets 3632 at the end of iteration 7.
+    route iteration 7, CPU time elapsed 2.093750 sec.
+    forward max bucket size 1812 , backward 1098.
+        Unrouted nets 3068 at the end of iteration 8.
+    route iteration 8, CPU time elapsed 1.718750 sec.
+    forward max bucket size 1824 , backward 864.
+        Unrouted nets 2553 at the end of iteration 9.
+    route iteration 9, CPU time elapsed 1.531250 sec.
+    forward max bucket size 2272 , backward 831.
+        Unrouted nets 2099 at the end of iteration 10.
+    route iteration 10, CPU time elapsed 1.265625 sec.
