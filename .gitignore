@@ -1,2 +1,24 @@
-simulation/*.vcd
-simulation/*.vcd
+# Log files
+*.log
+*.log.*
+log/
+logbackup/
+
+# Temporary files
+*.lock
+*.tmp
+*.bak
+
+# Simulation files
+*.vcd
+*.fst
+*.wlf
+*.vvp
+
+# IDE generated files
+.dide/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
