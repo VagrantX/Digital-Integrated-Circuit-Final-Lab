@@ -72,11 +72,8 @@ module Control #(
 
     // key[3] --- view harmonic signal 0/1/2/3
     reg [1:0]  signal_select = 2'd0;
-    //======================================================================
-    // TODO: signal_select cycles 0->1->2->3->0 on each key[3] press
-    //   - display_signal_idx: force 0 when display_mode==1 (viewing filter);
-    //     otherwise output signal_select
-    //======================================================================
+   
+
     always @(posedge clk or negedge rst_n) begin
         if(!rst_n) begin
             signal_select <= 2'd0;
@@ -85,7 +82,7 @@ module Control #(
         end
     end
 
-    assign display_signal_idx = display_mode ? 0 : signal_select; // TODO: replace with correct logic
+    assign display_signal_idx = display_mode ? 0 : signal_select;
 
     // key[2] -- view harmonic signal frequency (default) / amplitude (long press)
     assign display_signal_mode = ~keys_stabled[2];
@@ -94,25 +91,14 @@ module Control #(
     reg measure_start_r = 1'b0;
 
     always @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
+        if (!rst_n)
             measure_start_r <= 1'b0;
-        end else begin
-            measure_start_r <= key1_pressdown ? (~measure_start_r) : measure_start_r;
-        end
+        else 
+            measure_start_r <= key1_pressdown ? ~measure_start_r : measure_start_r;
     end
 
     assign measure_start = measure_start_r;
 
-
-    // LED output logic
-    //======================================================================
-    // TODO:
-    //   1) led[6]: toggle on each measure_done pulse
-    //   2) led[3]: follow display_signal_idx
-    //        i=0 off; i=1 solid on;
-    //        i=2 toggle every 1s (1s on / 1s off);
-    //        i=3 toggle every 0.5s (0.5s on / 0.5s off)
-    //======================================================================
     localparam integer CYCLES_500MS = CLK_FREQ / 2;
     localparam integer CNT_W = $clog2(CYCLES_500MS);
     localparam [CNT_W-1:0] COUNT_500MS = CYCLES_500MS - 1;
@@ -138,8 +124,7 @@ module Control #(
         end
     end
 
-    reg led3_state;
-    reg led6_state;
+    reg led3_state, led6_state;
     assign led[3] = led3_state;
     assign led[6] = led6_state;
 

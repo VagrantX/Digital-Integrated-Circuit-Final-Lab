@@ -14,19 +14,8 @@ localparam [1:0] MODE_UNSIGNED = 2'b00;
 localparam [1:0] MODE_SIGNED = 2'b01;
 localparam [1:0] MODE_HEX = 2'b10;
 
-//==========================================================================
-// TODO: 4-digit 7-segment dynamic scan + value decode
-//   Interface contract:
-//     - value[12:0] + mode select what to display
-//     - MODE_UNSIGNED / MODE_SIGNED: decimal of abs(value) (0..8191);
-//       in SIGNED mode, dp = ~value[12] (sign indicator)
-//     - MODE_HEX: 4 hex digits, seg_num_3..0 = nibbles of value[12:0]
-//     - seg_sel: one-hot rotate (SEG_SEL_0->1->2->3->0), ~every 20ms
-//     - seg_data: {dp, 7-seg code}, active-low segments (0 = on)
-//==========================================================================
-localparam SCAN_CLK_CNT = CLK_FREQ / 1000 - 1;
-reg [0:$clog2(SCAN_CLK_CNT)] clk_cnt = 0;
-wire scan_next = (clk_cnt == SCAN_CLK_CNT);
+reg [0:$clog2(SEG_FLASH_DUR) - 1] clk_cnt = 0;
+wire scan_next = (clk_cnt == SEG_FLASH_DUR);
 
 always @(posedge clk) begin
    if(~rstn) 
@@ -42,10 +31,10 @@ always @(posedge clk) begin
       seg_sel <= {seg_sel[2:0], seg_sel[3]};
 end
 
-reg [3:0]   seg_num_0 = 4'b0;
-reg [3:0]   seg_num_1 = 4'b0;
-reg [3:0]   seg_num_2 = 4'b0;
-reg [3:0]   seg_num_3 = 4'b0;
+reg  [3:0]  seg_num_0 = 4'b0;
+reg  [3:0]  seg_num_1 = 4'b0;
+reg  [3:0]  seg_num_2 = 4'b0;
+reg  [3:0]  seg_num_3 = 4'b0;
 wire        is_negative = (mode == MODE_SIGNED) && value[12];
 wire [12:0] abs = is_negative ? -value : value;
 wire [15:0] bcd_value = bin_to_bcd(abs);

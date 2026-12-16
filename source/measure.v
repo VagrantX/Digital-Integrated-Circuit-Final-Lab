@@ -44,7 +44,7 @@ module goertzel_measurement #(
 
     localparam integer FS_DEC       = 2500000;  // 2.5 MHz: 10 MHz ADC / 4 decimation
     localparam integer THRESH_SHIFT = 4;       // drop peaks below max power * 2^-4
-    localparam integer ROM_DEPTH    = 821;      // coeff ROM lines (bin 0..820)
+    localparam integer ROM_DEPTH    = 822;      // coeff ROM lines (bin 0..820)
 
     localparam [2:0] S_LOAD     = 3'd0;
     localparam [2:0] S_RUN0     = 3'd1;
@@ -59,90 +59,133 @@ module goertzel_measurement #(
     assign busy = (state == S_RUN);
 
     reg signed [17:0] coeff_rom [0:ROM_DEPTH-1];
-    initial begin
-        $readmemh("../source/goertzel_2cos_q16.mem", coeff_rom);
-    end
+    initial $readmemh("../source/goertzel_2cos_q16.mem", coeff_rom);
+
+    reg signed [17:0] hann_rom [0:FRAME_LEN-1];
+    initial $readmemh("../source/hann_q16.mem", hann_rom);
 
     reg  [9:0]         bin; 
     reg                core_start;
-    wire               core_valid = busy && filter_valid;
-    wire signed [17:0] core_data = filter_data;
+    reg                core_valid;
+    reg  signed [17:0] core_data;
     reg  signed [17:0] core_coeff;
     wire [65:0]        core_power;
+    wire signed [32:0] core_state1, core_state2;
+    wire               core_busy;
     wire               core_error;
     wire               core_done;
     wire               core_finished = core_done || core_error;
 
-    goertzel_core #(.FRAME_LEN(FRAME_LEN)) u_core (
-        .clk(clk), .rst_n(rst_n),
-        .start(core_start),
-        .sample_valid(core_valid),
-        .sample_data(core_data),
-        .coefficient(core_coeff),
-        .power(core_power),
-        .state1(), .state2(),
-        .error(core_error),
-        .busy(), .done(core_done)
-    );
- 
-    localparam integer STATE_FRAC_BITS = 4;
-    localparam integer AMP_SHIFT = $clog2(FRAME_LEN / 2);
-    localparam integer TOTAL_SHIFT = AMP_SHIFT + STATE_FRAC_BITS;
     localparam integer CNT_W = (FRAME_LEN > 1) ? $clog2(FRAME_LEN) : 1;
     localparam [CNT_W - 1:0] LAST_SAMPLE = FRAME_LEN - 1;
-    reg [CNT_W - 1:0] cnt;
-    wire last_sample = core_valid && (cnt == LAST_SAMPLE);
+    reg        [CNT_W - 1:0] cnt;
 
-    reg  [65:0] pw0;
-    reg  [65:0] pw1;
-    reg  [65:0] pw2;
+    wire sample_accept = busy && filter_valid;
+    wire last_sample = sample_accept && (cnt == LAST_SAMPLE);
+    reg signed [17:0] hann_coeff;
+
+    // Q11.6 * Q1.16 -> Q13.22. Round ties away from zero back to Q11.6.
+    wire signed [35:0] hann_product = core_data * hann_coeff;
+    wire signed [35:0] hann_rounded = hann_product +
+                                      (hann_product[35] ? 36'sd32767 : 36'sd32768);
+    wire signed [17:0] windowed_data = hann_rounded >>> 16;
+
+    goertzel_core #(.FRAME_LEN(FRAME_LEN)) u_core (
+        .clk         (clk),
+        .rst_n       (rst_n),
+        .start       (core_start),
+        .sample_valid(core_valid),
+        .sample_data (windowed_data),
+        .coefficient (core_coeff),
+        .power       (core_power),
+        .state1      (core_state1),
+        .state2      (core_state2),
+        .error       (core_error),
+        .busy        (core_busy),
+        .done        (core_done)
+    );
+
+    localparam integer SCAN_MIN = BIN_MIN - 1;
+    localparam integer SCAN_MAX = BIN_MAX + 1;
+    reg  [65:0] pw0, pw1, pw2;
     reg  [65:0] pw_left;
     reg  [65:0] pw_mid;
     wire [65:0] pw_cur = core_error ? 66'd0 : core_power;
+    wire [67:0] power_sum = pw_left + pw_mid + pw_cur;
+    reg  [67:0] sum0;
+    reg  [67:0] sum1;
+    reg  [67:0] sum2;
 
-    wire        is_mid_peak = (pw_mid > pw_left) && (pw_mid > pw_cur);
-    wire        is_last_peak = (bin == BIN_MAX) && (pw_cur > pw_mid);
-    wire        is_peak = is_mid_peak || is_last_peak;
-    wire [65:0] peak_power = is_last_peak ? pw_cur : pw_mid;
-    wire [9:0]  peak_bin = is_last_peak ? bin : bin-10'd1;
+    wire [65:0] peak_power    = pw_mid;
+    wire [9:0]  peak_bin      = bin - 10'd1;
+    wire        peak_in_range = (peak_bin >= BIN_MIN) && (peak_bin <= BIN_MAX);
+    wire        bin_in_range  = (bin >= BIN_MIN) && (bin <= BIN_MAX);
+    wire        is_peak       = peak_in_range && (pw_mid > pw_left) && (pw_mid >= pw_cur);
+
     reg  [65:0] pw_max;
     wire [65:0] pw_threshold = pw_max >> THRESH_SHIFT;
-    wire        peak0_valid = pw0 > pw_threshold;
-    wire        peak1_valid = pw1 > pw_threshold;
-    wire        peak2_valid = pw2 > pw_threshold;
-    wire [65:0] pw0_valid = peak0_valid ? pw0 : 0;
-    wire [65:0] pw1_valid = peak1_valid ? pw1 : 0;
-    wire [65:0] pw2_valid = peak2_valid ? pw2 : 0;
+    wire        peak0_valid  = pw0 > pw_threshold;
+    wire        peak1_valid  = pw1 > pw_threshold;
+    wire        peak2_valid  = pw2 > pw_threshold;
+    wire [67:0] sum0_valid    = peak0_valid ? sum0 : 0;
+    wire [67:0] sum1_valid    = peak1_valid ? sum1 : 0;
+    wire [67:0] sum2_valid    = peak2_valid ? sum2 : 0;
 
     reg  [9:0]  bin0;
     reg  [9:0]  bin1;
     reg  [9:0]  bin2;
     wire [31:0] freq0_calc = (bin0 * FS_DEC + FRAME_LEN / 2) / FRAME_LEN;
-    wire [31:0] freq1_calc = (bin0 * FS_DEC + FRAME_LEN / 2) / FRAME_LEN;
-    wire [31:0] freq2_calc = (bin0 * FS_DEC + FRAME_LEN / 2) / FRAME_LEN;
+    wire [31:0] freq1_calc = (bin1 * FS_DEC + FRAME_LEN / 2) / FRAME_LEN;
+    wire [31:0] freq2_calc = (bin2 * FS_DEC + FRAME_LEN / 2) / FRAME_LEN;
 
-    reg  [65:0] radicand;
+    localparam integer STATE_FRAC_BITS = 4;
+    localparam integer AMP_COMP = 2;
+    localparam integer AMP_SHIFT = $clog2(FRAME_LEN / (2 * AMP_COMP));
+    localparam integer TOTAL_SHIFT = AMP_SHIFT + STATE_FRAC_BITS;
+    reg  [67:0] sum_selected;
+    wire [68:0] sum_scaled = {sum_selected, 1'b1};
+
+    reg         div_start;
+    wire        div_busy;
+    wire        div_done;
+    wire [68:0] power_corrected;
+
+    div3 u_div3 (
+        .clk      (clk),
+        .rst_n    (rst_n),
+        .start    (div_start),
+        .dividend (sum_scaled),
+        .quotient (power_corrected),
+        .busy     (div_busy),
+        .done     (div_done)
+    );
+
+    wire power_overflow = |power_corrected[68:66];
+    wire [65:0] radicand = power_overflow ? {66{1'b1}} : power_corrected[65:0];
     wire [32:0] ans;
-    wire [31:0] amp = ans >> TOTAL_SHIFT;
+    wire [31:0] amp = ans[32:TOTAL_SHIFT] + ans[TOTAL_SHIFT-1];
+
     reg  [1:0]  sqrt_idx;
-    reg         sqrt_start;
     wire        sqrt_done;
     wire        last_sqrt = (sqrt_idx == 2'd2);
     wire        sqrt_finished = sqrt_done && last_sqrt;
 
     sqrt u_sqrt (
-        .clk(clk),
-        .rst_n(rst_n),
+        .clk     (clk),
+        .rst_n   (rst_n),
         .radicand(radicand),
-        .start(sqrt_start),
-        .ans(ans),
-        .done(sqrt_done)
+        .start   (div_done),
+        .ans     (ans),
+        .done    (sqrt_done)
     );
     
     always @(posedge clk or negedge rst_n) begin
-        if(!rst_n) state <= S_LOAD;
-        else if(!start) state <= S_LOAD;
-        else state <= next_state;
+        if(!rst_n) 
+            state <= S_LOAD;
+        else if(!start)
+            state <= S_LOAD;
+        else            
+            state <= next_state;
     end
 
     always @(*) begin
@@ -152,7 +195,7 @@ module goertzel_measurement #(
             S_RUN:  next_state = (last_sample || core_error) ? S_DRAIN : state;
             S_DRAIN: begin
                 if(core_finished)
-                    next_state = (bin == BIN_MAX) ? S_PUBLISH : S_LOAD;
+                    next_state = (bin == SCAN_MAX) ? S_PUBLISH : S_LOAD;
                 else 
                     next_state = state;
             end
@@ -168,20 +211,23 @@ module goertzel_measurement #(
             ready      <= 1'b0;
             done       <= 1'b0;
             core_start <= 1'b0;
-            sqrt_start <= 1'b0; 
+            core_valid <= 1'b0;
+            div_start <= 1'b0; 
             sqrt_idx   <= 2'd0; 
-            radicand   <= 66'd0;
-            bin        <= BIN_MIN;
+            sum_selected <= 68'd0;
+            bin        <= SCAN_MIN;
             cnt        <= 0;
             {freq0, freq1, freq2}     <= 96'd0;
             {amp0, amp1, amp2}        <= 96'd0;
             {pw0, pw1, pw2}           <= 198'd0;
             {bin0, bin1, bin2}        <= 30'd0;
             {pw_left, pw_mid, pw_max} <= 198'd0;
+            {sum0, sum1, sum2} <= 204'd0;
         end
         else begin
             done       <= 1'b0;
-            sqrt_start <= 1'b0;
+            core_valid <= sample_accept;
+            div_start <= 1'b0;
 
             case (state)    
                 S_LOAD: begin
@@ -192,12 +238,18 @@ module goertzel_measurement #(
                     core_start <= 0;
                     cnt        <= 0;
                 end
-                S_RUN: if(filter_valid && !last_sample) cnt <= cnt + 1'b1;
+                S_RUN: begin
+                     if (sample_accept) begin
+                        core_data  <= filter_data;
+                        hann_coeff <= hann_rom[cnt];
+                        if(!last_sample) cnt <= cnt + 1'b1;
+                    end
+                end
                 S_DRAIN:begin
                     if(core_finished) begin
-                        if(pw_cur > pw_max) 
+                        if(bin_in_range && (pw_cur > pw_max)) 
                             pw_max <= pw_cur;
-
+                        
                         pw_left <= pw_mid;
                         pw_mid <= pw_cur;
 
@@ -205,18 +257,21 @@ module goertzel_measurement #(
                             if(peak_power > pw0) begin
                                 {pw0, pw1, pw2}    <= {peak_power, pw0, pw1};
                                 {bin0, bin1, bin2} <= {peak_bin, bin0, bin1};
+                                {sum0, sum1, sum2} <= {power_sum, sum0, sum1};
                             end
                             else if(peak_power > pw1) begin
                                 {pw1, pw2}   <= {peak_power, pw1};
                                 {bin1, bin2} <= {peak_bin, bin1};
+                                {sum1, sum2} <= {power_sum, sum1};
                             end
                             else if(peak_power > pw2) begin
                                 pw2  <= peak_power;
                                 bin2 <= peak_bin;
+                                sum2 <= power_sum;
                             end
                         end
                         
-                        if(bin != BIN_MAX) 
+                        if(bin != SCAN_MAX) 
                             bin <= bin + 1;
                     end
                 end
@@ -225,12 +280,12 @@ module goertzel_measurement #(
                     freq1 <= peak1_valid ? freq1_calc : 32'd0;
                     freq2 <= peak2_valid ? freq2_calc : 32'd0;
                     
-                    radicand <= pw0_valid;
+                    sum_selected <= sum0_valid;
                     sqrt_idx <= 2'd0;
-                    sqrt_start <= 1'b1;
+                    div_start <= 1'b1;
                 end
                 S_PUB_WAIT: begin
-                    sqrt_start <= 1'b0;
+                    div_start <= 1'b0;
                     if (sqrt_done) begin
                         case (sqrt_idx)
                             2'd0:    amp0 <= amp;
@@ -240,21 +295,21 @@ module goertzel_measurement #(
                         
                         if(!last_sqrt) begin
                             sqrt_idx   <= sqrt_idx + 2'd1;
-                            radicand   <= (sqrt_idx == 2'd0) ? pw1_valid : pw2_valid;
-                            sqrt_start <= 1'b1;
+                            sum_selected   <= (sqrt_idx == 2'd0) ? sum1_valid : sum2_valid;
+                            div_start <= 1'b1;
                         end
                     end
                 end
                 S_DONE: begin
                     done  <= 1'b1;
                     ready <= 1'b1;
-                    bin   <= BIN_MIN;
+                    bin   <= SCAN_MIN;
 
                     {pw0, pw1, pw2}           <= 198'd0;
                     {bin0, bin1, bin2}        <= 30'd0;
                     {pw_left, pw_mid, pw_max} <= 198'd0;
+                    {sum0, sum1, sum2} <= 204'd0;
                 end
-                default:;
             endcase
         end
     end
@@ -330,4 +385,52 @@ module sqrt(
             end
         end
     end
+endmodule
+
+module div3 (
+    input wire        clk,
+    input wire        rst_n,
+    input wire        start,
+    input wire [68:0] dividend,
+
+    output wire [68:0] quotient,
+    output reg         busy,
+    output reg         done
+);
+    reg [68:0] shift_reg;
+    reg [1:0] remainder;
+    reg [6:0] cnt;
+
+    wire [2:0] rem_temp = {remainder, shift_reg[68]};
+    wire ge = (rem_temp >= 3'd3);
+    wire [2:0] rem_next = ge ? (rem_temp - 3'd3) : rem_temp;
+    assign quotient = shift_reg;
+
+    always@(posedge clk or negedge rst_n) begin
+        if(~rst_n) begin
+            shift_reg <= 69'd0;
+            remainder <= 2'd0;
+            cnt       <= 7'd0;
+            busy      <= 1'b0;
+            done      <= 1'b0;
+        end else begin
+            done <= 1'b0;
+            if(start) begin
+                shift_reg <= dividend;
+                remainder <= 2'd0;
+                cnt       <= 7'd69;
+                busy      <= 1'b1;
+            end else if(busy) begin
+                shift_reg <= {shift_reg[67:0], ge};
+                remainder <= rem_next[1:0];
+                cnt <= cnt - 1'b1;
+               
+                if(cnt == 1'd1) begin
+                    busy <= 1'b0;
+                    done <= 1'b1;
+                end
+            end
+        end
+    end
+
 endmodule

@@ -3430,18 +3430,18 @@
             <data>Fanout</data>
         </column_headers>
         <row>
-            <data>O</data>
-            <data>clk_ibuf</data>
-            <data>clkbufg_0</data>
-            <data>ntclkbufg_0</data>
-            <data>2203</data>
-        </row>
-        <row>
             <data>CLKOUT0</data>
             <data>u_pll/u_pll_e1</data>
+            <data>clkbufg_0</data>
+            <data>ntclkbufg_0</data>
+            <data>2467</data>
+        </row>
+        <row>
+            <data>O</data>
+            <data>clk_ibuf</data>
             <data>clkbufg_1</data>
             <data>ntclkbufg_1</data>
-            <data>1162</data>
+            <data>2206</data>
         </row>
     </table>
     <table id="device_map_reset_signal" title="Reset Signal" column_number="3">
@@ -3451,28 +3451,28 @@
             <data>Fanout</data>
         </column_headers>
         <row>
-            <data>N445</data>
-            <data>N445</data>
+            <data>N446</data>
+            <data>N446</data>
             <data>3</data>
         </row>
         <row>
             <data>N50</data>
             <data>N50</data>
-            <data>1155</data>
+            <data>1299</data>
         </row>
         <row>
-            <data>N523</data>
-            <data>N523</data>
+            <data>N524</data>
+            <data>N524</data>
             <data>14</data>
         </row>
         <row>
             <data>N6_0</data>
             <data>N6_0</data>
-            <data>804</data>
+            <data>859</data>
         </row>
         <row>
-            <data>N550</data>
-            <data>N550</data>
+            <data>N551</data>
+            <data>N551</data>
             <data>16</data>
         </row>
         <row>
@@ -3488,17 +3488,12 @@
         <row>
             <data>_$$_GND_$$_</data>
             <data>_$$_GND_$$_</data>
-            <data>29</data>
+            <data>34</data>
         </row>
         <row>
-            <data>u_control/N100</data>
-            <data>u_control/N100_inv</data>
-            <data>27</data>
-        </row>
-        <row>
-            <data>u_fir/N0</data>
-            <data>u_fir/N0</data>
-            <data>14</data>
+            <data>u_fir/N465</data>
+            <data>u_fir/N465</data>
+            <data>1169</data>
         </row>
         <row>
             <data>u_key_debounce/N28</data>
@@ -3509,11 +3504,6 @@
             <data>N0</data>
             <data>N0</data>
             <data>1</data>
-        </row>
-        <row>
-            <data>u_seg/N218</data>
-            <data>u_seg/N218_inv</data>
-            <data>17</data>
         </row>
         <row>
             <data>u_soc/N207</data>
@@ -3605,41 +3595,61 @@
         <row>
             <data>ntclkbufg_0</data>
             <data>clkbufg_0</data>
-            <data>2203</data>
+            <data>2467</data>
         </row>
         <row>
             <data>ntclkbufg_1</data>
             <data>clkbufg_1</data>
-            <data>1162</data>
+            <data>2206</data>
         </row>
         <row>
             <data>N50</data>
             <data>N50</data>
-            <data>1155</data>
+            <data>1299</data>
+        </row>
+        <row>
+            <data>u_fir/N465</data>
+            <data>u_fir/N465</data>
+            <data>1169</data>
         </row>
         <row>
             <data>N6_0</data>
             <data>N6_0</data>
-            <data>804</data>
+            <data>859</data>
         </row>
         <row>
-            <data>core_start_sync[1]</data>
-            <data>core_start_sync[1]</data>
-            <data>476</data>
+            <data>adc_valid</data>
+            <data>adc_valid</data>
+            <data>697</data>
+        </row>
+        <row>
+            <data>u_fir/N1606 [0]</data>
+            <data>u_fir/N1377_3</data>
+            <data>388</data>
         </row>
         <row>
             <data>sys_rstn</data>
             <data>sys_rstn</data>
-            <data>308</data>
+            <data>303</data>
         </row>
         <row>
-            <data>u_measure/N1195</data>
-            <data>u_measure/N1195</data>
-            <data>198</data>
+            <data>core_start_sync[1]</data>
+            <data>core_start_sync[1]</data>
+            <data>268</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q [1]</data>
-            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q[1]</data>
+            <data>u_measure/_N21349</data>
+            <data>u_measure/state_fsm[2:0]_53</data>
+            <data>219</data>
+        </row>
+        <row>
+            <data>u_measure/core_error</data>
+            <data>u_measure/u_core/error</data>
+            <data>206</data>
+        </row>
+        <row>
+            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q [3]</data>
+            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q[3]</data>
             <data>192</data>
         </row>
         <row>
@@ -3648,24 +3658,64 @@
             <data>192</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q [3]</data>
-            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q[3]</data>
-            <data>192</data>
-        </row>
-        <row>
             <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q [0]</data>
             <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q[0]</data>
             <data>192</data>
         </row>
         <row>
-            <data>u_measure/sqrt_start</data>
-            <data>u_measure/sqrt_start</data>
+            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q [1]</data>
+            <data>u_soc/cpu/picorv32_core/cpuregs/waddr_q[1]</data>
+            <data>192</data>
+        </row>
+        <row>
+            <data>u_measure/state_reg [6]</data>
+            <data>u_measure/state_reg[6]</data>
+            <data>156</data>
+        </row>
+        <row>
+            <data>u_fir/step [2]</data>
+            <data>u_fir/step[2]</data>
+            <data>148</data>
+        </row>
+        <row>
+            <data>u_fir/step [1]</data>
+            <data>u_fir/step[1]</data>
+            <data>148</data>
+        </row>
+        <row>
+            <data>u_measure/N1136</data>
+            <data>u_measure/N1315_1</data>
+            <data>146</data>
+        </row>
+        <row>
+            <data>u_measure/_N91</data>
+            <data>u_measure/N1077_1</data>
+            <data>146</data>
+        </row>
+        <row>
+            <data>u_measure/N1315</data>
+            <data>u_measure/N1315</data>
+            <data>145</data>
+        </row>
+        <row>
+            <data>u_measure/_N6381</data>
+            <data>u_measure/N1134_3</data>
             <data>144</data>
         </row>
         <row>
-            <data>u_measure/core_error</data>
-            <data>u_measure/u_core/error</data>
-            <data>141</data>
+            <data>u_measure/_N8723</data>
+            <data>u_measure/N1078_13</data>
+            <data>144</data>
+        </row>
+        <row>
+            <data>u_measure/_N22169</data>
+            <data>u_measure/N1078_9_2</data>
+            <data>144</data>
+        </row>
+        <row>
+            <data>u_measure/sqrt_start</data>
+            <data>u_measure/sqrt_start</data>
+            <data>143</data>
         </row>
         <row>
             <data>u_measure/u_sqrt/N61</data>
@@ -3673,23 +3723,28 @@
             <data>139</data>
         </row>
         <row>
+            <data>u_measure/u_core/N119</data>
+            <data>u_measure/u_core/N119</data>
+            <data>138</data>
+        </row>
+        <row>
             <data>u_soc/cpu/picorv32_core/genblk1.pcpi_mul/mul_waiting</data>
             <data>u_soc/cpu/picorv32_core/genblk1.pcpi_mul/mul_waiting</data>
             <data>138</data>
         </row>
         <row>
-            <data>u_measure/u_core/N117</data>
-            <data>u_measure/u_core/N117</data>
-            <data>134</data>
+            <data>u_measure/N1077</data>
+            <data>u_measure/N1077</data>
+            <data>135</data>
+        </row>
+        <row>
+            <data>u_measure/N1734</data>
+            <data>u_measure/N1734</data>
+            <data>132</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/cpuregs_raddr1 [2]</data>
             <data>u_soc/cpu/picorv32_core/decoded_rs1[2]</data>
-            <data>129</data>
-        </row>
-        <row>
-            <data>u_soc/cpu/picorv32_core/cpuregs_raddr1 [3]</data>
-            <data>u_soc/cpu/picorv32_core/decoded_rs1[3]</data>
             <data>129</data>
         </row>
         <row>
@@ -3703,24 +3758,24 @@
             <data>129</data>
         </row>
         <row>
+            <data>u_soc/cpu/picorv32_core/cpuregs_raddr1 [3]</data>
+            <data>u_soc/cpu/picorv32_core/decoded_rs1[3]</data>
+            <data>129</data>
+        </row>
+        <row>
             <data>measure_done</data>
             <data>u_done_sync/N8</data>
-            <data>115</data>
+            <data>124</data>
         </row>
         <row>
-            <data>u_measure/u_core/N163</data>
-            <data>u_measure/u_core/N163</data>
-            <data>103</data>
-        </row>
-        <row>
-            <data>u_measure/N858</data>
-            <data>u_measure/N858_5</data>
+            <data>u_fir/step [0]</data>
+            <data>u_fir/step[0]</data>
             <data>101</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/genblk2.pcpi_div/N162</data>
             <data>u_soc/uart_bridge/N17_1</data>
-            <data>98</data>
+            <data>99</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/genblk1.pcpi_mul/instr_rs2_signed</data>
@@ -3738,13 +3793,18 @@
             <data>95</data>
         </row>
         <row>
+            <data>u_measure/u_core/N137</data>
+            <data>u_measure/u_core/N137</data>
+            <data>94</data>
+        </row>
+        <row>
             <data>u_soc/cpu/axi_adapter/N24</data>
             <data>u_soc/cpu/axi_adapter/N24</data>
             <data>86</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/pcpi_rs2 [0]</data>
-            <data>u_soc/cpu/picorv32_core/reg_op2[0]</data>
+            <data>u_soc/cpu/picorv32_core/pcpi_rs2 [1]</data>
+            <data>u_soc/cpu/picorv32_core/reg_op2[1]</data>
             <data>82</data>
         </row>
         <row>
@@ -3753,19 +3813,9 @@
             <data>82</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/pcpi_rs2 [1]</data>
-            <data>u_soc/cpu/picorv32_core/reg_op2[1]</data>
+            <data>u_soc/cpu/picorv32_core/pcpi_rs2 [0]</data>
+            <data>u_soc/cpu/picorv32_core/reg_op2[0]</data>
             <data>82</data>
-        </row>
-        <row>
-            <data>u_measure/N848</data>
-            <data>u_measure/N848_3</data>
-            <data>80</data>
-        </row>
-        <row>
-            <data>u_measure/N851</data>
-            <data>u_measure/N851</data>
-            <data>80</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/genblk1.pcpi_mul/N393</data>
@@ -3773,58 +3823,53 @@
             <data>79</data>
         </row>
         <row>
-            <data>u_measure/_N6733</data>
-            <data>u_measure/N1394_24</data>
-            <data>77</data>
-        </row>
-        <row>
-            <data>u_measure/_N109</data>
-            <data>u_measure/N540_2</data>
-            <data>77</data>
-        </row>
-        <row>
-            <data>u_measure/_N6724</data>
-            <data>u_measure/N1394_15</data>
-            <data>77</data>
-        </row>
-        <row>
             <data>u_soc/cpu/picorv32_core/pcpi_rs2 [4]</data>
             <data>u_soc/cpu/picorv32_core/reg_op2[4]</data>
             <data>77</data>
         </row>
         <row>
-            <data>u_measure/_N6737</data>
-            <data>u_measure/N1394_28_1</data>
-            <data>77</data>
-        </row>
-        <row>
-            <data>u_measure/_N3770</data>
-            <data>u_measure/N1187_5</data>
-            <data>76</data>
-        </row>
-        <row>
-            <data>u_measure/_N3768</data>
-            <data>u_measure/N1187_3</data>
-            <data>76</data>
-        </row>
-        <row>
-            <data>u_measure/_N3769</data>
-            <data>u_measure/N1187_4</data>
-            <data>71</data>
-        </row>
-        <row>
-            <data>u_measure/state_reg [4]</data>
-            <data>u_measure/state_reg[4]</data>
-            <data>69</data>
+            <data>u_measure/N549</data>
+            <data>u_measure/N549_3</data>
+            <data>70</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/N2130</data>
             <data>u_soc/cpu/picorv32_core/N2130</data>
             <data>69</data>
+        </row>
+        <row>
+            <data>u_soc/cpu/picorv32_core/decoded_imm_j [11]</data>
+            <data>u_soc/cpu/picorv32_core/decoded_imm_j[11]</data>
+            <data>68</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/decoded_imm_j [3]</data>
             <data>u_soc/cpu/picorv32_core/decoded_imm_j[3]</data>
+            <data>68</data>
+        </row>
+        <row>
+            <data>u_measure/sum_selected [67]</data>
+            <data>u_measure/sum_selected[67]</data>
+            <data>68</data>
+        </row>
+        <row>
+            <data>u_measure/_N9216</data>
+            <data>u_measure/N569_28</data>
+            <data>68</data>
+        </row>
+        <row>
+            <data>u_measure/_N9207</data>
+            <data>u_measure/N569_19</data>
+            <data>68</data>
+        </row>
+        <row>
+            <data>u_measure/sum_selected [65]</data>
+            <data>u_measure/sum_selected[65]</data>
+            <data>68</data>
+        </row>
+        <row>
+            <data>u_measure/sum_selected [66]</data>
+            <data>u_measure/sum_selected[66]</data>
             <data>68</data>
         </row>
         <row>
@@ -3833,43 +3878,23 @@
             <data>68</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/decoded_imm_j [11]</data>
-            <data>u_soc/cpu/picorv32_core/decoded_imm_j[11]</data>
-            <data>68</data>
-        </row>
-        <row>
             <data>u_soc/cpu/picorv32_core/decoded_imm_j [1]</data>
             <data>u_soc/cpu/picorv32_core/decoded_imm_j[1]</data>
             <data>68</data>
         </row>
         <row>
-            <data>u_measure/N574</data>
-            <data>u_measure/N574</data>
-            <data>68</data>
-        </row>
-        <row>
             <data>u_soc/cpu/picorv32_core/genblk1.pcpi_mul/instr_mulhsu</data>
             <data>u_soc/cpu/picorv32_core/genblk1.pcpi_mul/instr_mulhsu</data>
             <data>66</data>
         </row>
         <row>
-            <data>u_measure/u_core/N126</data>
-            <data>u_measure/u_core/N126</data>
+            <data>u_measure/N1697</data>
+            <data>u_measure/N1697</data>
             <data>66</data>
         </row>
         <row>
-            <data>u_measure/N858_1</data>
-            <data>u_measure/N858</data>
-            <data>66</data>
-        </row>
-        <row>
-            <data>u_measure/N1229</data>
-            <data>u_measure/N1229</data>
-            <data>66</data>
-        </row>
-        <row>
-            <data>u_measure/N858_2</data>
-            <data>u_measure/N858_4</data>
+            <data>u_measure/u_core/N219</data>
+            <data>u_measure/u_core/N219</data>
             <data>66</data>
         </row>
         <row>
@@ -3878,18 +3903,13 @@
             <data>64</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/cpuregs/_N3471</data>
-            <data>u_soc/cpu/picorv32_core/cpuregs/regs_0_0_we</data>
-            <data>64</data>
-        </row>
-        <row>
-            <data>u_soc/cpu/picorv32_core/cpuregs/_N3631</data>
+            <data>u_soc/cpu/picorv32_core/cpuregs/_N5652</data>
             <data>u_soc/cpu/picorv32_core/cpuregs/regs_1_1_0_we</data>
             <data>64</data>
         </row>
         <row>
-            <data>u_measure/N471</data>
-            <data>u_measure/N471</data>
+            <data>u_soc/cpu/picorv32_core/cpuregs/_N5492</data>
+            <data>u_soc/cpu/picorv32_core/cpuregs/regs_0_0_we</data>
             <data>64</data>
         </row>
         <row>
@@ -3903,19 +3923,19 @@
             <data>64</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/_N7065</data>
-            <data>u_soc/cpu/picorv32_core/N1810_16</data>
-            <data>63</data>
-        </row>
-        <row>
-            <data>u_soc/cpu/picorv32_core/_N4549</data>
+            <data>u_soc/cpu/picorv32_core/_N6893</data>
             <data>u_soc/cpu/picorv32_core/N892_48</data>
             <data>63</data>
         </row>
         <row>
-            <data>u_measure/N625</data>
-            <data>u_measure/N574_1</data>
-            <data>61</data>
+            <data>u_soc/cpu/picorv32_core/_N6229</data>
+            <data>u_soc/cpu/picorv32_core/N1810_16</data>
+            <data>63</data>
+        </row>
+        <row>
+            <data>u_measure/N623</data>
+            <data>u_measure/N550_6</data>
+            <data>62</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/N815</data>
@@ -3935,11 +3955,6 @@
         <row>
             <data>u_soc/cpu/picorv32_core/N1667</data>
             <data>u_soc/cpu/picorv32_core/N1667_3</data>
-            <data>52</data>
-        </row>
-        <row>
-            <data>u_measure/core_data [10]</data>
-            <data>u_measure/core_data[10]</data>
             <data>52</data>
         </row>
         <row>
@@ -3963,19 +3978,14 @@
             <data>45</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/N192</data>
-            <data>u_soc/cpu/picorv32_core/N192_53</data>
-            <data>45</data>
-        </row>
-        <row>
             <data>u_soc/cpu/picorv32_core/pcpi_rs2 [31]</data>
             <data>u_soc/cpu/picorv32_core/reg_op2[31]</data>
             <data>45</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/cpu_state [0]</data>
-            <data>u_soc/cpu/picorv32_core/cpu_state[0]</data>
-            <data>44</data>
+            <data>u_soc/cpu/picorv32_core/N192</data>
+            <data>u_soc/cpu/picorv32_core/N192_53</data>
+            <data>45</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/mem_wordsize [1]</data>
@@ -3983,19 +3993,29 @@
             <data>44</data>
         </row>
         <row>
-            <data>u_soc/cpu/mem_addr [2]</data>
-            <data>u_soc/cpu/picorv32_core/mem_addr[2]</data>
-            <data>43</data>
+            <data>u_soc/cpu/picorv32_core/cpu_state [0]</data>
+            <data>u_soc/cpu/picorv32_core/cpu_state[0]</data>
+            <data>44</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/N335</data>
             <data>u_soc/cpu/picorv32_core/N335</data>
+            <data>43</data>
+        </row>
+        <row>
+            <data>u_soc/cpu/mem_addr [2]</data>
+            <data>u_soc/cpu/picorv32_core/mem_addr[2]</data>
             <data>43</data>
         </row>
         <row>
             <data>u_soc/cpu/mem_addr [3]</data>
             <data>u_soc/cpu/picorv32_core/mem_addr[3]</data>
             <data>43</data>
+        </row>
+        <row>
+            <data>u_soc/uart/u_uart_rx/state_reg [0]</data>
+            <data>u_soc/uart/u_uart_rx/state_reg[0]</data>
+            <data>42</data>
         </row>
         <row>
             <data>nt_sw[6]</data>
@@ -4008,13 +4028,8 @@
             <data>42</data>
         </row>
         <row>
-            <data>u_soc/uart/u_uart_rx/state_reg [0]</data>
-            <data>u_soc/uart/u_uart_rx/state_reg[0]</data>
-            <data>42</data>
-        </row>
-        <row>
-            <data>u_soc/cpu/picorv32_core/mem_rdata_q [12]</data>
-            <data>u_soc/cpu/picorv32_core/mem_rdata_q[12]</data>
+            <data>u_control/signal_select [1]</data>
+            <data>u_control/signal_select[1]</data>
             <data>41</data>
         </row>
         <row>
@@ -4023,8 +4038,18 @@
             <data>41</data>
         </row>
         <row>
-            <data>u_control/signal_select [1]</data>
-            <data>u_control/signal_select[1]</data>
+            <data>perip_addr[2]</data>
+            <data>u_soc/perip/N30[2]</data>
+            <data>41</data>
+        </row>
+        <row>
+            <data>perip_addr[0]</data>
+            <data>u_soc/perip/N30[0]</data>
+            <data>41</data>
+        </row>
+        <row>
+            <data>u_soc/cpu/picorv32_core/cpu_state [5]</data>
+            <data>u_soc/cpu/picorv32_core/cpu_state[5]</data>
             <data>41</data>
         </row>
         <row>
@@ -4038,19 +4063,14 @@
             <data>41</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/cpu_state [5]</data>
-            <data>u_soc/cpu/picorv32_core/cpu_state[5]</data>
-            <data>41</data>
-        </row>
-        <row>
             <data>u_soc/cpu/picorv32_core/decoded_imm_j [4]</data>
             <data>u_soc/cpu/picorv32_core/decoded_imm_j[4]</data>
             <data>41</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/mem_do_prefetch</data>
-            <data>u_soc/cpu/picorv32_core/mem_do_prefetch</data>
-            <data>40</data>
+            <data>u_soc/cpu/picorv32_core/mem_rdata_q [12]</data>
+            <data>u_soc/cpu/picorv32_core/mem_rdata_q[12]</data>
+            <data>41</data>
         </row>
         <row>
             <data>u_soc/uart/u_uart_rx/N38</data>
@@ -4063,44 +4083,14 @@
             <data>40</data>
         </row>
         <row>
-            <data>u_soc/cpu/picorv32_core/pcpi_div_wait</data>
-            <data>u_soc/cpu/picorv32_core/genblk2.pcpi_div/pcpi_wait</data>
-            <data>39</data>
-        </row>
-        <row>
-            <data>u_soc/cpu/picorv32_core/mem_rdata_q [14]</data>
-            <data>u_soc/cpu/picorv32_core/mem_rdata_q[14]</data>
-            <data>39</data>
+            <data>u_soc/cpu/picorv32_core/mem_do_prefetch</data>
+            <data>u_soc/cpu/picorv32_core/mem_do_prefetch</data>
+            <data>40</data>
         </row>
         <row>
             <data>u_soc/cpu/picorv32_core/irq_state [0]</data>
             <data>u_soc/cpu/picorv32_core/irq_state_reg[1]</data>
             <data>39</data>
-        </row>
-        <row>
-            <data>perip_addr[0]</data>
-            <data>u_soc/perip/N30[0]</data>
-            <data>38</data>
-        </row>
-        <row>
-            <data>perip_addr[2]</data>
-            <data>u_soc/perip/N30[2]</data>
-            <data>38</data>
-        </row>
-        <row>
-            <data>u_soc/cpu/picorv32_core/latched_stalu</data>
-            <data>u_soc/cpu/picorv32_core/latched_stalu</data>
-            <data>38</data>
-        </row>
-        <row>
-            <data>keys_stabled[2]</data>
-            <data>u_key_debounce/keys_out[2]</data>
-            <data>38</data>
-        </row>
-        <row>
-            <data>u_soc/cpu/picorv32_core/pcpi_div_wr</data>
-            <data>u_soc/cpu/picorv32_core/genblk2.pcpi_div/pcpi_ready</data>
-            <data>37</data>
         </row>
     </table>
     <table id="device_map_resource_usage" title="Resource Usage Summary" column_number="4">
@@ -4112,9 +4102,9 @@
         </column_headers>
         <row>
             <data>APM</data>
-            <data>19</data>
+            <data>24</data>
             <data>30</data>
-            <data>64</data>
+            <data>80</data>
         </row>
         <row>
             <data>IOCKDLY</data>
@@ -4124,15 +4114,15 @@
         </row>
         <row>
             <data>FF</data>
-            <data>3122</data>
+            <data>4423</data>
             <data>26304</data>
-            <data>12</data>
+            <data>17</data>
         </row>
         <row>
             <data>LUT</data>
-            <data>6347</data>
+            <data>6997</data>
             <data>17536</data>
-            <data>37</data>
+            <data>40</data>
         </row>
         <row>
             <data>Distributed RAM</data>
@@ -4154,9 +4144,9 @@
         </row>
         <row>
             <data>DRM</data>
-            <data>23</data>
+            <data>28</data>
             <data>48</data>
-            <data>48</data>
+            <data>59</data>
         </row>
         <row>
             <data>FUSECODE</data>
@@ -4272,10 +4262,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:5s</data>
-            <data>0h:0m:5s</data>
-            <data>0h:0m:9s</data>
-            <data>331</data>
+            <data>0h:0m:12s</data>
+            <data>0h:0m:12s</data>
+            <data>0h:0m:14s</data>
+            <data>354</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>31</data>
@@ -4284,10 +4274,13 @@
     <table id="device_map_messages" title="Device Map Messages" column_number="1">
         <column_headers/>
         <row>
-            <data message="4">The instance clkbufg_0(GTP_CLKBUFG) has been inserted on the net nt_clk in design, driver pin O(instance clk_ibuf) -&gt; load pin CLK(instance adc_phase[0]).</data>
+            <data message="4">Const net (pin RSTX of inst u_measure/N9) has been disconnected.</data>
         </row>
         <row>
-            <data message="4">The instance clkbufg_1(GTP_CLKBUFG) has been inserted on the net core_clk in design, driver pin CLKOUT0(instance u_pll/u_pll_e1) -&gt; load pin CLK(instance adc_signed[0]).</data>
+            <data message="4">The instance clkbufg_0(GTP_CLKBUFG) has been inserted on the net core_clk in design, driver pin CLKOUT0(instance u_pll/u_pll_e1) -&gt; load pin CLK(instance adc_signed[0]).</data>
+        </row>
+        <row>
+            <data message="4">The instance clkbufg_1(GTP_CLKBUFG) has been inserted on the net nt_clk in design, driver pin O(instance clk_ibuf) -&gt; load pin CLK(instance adc_phase[0]).</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: N91_0_0/gateop, insts:15.</data>
@@ -4297,6 +4290,15 @@
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: N247.fsub_1/gateop, insts:11.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: N265_2.fsub_2/gateop, insts:16.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: N269_0.fsub_1/gateop, insts:11.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: N271_0_0/gateop, insts:13.</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: N280_0_1/gateop, insts:11.</data>
@@ -4407,181 +4409,214 @@
             <data message="4">Infer CARRY group, base inst: N331_0_1/gateop, insts:12.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_control/N51_1_1/gateop, insts:26.</data>
+            <data message="4">Infer CARRY group, base inst: u_control/N45_1_1/gateop, insts:24.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_control/N96_4_0/gateop, insts:8.</data>
+            <data message="4">Infer CARRY group, base inst: u_control/N98_4_0/gateop, insts:8.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N452_2_0/gateop, insts:33.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N454_1_1/gateop, insts:21.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N897_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N902_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N907_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N912_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N917_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N922_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N927_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N932_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N937_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N942_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N947_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N952_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N957_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N962_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N967_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N972_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N977_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N982_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N987_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N992_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N997_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1002_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1007_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1012_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1017_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1022_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1027_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1032_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1037_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1042_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1047_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1052_1/gateop, insts:12.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: u_fir/N1079_0/gateop, insts:33.</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: u_key_debounce/N13_1_1/gateop, insts:19.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N46_1_0/gateop, insts:13.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N13_2/gateop, insts:33.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N59.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N31_1.fsub_1/gateop, insts:9.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N64_1.fsub_1/gateop, insts:9.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N54.lt_0/gateop, insts:33.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N70.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N56.lt_0/gateop, insts:33.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N72.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N62.lt_0/gateop, insts:32.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N75.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N63.lt_0/gateop, insts:32.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N86.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N64.lt_0/gateop, insts:32.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N97.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N76_1_0/gateop, insts:21.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N137.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N85_1_0/gateop, insts:21.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N142.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N94_1_0/gateop, insts:21.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N153.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N194_1_0/gateop, insts:12.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N164.lt_0/gateop, insts:33.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N200.lt_0/gateop, insts:33.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N202.lt_0/gateop, insts:32.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N204.lt_0/gateop, insts:33.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N227.lt_0/gateop, insts:32.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N219.lt_0/gateop, insts:33.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N252.lt_0/gateop, insts:32.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N231.lt_0/gateop, insts:33.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/N277_1_0/gateop, insts:10.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N268_1_0/gateop, insts:10.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N10_1_1/gateop, insts:16.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/N3647_0/gateop, insts:68.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N35_sub0.faddsub_1/gateop, insts:8.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/amp_1/gateop, insts:20.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N35_sub1.faddsub_1/gateop, insts:8.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/power_sum_1/gateop, insts:68.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N35_sub2.faddsub_1/gateop, insts:8.</data>
+            <data message="4">Infer CARRY group, base inst: u_seg/N8_2_1/gateop, insts:15.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N35_sub3.faddsub_1/gateop, insts:8.</data>
+            <data message="4">Infer CARRY group, base inst: u_seg/N19_1.fsub_1/gateop, insts:12.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N40_add_1_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N12_2/gateop, insts:52.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N44_sub0.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N19_0.fsub_1/gateop, insts:36.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N44_sub1.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N19_1_1/gateop, insts:37.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N44_sub2.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N31_a1_1/gateop, insts:53.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N49_sub0.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N31_a2_1/gateop, insts:54.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N49_sub1.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N31_a3_1/gateop, insts:52.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N49_sub2.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N35_2/gateop, insts:87.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N49_sub3.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N42_0_1/gateop, insts:71.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N49_sub4.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N42_1.fsub_1/gateop, insts:73.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N49_sub5.faddsub_1/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N44_1_1/gateop, insts:70.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N64_1_1/gateop, insts:13.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N68_sub0.faddsub_1/gateop, insts:8.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N68_sub1.faddsub_1/gateop, insts:8.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N68_sub2.faddsub_1/gateop, insts:8.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N68_sub3.faddsub_1/gateop, insts:8.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N68_sub4.faddsub_1/gateop, insts:8.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N73_add_1_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N77_sub0.faddsub_2/gateop, insts:5.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N77_sub1.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N77_sub2.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N82_sub0.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N82_sub1.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N82_sub2.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N82_sub3.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N82_sub4.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N82_sub5.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_seg/N82_sub6.faddsub_1/gateop, insts:6.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N28_a1_1/gateop, insts:51.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N28_a2_1/gateop, insts:52.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N28_a3_1/gateop, insts:48.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N33_0_1/gateop, insts:67.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N33_1.fsub_1/gateop, insts:69.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N40_1_1/gateop, insts:12.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N53_0.fsub_1/gateop, insts:34.</data>
-        </row>
-        <row>
-            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N53_1_1/gateop, insts:35.</data>
+            <data message="4">Infer CARRY group, base inst: u_measure/u_core/N66_1_1/gateop, insts:11.</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: u_measure/u_sqrt/N3.lt_0/gateop, insts:18.</data>
@@ -4731,19 +4766,25 @@
             <data message="4">Infer CARRY group, base inst: u_soc/cpu/picorv32_core/genblk2.pcpi_div/N167_7.fsub_1/gateop, insts:32.</data>
         </row>
         <row>
-            <data message="4">Infer APM group, base inst: u_measure/u_core/N16_m1/gopapm, insts:4.</data>
+            <data message="4">Infer APM group, base inst: u_fir/N429/gopapm, insts:2.</data>
         </row>
         <row>
-            <data message="4">Infer APM group, base inst: u_measure/u_core/N20_m1/gopapm, insts:4.</data>
+            <data message="4">Infer APM group, base inst: u_fir/N445/gopapm, insts:2.</data>
         </row>
         <row>
-            <data message="4">Infer APM group, base inst: u_measure/u_core/N25_m1/gopapm, insts:2.</data>
+            <data message="4">Infer APM group, base inst: u_measure/u_core/N8_m1/gopapm, insts:2.</data>
         </row>
         <row>
-            <data message="4">Infer APM group, base inst: u_measure/u_core/N28_m2_m1/gopapm, insts:2.</data>
+            <data message="4">Infer APM group, base inst: u_measure/u_core/N25_m1/gopapm, insts:4.</data>
         </row>
         <row>
-            <data message="4">Infer APM group, base inst: u_measure/u_core/N28_m4_m1/gopapm, insts:2.</data>
+            <data message="4">Infer APM group, base inst: u_measure/u_core/N28_m1/gopapm, insts:4.</data>
+        </row>
+        <row>
+            <data message="4">Infer APM group, base inst: u_measure/u_core/N31_m2_m1/gopapm, insts:2.</data>
+        </row>
+        <row>
+            <data message="4">Infer APM group, base inst: u_measure/u_core/N31_m4_m1/gopapm, insts:2.</data>
         </row>
         <row>
             <data message="5">Public-4010: Pcf file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/device_map/Top.pcf has been covered.</data>

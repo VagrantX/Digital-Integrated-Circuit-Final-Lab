@@ -42,9 +42,6 @@ module fir_decimator_x4 (
 
     reg [1:0] decim_cnt;
 
-    //----------------------------------------------------------------
-    // Coefficient ROM (symmetric, with only taps numbered 0 to 31)
-    //----------------------------------------------------------------
     function signed [COEFF_W-1:0] coeff;
         input [5:0] idx;
         begin

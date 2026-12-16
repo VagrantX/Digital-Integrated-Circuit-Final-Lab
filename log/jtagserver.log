@@ -280,3 +280,650 @@
 [Debug] [2026-12-14 20:27:42] the value in the status register is :4193440
 [Debug] [2026-12-14 20:27:42] begin to read back config registerregAddr is 9
 [Debug] [2026-12-14 20:27:42] cmd operation Program releases locker
+[Info] [2026-12-15 23:13:33] /***************************Start jtagserver***************************/
+[Info] [2026-12-15 23:13:33] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-15 23:13:33] Version: 146967
+[Debug] [2026-12-15 23:13:35] Add a new user_thread, socket descriptor is 1164 user_thread id is 00000000000066C4
+[Debug] [2026-12-15 23:13:35] After adding, map size is : 1
+[Debug] [2026-12-15 23:13:35] Add a new user_thread, socket descriptor is 1124 user_thread id is 00000000000066C4
+[Debug] [2026-12-15 23:13:35] After adding, map size is : 2
+[Debug] [2026-12-15 23:13:35] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-15 23:13:35] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-15 23:13:35] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:13:35] _total_bytes_size : 160
+[Debug] [2026-12-15 23:13:35] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:13:35] _total_bytes_size : 96
+[Debug] [2026-12-15 23:13:35] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-15 23:13:36] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-15 23:13:36] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:13:36] _total_bytes_size : 101
+[Debug] [2026-12-15 23:13:36] cmd id :20001cmd name : Open config cable
+[Debug] [2026-12-15 23:13:36] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:13:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:36] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:36] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:13:36] cmd operation Open config cable releases locker
+[Debug] [2026-12-15 23:13:40] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:13:40] _total_bytes_size : 262
+[Debug] [2026-12-15 23:13:40] cmd id :4e22cmd name : Program
+[Debug] [2026-12-15 23:13:40] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:13:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:40] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:13:40] begin to read back config registerregAddr is 4
+[Debug] [2026-12-15 23:13:41] progress bar is 6
+[Debug] [2026-12-15 23:13:41] progress bar is 10
+[Debug] [2026-12-15 23:13:41] progress bar is 15
+[Debug] [2026-12-15 23:13:41] progress bar is 20
+[Debug] [2026-12-15 23:13:41] progress bar is 25
+[Debug] [2026-12-15 23:13:41] progress bar is 30
+[Debug] [2026-12-15 23:13:41] progress bar is 35
+[Debug] [2026-12-15 23:13:41] progress bar is 40
+[Debug] [2026-12-15 23:13:41] progress bar is 45
+[Debug] [2026-12-15 23:13:41] progress bar is 50
+[Debug] [2026-12-15 23:13:41] progress bar is 55
+[Debug] [2026-12-15 23:13:41] progress bar is 60
+[Debug] [2026-12-15 23:13:41] progress bar is 65
+[Debug] [2026-12-15 23:13:41] progress bar is 70
+[Debug] [2026-12-15 23:13:41] progress bar is 75
+[Debug] [2026-12-15 23:13:41] progress bar is 80
+[Debug] [2026-12-15 23:13:41] progress bar is 85
+[Debug] [2026-12-15 23:13:41] progress bar is 90
+[Debug] [2026-12-15 23:13:41] progress bar is 95
+[Debug] [2026-12-15 23:13:41] progress bar is 100
+[Debug] [2026-12-15 23:13:41] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:13:41] the value in the status register is :4193440
+[Debug] [2026-12-15 23:13:41] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:13:41] cmd operation Program releases locker
+[Debug] [2026-12-15 23:14:08] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:14:08] _total_bytes_size : 610
+[Debug] [2026-12-15 23:14:08] cmd id :20002cmd name : Program
+[Debug] [2026-12-15 23:14:08] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:14:08] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:14:08] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:14:08] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:14:08] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:14:08] begin to read back config registerregAddr is 4
+[Debug] [2026-12-15 23:14:08] progress bar is 6
+[Debug] [2026-12-15 23:14:08] progress bar is 10
+[Debug] [2026-12-15 23:14:08] progress bar is 15
+[Debug] [2026-12-15 23:14:08] progress bar is 20
+[Debug] [2026-12-15 23:14:08] progress bar is 25
+[Debug] [2026-12-15 23:14:08] progress bar is 30
+[Debug] [2026-12-15 23:14:08] progress bar is 35
+[Debug] [2026-12-15 23:14:08] progress bar is 40
+[Debug] [2026-12-15 23:14:08] progress bar is 45
+[Debug] [2026-12-15 23:14:08] progress bar is 50
+[Debug] [2026-12-15 23:14:08] progress bar is 55
+[Debug] [2026-12-15 23:14:09] progress bar is 60
+[Debug] [2026-12-15 23:14:09] progress bar is 65
+[Debug] [2026-12-15 23:14:09] progress bar is 70
+[Debug] [2026-12-15 23:14:09] progress bar is 75
+[Debug] [2026-12-15 23:14:09] progress bar is 80
+[Debug] [2026-12-15 23:14:09] progress bar is 85
+[Debug] [2026-12-15 23:14:09] progress bar is 90
+[Debug] [2026-12-15 23:14:09] progress bar is 95
+[Debug] [2026-12-15 23:14:09] progress bar is 100
+[Debug] [2026-12-15 23:14:09] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:14:09] the value in the status register is :4193440
+[Debug] [2026-12-15 23:14:09] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:14:09] cmd operation Program releases locker
+[Debug] [2026-12-15 23:15:01] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:15:01] _total_bytes_size : 610
+[Debug] [2026-12-15 23:15:01] cmd id :20002cmd name : Program
+[Debug] [2026-12-15 23:15:01] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:15:01] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:15:01] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:15:01] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:15:01] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:15:01] begin to read back config registerregAddr is 4
+[Debug] [2026-12-15 23:15:01] progress bar is 6
+[Debug] [2026-12-15 23:15:01] progress bar is 10
+[Debug] [2026-12-15 23:15:01] progress bar is 15
+[Debug] [2026-12-15 23:15:01] progress bar is 20
+[Debug] [2026-12-15 23:15:01] progress bar is 25
+[Debug] [2026-12-15 23:15:01] progress bar is 30
+[Debug] [2026-12-15 23:15:01] progress bar is 35
+[Debug] [2026-12-15 23:15:01] progress bar is 40
+[Debug] [2026-12-15 23:15:01] progress bar is 45
+[Debug] [2026-12-15 23:15:02] progress bar is 50
+[Debug] [2026-12-15 23:15:02] progress bar is 55
+[Debug] [2026-12-15 23:15:02] progress bar is 60
+[Debug] [2026-12-15 23:15:02] progress bar is 65
+[Debug] [2026-12-15 23:15:02] progress bar is 70
+[Debug] [2026-12-15 23:15:02] progress bar is 75
+[Debug] [2026-12-15 23:15:02] progress bar is 80
+[Debug] [2026-12-15 23:15:02] progress bar is 85
+[Debug] [2026-12-15 23:15:02] progress bar is 90
+[Debug] [2026-12-15 23:15:02] progress bar is 95
+[Debug] [2026-12-15 23:15:02] progress bar is 100
+[Debug] [2026-12-15 23:15:02] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:15:02] the value in the status register is :4193440
+[Debug] [2026-12-15 23:15:02] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:15:02] cmd operation Program releases locker
+[Debug] [2026-12-15 23:29:24] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:29:24] _total_bytes_size : 610
+[Debug] [2026-12-15 23:29:24] cmd id :20002cmd name : Program
+[Debug] [2026-12-15 23:29:25] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:29:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:29:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:29:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:29:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:29:25] begin to read back config registerregAddr is 4
+[Debug] [2026-12-15 23:29:25] progress bar is 6
+[Debug] [2026-12-15 23:29:25] progress bar is 10
+[Debug] [2026-12-15 23:29:25] progress bar is 15
+[Debug] [2026-12-15 23:29:25] progress bar is 20
+[Debug] [2026-12-15 23:29:25] progress bar is 25
+[Debug] [2026-12-15 23:29:25] progress bar is 30
+[Debug] [2026-12-15 23:29:25] progress bar is 35
+[Debug] [2026-12-15 23:29:25] progress bar is 40
+[Debug] [2026-12-15 23:29:25] progress bar is 45
+[Debug] [2026-12-15 23:29:25] progress bar is 50
+[Debug] [2026-12-15 23:29:25] progress bar is 55
+[Debug] [2026-12-15 23:29:25] progress bar is 60
+[Debug] [2026-12-15 23:29:25] progress bar is 65
+[Debug] [2026-12-15 23:29:25] progress bar is 70
+[Debug] [2026-12-15 23:29:25] progress bar is 75
+[Debug] [2026-12-15 23:29:25] progress bar is 80
+[Debug] [2026-12-15 23:29:25] progress bar is 85
+[Debug] [2026-12-15 23:29:25] progress bar is 90
+[Debug] [2026-12-15 23:29:25] progress bar is 95
+[Debug] [2026-12-15 23:29:25] progress bar is 100
+[Debug] [2026-12-15 23:29:25] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:29:25] the value in the status register is :4193440
+[Debug] [2026-12-15 23:29:25] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:29:25] cmd operation Program releases locker
+[Debug] [2026-12-15 23:31:57] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:31:57] _total_bytes_size : 610
+[Debug] [2026-12-15 23:31:57] cmd id :20002cmd name : Program
+[Debug] [2026-12-15 23:31:57] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:31:57] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:31:57] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:31:57] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:31:57] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:31:57] begin to read back config registerregAddr is 4
+[Debug] [2026-12-15 23:31:57] progress bar is 6
+[Debug] [2026-12-15 23:31:57] progress bar is 10
+[Debug] [2026-12-15 23:31:57] progress bar is 15
+[Debug] [2026-12-15 23:31:57] progress bar is 20
+[Debug] [2026-12-15 23:31:57] progress bar is 25
+[Debug] [2026-12-15 23:31:57] progress bar is 30
+[Debug] [2026-12-15 23:31:57] progress bar is 35
+[Debug] [2026-12-15 23:31:57] progress bar is 40
+[Debug] [2026-12-15 23:31:57] progress bar is 45
+[Debug] [2026-12-15 23:31:58] progress bar is 50
+[Debug] [2026-12-15 23:31:58] progress bar is 55
+[Debug] [2026-12-15 23:31:58] progress bar is 60
+[Debug] [2026-12-15 23:31:58] progress bar is 65
+[Debug] [2026-12-15 23:31:58] progress bar is 70
+[Debug] [2026-12-15 23:31:58] progress bar is 75
+[Debug] [2026-12-15 23:31:58] progress bar is 80
+[Debug] [2026-12-15 23:31:58] progress bar is 85
+[Debug] [2026-12-15 23:31:58] progress bar is 90
+[Debug] [2026-12-15 23:31:58] progress bar is 95
+[Debug] [2026-12-15 23:31:58] progress bar is 100
+[Debug] [2026-12-15 23:31:58] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:31:58] the value in the status register is :4193440
+[Debug] [2026-12-15 23:31:58] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:31:58] cmd operation Program releases locker
+[Debug] [2026-12-15 23:32:17] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:32:17] _total_bytes_size : 610
+[Debug] [2026-12-15 23:32:17] cmd id :20002cmd name : Program
+[Debug] [2026-12-15 23:32:18] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:32:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:18] begin to read back config registerregAddr is 4
+[Debug] [2026-12-15 23:32:18] progress bar is 6
+[Debug] [2026-12-15 23:32:18] progress bar is 10
+[Debug] [2026-12-15 23:32:18] progress bar is 15
+[Debug] [2026-12-15 23:32:18] progress bar is 20
+[Debug] [2026-12-15 23:32:18] progress bar is 25
+[Debug] [2026-12-15 23:32:18] progress bar is 30
+[Debug] [2026-12-15 23:32:18] progress bar is 35
+[Debug] [2026-12-15 23:32:18] progress bar is 40
+[Debug] [2026-12-15 23:32:18] progress bar is 45
+[Debug] [2026-12-15 23:32:18] progress bar is 50
+[Debug] [2026-12-15 23:32:18] progress bar is 55
+[Debug] [2026-12-15 23:32:18] progress bar is 60
+[Debug] [2026-12-15 23:32:18] progress bar is 65
+[Debug] [2026-12-15 23:32:18] progress bar is 70
+[Debug] [2026-12-15 23:32:18] progress bar is 75
+[Debug] [2026-12-15 23:32:18] progress bar is 80
+[Debug] [2026-12-15 23:32:18] progress bar is 85
+[Debug] [2026-12-15 23:32:18] progress bar is 90
+[Debug] [2026-12-15 23:32:18] progress bar is 95
+[Debug] [2026-12-15 23:32:18] progress bar is 100
+[Debug] [2026-12-15 23:32:18] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:32:18] the value in the status register is :4193440
+[Debug] [2026-12-15 23:32:18] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:32:19] cmd operation Program releases locker
+[Debug] [2026-12-15 23:32:24] Remove the header data from the client, index : 0
+[Debug] [2026-12-15 23:32:24] _total_bytes_size : 610
+[Debug] [2026-12-15 23:32:24] cmd id :20002cmd name : Program
+[Debug] [2026-12-15 23:32:25] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-15 23:32:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:25] the idcode from the scanning is: 0x0
+[Debug] [2026-12-15 23:32:25] begin to read back config registerregAddr is 4
+[Debug] [2026-12-15 23:32:25] progress bar is 6
+[Debug] [2026-12-15 23:32:25] progress bar is 10
+[Debug] [2026-12-15 23:32:25] progress bar is 15
+[Debug] [2026-12-15 23:32:25] progress bar is 20
+[Debug] [2026-12-15 23:32:25] progress bar is 25
+[Debug] [2026-12-15 23:32:25] progress bar is 30
+[Debug] [2026-12-15 23:32:25] progress bar is 35
+[Debug] [2026-12-15 23:32:25] progress bar is 40
+[Debug] [2026-12-15 23:32:25] progress bar is 45
+[Debug] [2026-12-15 23:32:25] progress bar is 50
+[Debug] [2026-12-15 23:32:25] progress bar is 55
+[Debug] [2026-12-15 23:32:25] progress bar is 60
+[Debug] [2026-12-15 23:32:25] progress bar is 65
+[Debug] [2026-12-15 23:32:25] progress bar is 70
+[Debug] [2026-12-15 23:32:25] progress bar is 75
+[Debug] [2026-12-15 23:32:25] progress bar is 80
+[Debug] [2026-12-15 23:32:25] progress bar is 85
+[Debug] [2026-12-15 23:32:25] progress bar is 90
+[Debug] [2026-12-15 23:32:25] progress bar is 95
+[Debug] [2026-12-15 23:32:25] progress bar is 100
+[Debug] [2026-12-15 23:32:25] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:32:25] the value in the status register is :4193440
+[Debug] [2026-12-15 23:32:25] begin to read back config registerregAddr is 9
+[Debug] [2026-12-15 23:32:25] cmd operation Program releases locker
+[Info] [2026-12-16 10:17:13] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:17:13] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:17:13] Version: 146967
+[Info] [2026-12-16 10:17:13] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:17:44] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:17:44] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:17:44] Version: 146967
+[Info] [2026-12-16 10:17:44] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:18:14] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:18:14] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:18:14] Version: 146967
+[Info] [2026-12-16 10:18:14] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:19:09] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:19:09] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:19:09] Version: 146967
+[Info] [2026-12-16 10:19:09] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:19:59] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:19:59] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:19:59] Version: 146967
+[Info] [2026-12-16 10:19:59] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:21:56] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:21:56] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:21:56] Version: 146967
+[Info] [2026-12-16 10:21:56] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:22:21] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:22:21] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:22:21] Version: 146967
+[Info] [2026-12-16 10:22:22] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:25:25] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:25:25] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:25:25] Version: 146967
+[Info] [2026-12-16 10:25:25] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:26:09] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:26:09] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:26:09] Version: 146967
+[Info] [2026-12-16 10:26:09] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:26:35] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:26:35] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:26:35] Version: 146967
+[Info] [2026-12-16 10:26:35] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:30:56] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:30:56] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:30:56] Version: 146967
+[Info] [2026-12-16 10:30:56] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:31:17] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:31:17] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:31:17] Version: 146967
+[Info] [2026-12-16 10:31:17] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:33:15] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:33:15] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:33:15] Version: 146967
+[Info] [2026-12-16 10:33:15] /***************************End jtagserver*****************************/
+[Info] [2026-12-16 10:37:40] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 10:37:40] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:37:40] Version: 146967
+[Debug] [2026-12-16 10:37:41] Add a new user_thread, socket descriptor is 1016 user_thread id is 00000000000080EC
+[Debug] [2026-12-16 10:37:41] After adding, map size is : 1
+[Debug] [2026-12-16 10:37:41] Add a new user_thread, socket descriptor is 1056 user_thread id is 00000000000080EC
+[Debug] [2026-12-16 10:37:41] After adding, map size is : 2
+[Debug] [2026-12-16 10:37:41] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-16 10:37:41] 
+[Debug] [2026-12-16 10:37:41] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 10:37:41] _total_bytes_size : 160
+[Debug] [2026-12-16 10:37:41] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 10:37:41] _total_bytes_size : 96
+[Debug] [2026-12-16 10:37:41] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-16 10:37:42] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-16 10:37:42] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 10:37:42] _total_bytes_size : 101
+[Debug] [2026-12-16 10:37:42] cmd id :20001cmd name : Open config cable
+[Debug] [2026-12-16 10:37:42] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 10:37:42] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:42] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:42] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:42] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:42] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 10:37:42] cmd operation Open config cable releases locker
+[Debug] [2026-12-16 10:37:46] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 10:37:46] _total_bytes_size : 262
+[Debug] [2026-12-16 10:37:46] cmd id :4e22cmd name : Program
+[Debug] [2026-12-16 10:37:46] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 10:37:46] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:46] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:46] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:46] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 10:37:46] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 10:37:46] progress bar is 6
+[Debug] [2026-12-16 10:37:46] progress bar is 10
+[Debug] [2026-12-16 10:37:47] progress bar is 15
+[Debug] [2026-12-16 10:37:47] progress bar is 20
+[Debug] [2026-12-16 10:37:47] progress bar is 25
+[Debug] [2026-12-16 10:37:47] progress bar is 30
+[Debug] [2026-12-16 10:37:47] progress bar is 35
+[Debug] [2026-12-16 10:37:47] progress bar is 40
+[Debug] [2026-12-16 10:37:47] progress bar is 45
+[Debug] [2026-12-16 10:37:47] progress bar is 50
+[Debug] [2026-12-16 10:37:47] progress bar is 55
+[Debug] [2026-12-16 10:37:47] progress bar is 60
+[Debug] [2026-12-16 10:37:47] progress bar is 65
+[Debug] [2026-12-16 10:37:47] progress bar is 70
+[Debug] [2026-12-16 10:37:47] progress bar is 75
+[Debug] [2026-12-16 10:37:47] progress bar is 80
+[Debug] [2026-12-16 10:37:47] progress bar is 85
+[Debug] [2026-12-16 10:37:47] progress bar is 90
+[Debug] [2026-12-16 10:37:47] progress bar is 95
+[Debug] [2026-12-16 10:37:47] progress bar is 100
+[Debug] [2026-12-16 10:37:47] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 10:37:47] the value in the status register is :4193440
+[Debug] [2026-12-16 10:37:47] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 10:37:47] cmd operation Program releases locker
+[Debug] [2026-12-16 14:28:24] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 14:28:24] _total_bytes_size : 610
+[Debug] [2026-12-16 14:28:24] cmd id :20002cmd name : Program
+[Debug] [2026-12-16 14:28:24] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 14:28:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:24] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:24] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 14:28:24] progress bar is 6
+[Debug] [2026-12-16 14:28:24] progress bar is 10
+[Debug] [2026-12-16 14:28:24] progress bar is 15
+[Debug] [2026-12-16 14:28:24] progress bar is 20
+[Debug] [2026-12-16 14:28:24] progress bar is 25
+[Debug] [2026-12-16 14:28:24] progress bar is 30
+[Debug] [2026-12-16 14:28:24] progress bar is 35
+[Debug] [2026-12-16 14:28:24] progress bar is 40
+[Debug] [2026-12-16 14:28:24] progress bar is 45
+[Debug] [2026-12-16 14:28:24] progress bar is 50
+[Debug] [2026-12-16 14:28:25] progress bar is 55
+[Debug] [2026-12-16 14:28:25] progress bar is 60
+[Debug] [2026-12-16 14:28:25] progress bar is 65
+[Debug] [2026-12-16 14:28:25] progress bar is 70
+[Debug] [2026-12-16 14:28:25] progress bar is 75
+[Debug] [2026-12-16 14:28:25] progress bar is 80
+[Debug] [2026-12-16 14:28:25] progress bar is 85
+[Debug] [2026-12-16 14:28:25] progress bar is 90
+[Debug] [2026-12-16 14:28:25] progress bar is 95
+[Debug] [2026-12-16 14:28:25] progress bar is 100
+[Debug] [2026-12-16 14:28:25] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 14:28:25] the value in the status register is :4193440
+[Debug] [2026-12-16 14:28:25] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 14:28:25] cmd operation Program releases locker
+[Debug] [2026-12-16 14:28:43] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 14:28:43] _total_bytes_size : 610
+[Debug] [2026-12-16 14:28:43] cmd id :20002cmd name : Program
+[Debug] [2026-12-16 14:28:43] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 14:28:43] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:43] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:43] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:43] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 14:28:43] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 14:28:43] progress bar is 6
+[Debug] [2026-12-16 14:28:43] progress bar is 10
+[Debug] [2026-12-16 14:28:43] progress bar is 15
+[Debug] [2026-12-16 14:28:43] progress bar is 20
+[Debug] [2026-12-16 14:28:43] progress bar is 25
+[Debug] [2026-12-16 14:28:43] progress bar is 30
+[Debug] [2026-12-16 14:28:43] progress bar is 35
+[Debug] [2026-12-16 14:28:43] progress bar is 40
+[Debug] [2026-12-16 14:28:43] progress bar is 45
+[Debug] [2026-12-16 14:28:43] progress bar is 50
+[Debug] [2026-12-16 14:28:43] progress bar is 55
+[Debug] [2026-12-16 14:28:43] progress bar is 60
+[Debug] [2026-12-16 14:28:43] progress bar is 65
+[Debug] [2026-12-16 14:28:43] progress bar is 70
+[Debug] [2026-12-16 14:28:43] progress bar is 75
+[Debug] [2026-12-16 14:28:43] progress bar is 80
+[Debug] [2026-12-16 14:28:43] progress bar is 85
+[Debug] [2026-12-16 14:28:43] progress bar is 90
+[Debug] [2026-12-16 14:28:43] progress bar is 95
+[Debug] [2026-12-16 14:28:43] progress bar is 100
+[Debug] [2026-12-16 14:28:43] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 14:28:43] the value in the status register is :4193440
+[Debug] [2026-12-16 14:28:43] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 14:28:44] cmd operation Program releases locker
+[Info] [2026-12-16 15:50:16] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 15:50:16] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 15:50:16] Version: 146967
+[Debug] [2026-12-16 15:50:17] Add a new user_thread, socket descriptor is 1292 user_thread id is 0000000000006824
+[Debug] [2026-12-16 15:50:17] After adding, map size is : 1
+[Debug] [2026-12-16 15:50:17] Add a new user_thread, socket descriptor is 1300 user_thread id is 0000000000006824
+[Debug] [2026-12-16 15:50:17] After adding, map size is : 2
+[Debug] [2026-12-16 15:50:17] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-16 15:50:17] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-16 15:50:17] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 15:50:17] _total_bytes_size : 160
+[Debug] [2026-12-16 15:50:17] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 15:50:17] _total_bytes_size : 96
+[Debug] [2026-12-16 15:50:17] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-16 15:50:18] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-16 15:50:18] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 15:50:18] _total_bytes_size : 101
+[Debug] [2026-12-16 15:50:18] cmd id :20001cmd name : Open config cable
+[Debug] [2026-12-16 15:50:18] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 15:50:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:18] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:18] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:18] cmd operation Open config cable releases locker
+[Debug] [2026-12-16 15:50:22] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 15:50:22] _total_bytes_size : 262
+[Debug] [2026-12-16 15:50:22] cmd id :4e22cmd name : Program
+[Debug] [2026-12-16 15:50:22] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 15:50:22] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:22] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:22] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:22] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:22] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 15:50:22] progress bar is 6
+[Debug] [2026-12-16 15:50:22] progress bar is 10
+[Debug] [2026-12-16 15:50:23] progress bar is 15
+[Debug] [2026-12-16 15:50:23] progress bar is 20
+[Debug] [2026-12-16 15:50:23] progress bar is 25
+[Debug] [2026-12-16 15:50:23] progress bar is 30
+[Debug] [2026-12-16 15:50:23] progress bar is 35
+[Debug] [2026-12-16 15:50:23] progress bar is 40
+[Debug] [2026-12-16 15:50:23] progress bar is 45
+[Debug] [2026-12-16 15:50:23] progress bar is 50
+[Debug] [2026-12-16 15:50:23] progress bar is 55
+[Debug] [2026-12-16 15:50:23] progress bar is 60
+[Debug] [2026-12-16 15:50:23] progress bar is 65
+[Debug] [2026-12-16 15:50:23] progress bar is 70
+[Debug] [2026-12-16 15:50:23] progress bar is 75
+[Debug] [2026-12-16 15:50:23] progress bar is 80
+[Debug] [2026-12-16 15:50:23] progress bar is 85
+[Debug] [2026-12-16 15:50:23] progress bar is 90
+[Debug] [2026-12-16 15:50:23] progress bar is 95
+[Debug] [2026-12-16 15:50:23] progress bar is 100
+[Debug] [2026-12-16 15:50:23] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:23] the value in the status register is :4193440
+[Debug] [2026-12-16 15:50:23] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:23] cmd operation Program releases locker
+[Debug] [2026-12-16 15:50:30] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 15:50:30] _total_bytes_size : 610
+[Debug] [2026-12-16 15:50:30] cmd id :20002cmd name : Program
+[Debug] [2026-12-16 15:50:30] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 15:50:30] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:30] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:30] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:30] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:30] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 15:50:32] progress bar is 6
+[Debug] [2026-12-16 15:50:32] progress bar is 10
+[Debug] [2026-12-16 15:50:32] progress bar is 15
+[Debug] [2026-12-16 15:50:32] progress bar is 20
+[Debug] [2026-12-16 15:50:32] progress bar is 25
+[Debug] [2026-12-16 15:50:32] progress bar is 30
+[Debug] [2026-12-16 15:50:32] progress bar is 35
+[Debug] [2026-12-16 15:50:32] progress bar is 40
+[Debug] [2026-12-16 15:50:32] progress bar is 45
+[Debug] [2026-12-16 15:50:32] progress bar is 50
+[Debug] [2026-12-16 15:50:32] progress bar is 55
+[Debug] [2026-12-16 15:50:32] progress bar is 60
+[Debug] [2026-12-16 15:50:32] progress bar is 65
+[Debug] [2026-12-16 15:50:32] progress bar is 70
+[Debug] [2026-12-16 15:50:32] progress bar is 75
+[Debug] [2026-12-16 15:50:32] progress bar is 80
+[Debug] [2026-12-16 15:50:32] progress bar is 85
+[Debug] [2026-12-16 15:50:32] progress bar is 90
+[Debug] [2026-12-16 15:50:32] progress bar is 95
+[Debug] [2026-12-16 15:50:32] progress bar is 100
+[Debug] [2026-12-16 15:50:35] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:35] the value in the status register is :3148928
+[Debug] [2026-12-16 15:50:35] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:35] cmd operation Program releases locker
+[Debug] [2026-12-16 15:50:41] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 15:50:41] _total_bytes_size : 610
+[Debug] [2026-12-16 15:50:41] cmd id :20002cmd name : Program
+[Debug] [2026-12-16 15:50:41] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 15:50:41] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:41] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:41] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:41] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:41] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 15:50:41] progress bar is 6
+[Debug] [2026-12-16 15:50:41] progress bar is 10
+[Debug] [2026-12-16 15:50:41] progress bar is 15
+[Debug] [2026-12-16 15:50:41] progress bar is 20
+[Debug] [2026-12-16 15:50:41] progress bar is 25
+[Debug] [2026-12-16 15:50:41] progress bar is 30
+[Debug] [2026-12-16 15:50:41] progress bar is 35
+[Debug] [2026-12-16 15:50:41] progress bar is 40
+[Debug] [2026-12-16 15:50:41] progress bar is 45
+[Debug] [2026-12-16 15:50:41] progress bar is 50
+[Debug] [2026-12-16 15:50:41] progress bar is 55
+[Debug] [2026-12-16 15:50:41] progress bar is 60
+[Debug] [2026-12-16 15:50:42] progress bar is 65
+[Debug] [2026-12-16 15:50:42] progress bar is 70
+[Debug] [2026-12-16 15:50:42] progress bar is 75
+[Debug] [2026-12-16 15:50:42] progress bar is 80
+[Debug] [2026-12-16 15:50:42] progress bar is 85
+[Debug] [2026-12-16 15:50:42] progress bar is 90
+[Debug] [2026-12-16 15:50:42] progress bar is 95
+[Debug] [2026-12-16 15:50:42] progress bar is 100
+[Debug] [2026-12-16 15:50:42] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:42] the value in the status register is :4193440
+[Debug] [2026-12-16 15:50:42] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:42] cmd operation Program releases locker
+[Debug] [2026-12-16 15:50:47] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 15:50:47] _total_bytes_size : 610
+[Debug] [2026-12-16 15:50:47] cmd id :20002cmd name : Program
+[Debug] [2026-12-16 15:50:47] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 15:50:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 15:50:47] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 15:50:47] progress bar is 6
+[Debug] [2026-12-16 15:50:47] progress bar is 10
+[Debug] [2026-12-16 15:50:47] progress bar is 15
+[Debug] [2026-12-16 15:50:47] progress bar is 20
+[Debug] [2026-12-16 15:50:47] progress bar is 25
+[Debug] [2026-12-16 15:50:47] progress bar is 30
+[Debug] [2026-12-16 15:50:47] progress bar is 35
+[Debug] [2026-12-16 15:50:47] progress bar is 40
+[Debug] [2026-12-16 15:50:47] progress bar is 45
+[Debug] [2026-12-16 15:50:47] progress bar is 50
+[Debug] [2026-12-16 15:50:47] progress bar is 55
+[Debug] [2026-12-16 15:50:47] progress bar is 60
+[Debug] [2026-12-16 15:50:47] progress bar is 65
+[Debug] [2026-12-16 15:50:47] progress bar is 70
+[Debug] [2026-12-16 15:50:47] progress bar is 75
+[Debug] [2026-12-16 15:50:47] progress bar is 80
+[Debug] [2026-12-16 15:50:47] progress bar is 85
+[Debug] [2026-12-16 15:50:48] progress bar is 90
+[Debug] [2026-12-16 15:50:48] progress bar is 95
+[Debug] [2026-12-16 15:50:48] progress bar is 100
+[Debug] [2026-12-16 15:50:48] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:48] the value in the status register is :4193440
+[Debug] [2026-12-16 15:50:48] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 15:50:48] cmd operation Program releases locker
+[Info] [2026-12-16 16:19:44] /***************************Start jtagserver***************************/
+[Info] [2026-12-16 16:19:44] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 16:19:44] Version: 146967
+[Debug] [2026-12-16 16:19:45] Add a new user_thread, socket descriptor is 1192 user_thread id is 0000000000009B78
+[Debug] [2026-12-16 16:19:45] After adding, map size is : 1
+[Debug] [2026-12-16 16:19:45] Add a new user_thread, socket descriptor is 1200 user_thread id is 0000000000009B78
+[Debug] [2026-12-16 16:19:45] After adding, map size is : 2
+[Debug] [2026-12-16 16:19:45] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-16 16:19:45] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2026-12-16 16:19:45] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 16:19:45] _total_bytes_size : 160
+[Debug] [2026-12-16 16:19:45] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 16:19:45] _total_bytes_size : 96
+[Debug] [2026-12-16 16:19:45] cmd id :40010cmd name : get_cable_paras
+[Debug] [2026-12-16 16:19:47] cmd operation get_cable_paras releases locker
+[Debug] [2026-12-16 16:19:47] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 16:19:47] _total_bytes_size : 101
+[Debug] [2026-12-16 16:19:47] cmd id :20001cmd name : Open config cable
+[Debug] [2026-12-16 16:19:47] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 16:19:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:47] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:47] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 16:19:47] cmd operation Open config cable releases locker
+[Debug] [2026-12-16 16:19:50] Remove the header data from the client, index : 0
+[Debug] [2026-12-16 16:19:50] _total_bytes_size : 262
+[Debug] [2026-12-16 16:19:50] cmd id :4e22cmd name : Program
+[Debug] [2026-12-16 16:19:50] the idcode from the scanning is: 0x20303899
+[Debug] [2026-12-16 16:19:50] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:50] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:50] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:50] the idcode from the scanning is: 0x0
+[Debug] [2026-12-16 16:19:50] begin to read back config registerregAddr is 4
+[Debug] [2026-12-16 16:19:50] progress bar is 6
+[Debug] [2026-12-16 16:19:50] progress bar is 10
+[Debug] [2026-12-16 16:19:50] progress bar is 15
+[Debug] [2026-12-16 16:19:50] progress bar is 20
+[Debug] [2026-12-16 16:19:50] progress bar is 25
+[Debug] [2026-12-16 16:19:50] progress bar is 30
+[Debug] [2026-12-16 16:19:51] progress bar is 35
+[Debug] [2026-12-16 16:19:51] progress bar is 40
+[Debug] [2026-12-16 16:19:51] progress bar is 45
+[Debug] [2026-12-16 16:19:51] progress bar is 50
+[Debug] [2026-12-16 16:19:51] progress bar is 55
+[Debug] [2026-12-16 16:19:51] progress bar is 60
+[Debug] [2026-12-16 16:19:51] progress bar is 65
+[Debug] [2026-12-16 16:19:51] progress bar is 70
+[Debug] [2026-12-16 16:19:51] progress bar is 75
+[Debug] [2026-12-16 16:19:51] progress bar is 80
+[Debug] [2026-12-16 16:19:51] progress bar is 85
+[Debug] [2026-12-16 16:19:51] progress bar is 90
+[Debug] [2026-12-16 16:19:51] progress bar is 95
+[Debug] [2026-12-16 16:19:51] progress bar is 100
+[Debug] [2026-12-16 16:19:51] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 16:19:51] the value in the status register is :4193440
+[Debug] [2026-12-16 16:19:51] begin to read back config registerregAddr is 9
+[Debug] [2026-12-16 16:19:51] cmd operation Program releases locker

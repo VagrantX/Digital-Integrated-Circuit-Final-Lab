@@ -349,3 +349,1539 @@ Cable index 0:USB Cable II/fffffffffffffffe
 [Debug] [2026-12-14 20:27:42] End to send programming cmd.
 [Debug] [2026-12-14 20:27:42] Log::Print : The done bit is 1
 [Debug] [2026-12-14 20:27:42] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
+[Info] [2026-12-15 23:13:30] /***************************Start Configuration***************************/
+[Info] [2026-12-15 23:13:30] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-15 23:13:30] Version: 146967
+[Info] [2026-12-15 23:13:31] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-15 23:13:31] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-15 23:13:33] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-15 23:13:33] Client Local host name:Vagrant
+[Debug] [2026-12-15 23:13:33] Client Local Address:10.25.105.228
+[Debug] [2026-12-15 23:13:33] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-15 23:13:33] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-15 23:13:34] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-15 23:13:34] Finish.
+[Info] [2026-12-15 23:13:34] Connect server succeeded
+[Debug] [2026-12-15 23:13:34] Send RPC:1
+[Debug] [2026-12-15 23:13:34] Send cmd [check version information:40004] OK
+[Debug] [2026-12-15 23:13:34] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-15 23:13:35] Send RPC:2
+[Debug] [2026-12-15 23:13:35] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-15 23:13:35] Begin to send initialize chain cmd...
+[Debug] [2026-12-15 23:13:35] Send RPC:3
+[Debug] [2026-12-15 23:13:35] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-15 23:13:35] End to send initialize chain cmd.
+[Debug] [2026-12-15 23:13:35] COMMAND[check version information] execute successfully, takes 0.8 secs.
+[Debug] [2026-12-15 23:13:35] Log::Print : COMMAND[check version information] execute successfully, takes 0.8 secs.
+[Debug] [2026-12-15 23:13:36] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-12-15 23:13:36] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-15 23:13:36] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-12-15 23:13:36] begin the exec of open cable cmd...
+[Debug] [2026-12-15 23:13:36] Begin to deal with chain from server...
+[Debug] [2026-12-15 23:13:36] Begin to set user chain...
+[Debug] [2026-12-15 23:13:36] End to set user chain.
+[Debug] [2026-12-15 23:13:36] Begin to update graphic item and tree item ...
+[Debug] [2026-12-15 23:13:36] End to update graphic item and tree item ...
+[Debug] [2026-12-15 23:13:36] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-15 23:13:36] Log::Print : PGL22G
+[Debug] [2026-12-15 23:13:36] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-15 23:13:38] set OpenLastPath: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit
+[Debug] [2026-12-15 23:13:38] begin to get device info from CFG file...
+[Debug] [2026-12-15 23:13:38] end to get device info from CFG file...
+[Debug] [2026-12-15 23:13:38] Begin to update graphic item and tree item ...
+[Debug] [2026-12-15 23:13:38] End to update graphic item and tree item ...
+[Debug] [2026-12-15 23:13:38] Begin to update graphic item and tree item ...
+[Debug] [2026-12-15 23:13:38] End to update graphic item and tree item ...
+[Debug] [2026-12-15 23:13:38] End to deal wiht chain from server.
+[Debug] [2026-12-15 23:13:38] end the exec of open cable cmd.
+[Debug] [2026-12-15 23:13:38] COMMAND[Open config cable] execute successfully, takes 3.5 secs.
+[Debug] [2026-12-15 23:13:38] Log::Print : COMMAND[Open config cable] execute successfully, takes 3.5 secs.
+[Debug] [2026-12-15 23:13:40] Begin to send programming cmd...
+[Debug] [2026-12-15 23:13:40] Send RPC:4
+[Debug] [2026-12-15 23:13:40] Begin to send program data.
+[Debug] [2026-12-15 23:13:40] End to send program data.
+[Debug] [2026-12-15 23:13:40] Send cmd [Program:20002] OK
+[Debug] [2026-12-15 23:13:41] The value of Progress is 6
+[Debug] [2026-12-15 23:13:41] The value of Progress is 10
+[Debug] [2026-12-15 23:13:41] The value of Progress is 15
+[Debug] [2026-12-15 23:13:41] The value of Progress is 20
+[Debug] [2026-12-15 23:13:41] The value of Progress is 25
+[Debug] [2026-12-15 23:13:41] The value of Progress is 30
+[Debug] [2026-12-15 23:13:41] The value of Progress is 35
+[Debug] [2026-12-15 23:13:41] The value of Progress is 40
+[Debug] [2026-12-15 23:13:41] The value of Progress is 45
+[Debug] [2026-12-15 23:13:41] The value of Progress is 50
+[Debug] [2026-12-15 23:13:41] The value of Progress is 55
+[Debug] [2026-12-15 23:13:41] The value of Progress is 60
+[Debug] [2026-12-15 23:13:41] The value of Progress is 65
+[Debug] [2026-12-15 23:13:41] The value of Progress is 70
+[Debug] [2026-12-15 23:13:41] The value of Progress is 75
+[Debug] [2026-12-15 23:13:41] The value of Progress is 80
+[Debug] [2026-12-15 23:13:41] The value of Progress is 85
+[Debug] [2026-12-15 23:13:41] The value of Progress is 90
+[Debug] [2026-12-15 23:13:41] The value of Progress is 95
+[Debug] [2026-12-15 23:13:41] The value of Progress is 100
+[Debug] [2026-12-15 23:13:41] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:13:41] End to send programming cmd.
+[Debug] [2026-12-15 23:13:41] Log::Print : The done bit is 1
+[Debug] [2026-12-15 23:13:41] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:14:08] Begin to send programming cmd...
+[Debug] [2026-12-15 23:14:08] Send RPC:5
+[Debug] [2026-12-15 23:14:08] Begin to send program data.
+[Debug] [2026-12-15 23:14:08] End to send program data.
+[Debug] [2026-12-15 23:14:08] Send cmd [Program:20002] OK
+[Debug] [2026-12-15 23:14:08] The value of Progress is 6
+[Debug] [2026-12-15 23:14:08] The value of Progress is 10
+[Debug] [2026-12-15 23:14:08] The value of Progress is 15
+[Debug] [2026-12-15 23:14:08] The value of Progress is 20
+[Debug] [2026-12-15 23:14:08] The value of Progress is 25
+[Debug] [2026-12-15 23:14:08] The value of Progress is 30
+[Debug] [2026-12-15 23:14:08] The value of Progress is 35
+[Debug] [2026-12-15 23:14:08] The value of Progress is 40
+[Debug] [2026-12-15 23:14:08] The value of Progress is 45
+[Debug] [2026-12-15 23:14:08] The value of Progress is 50
+[Debug] [2026-12-15 23:14:08] The value of Progress is 55
+[Debug] [2026-12-15 23:14:09] The value of Progress is 60
+[Debug] [2026-12-15 23:14:09] The value of Progress is 65
+[Debug] [2026-12-15 23:14:09] The value of Progress is 70
+[Debug] [2026-12-15 23:14:09] The value of Progress is 75
+[Debug] [2026-12-15 23:14:09] The value of Progress is 80
+[Debug] [2026-12-15 23:14:09] The value of Progress is 85
+[Debug] [2026-12-15 23:14:09] The value of Progress is 90
+[Debug] [2026-12-15 23:14:09] The value of Progress is 95
+[Debug] [2026-12-15 23:14:09] The value of Progress is 100
+[Debug] [2026-12-15 23:14:09] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:14:09] End to send programming cmd.
+[Debug] [2026-12-15 23:14:09] Log::Print : The done bit is 1
+[Debug] [2026-12-15 23:14:09] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:15:01] Begin to send programming cmd...
+[Debug] [2026-12-15 23:15:01] Send RPC:6
+[Debug] [2026-12-15 23:15:01] Begin to send program data.
+[Debug] [2026-12-15 23:15:01] End to send program data.
+[Debug] [2026-12-15 23:15:01] Send cmd [Program:20002] OK
+[Debug] [2026-12-15 23:15:01] The value of Progress is 6
+[Debug] [2026-12-15 23:15:01] The value of Progress is 10
+[Debug] [2026-12-15 23:15:01] The value of Progress is 15
+[Debug] [2026-12-15 23:15:01] The value of Progress is 20
+[Debug] [2026-12-15 23:15:01] The value of Progress is 25
+[Debug] [2026-12-15 23:15:01] The value of Progress is 30
+[Debug] [2026-12-15 23:15:01] The value of Progress is 35
+[Debug] [2026-12-15 23:15:01] The value of Progress is 40
+[Debug] [2026-12-15 23:15:01] The value of Progress is 45
+[Debug] [2026-12-15 23:15:02] The value of Progress is 50
+[Debug] [2026-12-15 23:15:02] The value of Progress is 55
+[Debug] [2026-12-15 23:15:02] The value of Progress is 60
+[Debug] [2026-12-15 23:15:02] The value of Progress is 65
+[Debug] [2026-12-15 23:15:02] The value of Progress is 70
+[Debug] [2026-12-15 23:15:02] The value of Progress is 75
+[Debug] [2026-12-15 23:15:02] The value of Progress is 80
+[Debug] [2026-12-15 23:15:02] The value of Progress is 85
+[Debug] [2026-12-15 23:15:02] The value of Progress is 90
+[Debug] [2026-12-15 23:15:02] The value of Progress is 95
+[Debug] [2026-12-15 23:15:02] The value of Progress is 100
+[Debug] [2026-12-15 23:15:02] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:15:02] End to send programming cmd.
+[Debug] [2026-12-15 23:15:02] Log::Print : The done bit is 1
+[Debug] [2026-12-15 23:15:02] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:29:24] Begin to send programming cmd...
+[Debug] [2026-12-15 23:29:24] Send RPC:7
+[Debug] [2026-12-15 23:29:24] Begin to send program data.
+[Debug] [2026-12-15 23:29:24] End to send program data.
+[Debug] [2026-12-15 23:29:24] Send cmd [Program:20002] OK
+[Debug] [2026-12-15 23:29:25] The value of Progress is 6
+[Debug] [2026-12-15 23:29:25] The value of Progress is 10
+[Debug] [2026-12-15 23:29:25] The value of Progress is 15
+[Debug] [2026-12-15 23:29:25] The value of Progress is 20
+[Debug] [2026-12-15 23:29:25] The value of Progress is 25
+[Debug] [2026-12-15 23:29:25] The value of Progress is 30
+[Debug] [2026-12-15 23:29:25] The value of Progress is 35
+[Debug] [2026-12-15 23:29:25] The value of Progress is 40
+[Debug] [2026-12-15 23:29:25] The value of Progress is 45
+[Debug] [2026-12-15 23:29:25] The value of Progress is 50
+[Debug] [2026-12-15 23:29:25] The value of Progress is 55
+[Debug] [2026-12-15 23:29:25] The value of Progress is 60
+[Debug] [2026-12-15 23:29:25] The value of Progress is 65
+[Debug] [2026-12-15 23:29:25] The value of Progress is 70
+[Debug] [2026-12-15 23:29:25] The value of Progress is 75
+[Debug] [2026-12-15 23:29:25] The value of Progress is 80
+[Debug] [2026-12-15 23:29:25] The value of Progress is 85
+[Debug] [2026-12-15 23:29:25] The value of Progress is 90
+[Debug] [2026-12-15 23:29:25] The value of Progress is 95
+[Debug] [2026-12-15 23:29:25] The value of Progress is 100
+[Debug] [2026-12-15 23:29:25] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:29:25] End to send programming cmd.
+[Debug] [2026-12-15 23:29:25] Log::Print : The done bit is 1
+[Debug] [2026-12-15 23:29:25] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:31:57] Begin to send programming cmd...
+[Debug] [2026-12-15 23:31:57] Send RPC:8
+[Debug] [2026-12-15 23:31:57] Begin to send program data.
+[Debug] [2026-12-15 23:31:57] End to send program data.
+[Debug] [2026-12-15 23:31:57] Send cmd [Program:20002] OK
+[Debug] [2026-12-15 23:31:57] The value of Progress is 6
+[Debug] [2026-12-15 23:31:57] The value of Progress is 10
+[Debug] [2026-12-15 23:31:57] The value of Progress is 15
+[Debug] [2026-12-15 23:31:57] The value of Progress is 20
+[Debug] [2026-12-15 23:31:57] The value of Progress is 25
+[Debug] [2026-12-15 23:31:57] The value of Progress is 30
+[Debug] [2026-12-15 23:31:57] The value of Progress is 35
+[Debug] [2026-12-15 23:31:57] The value of Progress is 40
+[Debug] [2026-12-15 23:31:57] The value of Progress is 45
+[Debug] [2026-12-15 23:31:58] The value of Progress is 50
+[Debug] [2026-12-15 23:31:58] The value of Progress is 55
+[Debug] [2026-12-15 23:31:58] The value of Progress is 60
+[Debug] [2026-12-15 23:31:58] The value of Progress is 65
+[Debug] [2026-12-15 23:31:58] The value of Progress is 70
+[Debug] [2026-12-15 23:31:58] The value of Progress is 75
+[Debug] [2026-12-15 23:31:58] The value of Progress is 80
+[Debug] [2026-12-15 23:31:58] The value of Progress is 85
+[Debug] [2026-12-15 23:31:58] The value of Progress is 90
+[Debug] [2026-12-15 23:31:58] The value of Progress is 95
+[Debug] [2026-12-15 23:31:58] The value of Progress is 100
+[Debug] [2026-12-15 23:31:58] COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-12-15 23:31:58] End to send programming cmd.
+[Debug] [2026-12-15 23:31:58] Log::Print : The done bit is 1
+[Debug] [2026-12-15 23:31:58] Log::Print : COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-12-15 23:32:17] Begin to send programming cmd...
+[Debug] [2026-12-15 23:32:17] Send RPC:9
+[Debug] [2026-12-15 23:32:17] Begin to send program data.
+[Debug] [2026-12-15 23:32:17] End to send program data.
+[Debug] [2026-12-15 23:32:17] Send cmd [Program:20002] OK
+[Debug] [2026-12-15 23:32:18] The value of Progress is 6
+[Debug] [2026-12-15 23:32:18] The value of Progress is 10
+[Debug] [2026-12-15 23:32:18] The value of Progress is 15
+[Debug] [2026-12-15 23:32:18] The value of Progress is 20
+[Debug] [2026-12-15 23:32:18] The value of Progress is 25
+[Debug] [2026-12-15 23:32:18] The value of Progress is 30
+[Debug] [2026-12-15 23:32:18] The value of Progress is 35
+[Debug] [2026-12-15 23:32:18] The value of Progress is 40
+[Debug] [2026-12-15 23:32:18] The value of Progress is 45
+[Debug] [2026-12-15 23:32:18] The value of Progress is 50
+[Debug] [2026-12-15 23:32:18] The value of Progress is 55
+[Debug] [2026-12-15 23:32:18] The value of Progress is 60
+[Debug] [2026-12-15 23:32:18] The value of Progress is 65
+[Debug] [2026-12-15 23:32:18] The value of Progress is 70
+[Debug] [2026-12-15 23:32:18] The value of Progress is 75
+[Debug] [2026-12-15 23:32:18] The value of Progress is 80
+[Debug] [2026-12-15 23:32:18] The value of Progress is 85
+[Debug] [2026-12-15 23:32:18] The value of Progress is 90
+[Debug] [2026-12-15 23:32:18] The value of Progress is 95
+[Debug] [2026-12-15 23:32:18] The value of Progress is 100
+[Debug] [2026-12-15 23:32:19] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:32:19] End to send programming cmd.
+[Debug] [2026-12-15 23:32:19] Log::Print : The done bit is 1
+[Debug] [2026-12-15 23:32:19] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:32:24] Begin to send programming cmd...
+[Debug] [2026-12-15 23:32:24] Send RPC:10
+[Debug] [2026-12-15 23:32:24] Begin to send program data.
+[Debug] [2026-12-15 23:32:24] End to send program data.
+[Debug] [2026-12-15 23:32:24] Send cmd [Program:20002] OK
+[Debug] [2026-12-15 23:32:25] The value of Progress is 6
+[Debug] [2026-12-15 23:32:25] The value of Progress is 10
+[Debug] [2026-12-15 23:32:25] The value of Progress is 15
+[Debug] [2026-12-15 23:32:25] The value of Progress is 20
+[Debug] [2026-12-15 23:32:25] The value of Progress is 25
+[Debug] [2026-12-15 23:32:25] The value of Progress is 30
+[Debug] [2026-12-15 23:32:25] The value of Progress is 35
+[Debug] [2026-12-15 23:32:25] The value of Progress is 40
+[Debug] [2026-12-15 23:32:25] The value of Progress is 45
+[Debug] [2026-12-15 23:32:25] The value of Progress is 50
+[Debug] [2026-12-15 23:32:25] The value of Progress is 55
+[Debug] [2026-12-15 23:32:25] The value of Progress is 60
+[Debug] [2026-12-15 23:32:25] The value of Progress is 65
+[Debug] [2026-12-15 23:32:25] The value of Progress is 70
+[Debug] [2026-12-15 23:32:25] The value of Progress is 75
+[Debug] [2026-12-15 23:32:25] The value of Progress is 80
+[Debug] [2026-12-15 23:32:25] The value of Progress is 85
+[Debug] [2026-12-15 23:32:25] The value of Progress is 90
+[Debug] [2026-12-15 23:32:25] The value of Progress is 95
+[Debug] [2026-12-15 23:32:25] The value of Progress is 100
+[Debug] [2026-12-15 23:32:25] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-15 23:32:25] End to send programming cmd.
+[Debug] [2026-12-15 23:32:25] Log::Print : The done bit is 1
+[Debug] [2026-12-15 23:32:25] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Info] [2026-12-15 23:33:06] /***************************End Configration***************************/
+[Info] [2026-12-16 10:17:09] /***************************Start Configuration***************************/
+[Info] [2026-12-16 10:17:09] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:17:09] Version: 146967
+[Info] [2026-12-16 10:17:10] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:17:10] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:17:12] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:17:12] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:12] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:12] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:13] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:17] ConnectionRefusedError
+[Debug] [2026-12-16 10:17:18] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:18] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:18] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:18] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:22] ConnectionRefusedError
+[Debug] [2026-12-16 10:17:23] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:23] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:23] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:23] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:27] ConnectionRefusedError
+[Debug] [2026-12-16 10:17:28] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:28] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:28] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:28] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:32] ConnectionRefusedError
+[Debug] [2026-12-16 10:17:33] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:33] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:33] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:33] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:37] ConnectionRefusedError
+[Debug] [2026-12-16 10:17:37] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:17:37] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:17:37] begin remove user device...
+[Debug] [2026-12-16 10:17:37] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:17:37] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:17:37] end remove user device.
+[Debug] [2026-12-16 10:17:37] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:17:37] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:17:37] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:17:37] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:17:37] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:17:44] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:17:44] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:44] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:44] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:44] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:48] ConnectionRefusedError
+[Debug] [2026-12-16 10:17:49] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:49] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:49] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:49] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:53] ConnectionRefusedError
+[Debug] [2026-12-16 10:17:54] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:17:54] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:17:54] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:17:54] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:17:59] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:00] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:00] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:00] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:00] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:04] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:04] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:18:04] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:18:04] begin remove user device...
+[Debug] [2026-12-16 10:18:04] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:18:04] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:18:04] end remove user device.
+[Debug] [2026-12-16 10:18:04] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:18:04] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:18:04] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:18:04] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:18:04] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:18:14] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:18:14] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:14] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:14] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:14] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:18] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:19] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:19] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:19] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:19] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:23] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:24] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:24] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:24] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:24] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:28] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:29] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:29] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:29] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:29] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:34] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:35] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:35] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:35] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:35] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:39] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:40] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:40] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:40] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:40] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:44] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:45] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:45] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:45] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:45] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:49] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:50] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:50] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:50] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:50] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:54] ConnectionRefusedError
+[Debug] [2026-12-16 10:18:55] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:18:55] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:18:55] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:18:55] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:18:59] ConnectionRefusedError
+[Debug] [2026-12-16 10:19:00] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:19:00] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:19:00] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:19:00] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-16 10:19:03] /***************************End Configration***************************/
+[Info] [2026-12-16 10:19:04] /***************************Start Configuration***************************/
+[Info] [2026-12-16 10:19:04] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:19:04] Version: 146967
+[Info] [2026-12-16 10:19:05] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:19:05] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:19:08] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:19:09] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:19:09] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:19:09] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:19:09] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:19:13] ConnectionRefusedError
+[Debug] [2026-12-16 10:19:14] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:19:14] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:19:14] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:19:14] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:19:18] ConnectionRefusedError
+[Debug] [2026-12-16 10:19:18] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:19:18] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:19:18] begin remove user device...
+[Debug] [2026-12-16 10:19:18] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:19:18] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:19:18] end remove user device.
+[Debug] [2026-12-16 10:19:18] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:19:18] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:19:18] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:19:18] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:19:18] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:19:59] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:19:59] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:19:59] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:19:59] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:19:59] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:03] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:04] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:04] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:04] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:04] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:08] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:09] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:09] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:09] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:09] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:13] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:14] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:14] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:14] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:14] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:18] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:19] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:19] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:19] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:19] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:24] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:25] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:25] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:25] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:25] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:29] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:30] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:30] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:30] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:30] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:34] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:35] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:35] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:35] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:35] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:39] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:40] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:40] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:40] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:40] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:44] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:45] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:45] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:45] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:45] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:49] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:50] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:50] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:50] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:50] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:54] ConnectionRefusedError
+[Debug] [2026-12-16 10:20:55] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:20:55] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:20:55] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:20:55] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:20:59] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:00] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:00] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:00] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:00] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:04] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:05] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:05] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:05] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:05] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:09] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:10] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:10] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:10] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:10] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:14] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:15] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:15] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:15] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:15] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:20] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:21] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:21] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:21] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:21] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:25] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:26] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:26] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:26] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:26] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:30] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:31] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:31] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:31] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:31] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:35] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:36] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:36] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:36] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:36] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:40] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:41] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:41] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:41] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:41] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:21:45] ConnectionRefusedError
+[Debug] [2026-12-16 10:21:45] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:21:45] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:21:45] begin remove user device...
+[Debug] [2026-12-16 10:21:45] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:21:45] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:21:45] end remove user device.
+[Debug] [2026-12-16 10:21:45] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:21:45] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:21:45] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:21:45] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:21:45] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Debug] [2026-12-16 10:21:50] begin to add pango device by bitstream file.
+[Info] [2026-12-16 10:21:52] set OpenLastPath: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit
+[Debug] [2026-12-16 10:21:52] begin to get device info from CFG file...
+[Debug] [2026-12-16 10:21:52] end to get device info from CFG file...
+[Info] [2026-12-16 10:21:52] Loading file done : C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit
+[Info] [2026-12-16 10:21:52] Added device successfully : Logos-PGL22G
+[Debug] [2026-12-16 10:21:52] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:21:52] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:21:52] end to add pango device by bitstream file.
+[Debug] [2026-12-16 10:21:52] Log::Print : Loading file 'C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit' done!
+[Debug] [2026-12-16 10:21:52] Log::Print : Added Device Logos-PGL22G successfully!
+[Info] [2026-12-16 10:21:56] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:21:56] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:21:56] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:21:56] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:21:56] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:00] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:01] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:01] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:01] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:01] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:05] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:06] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:06] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:06] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:06] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-16 10:22:09] /***************************End Configration***************************/
+[Info] [2026-12-16 10:22:19] /***************************Start Configuration***************************/
+[Info] [2026-12-16 10:22:19] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:22:19] Version: 146967
+[Info] [2026-12-16 10:22:20] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:22:20] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:22:21] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:22:21] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:21] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:21] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:21] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:26] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:27] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:27] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:27] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:27] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:31] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:32] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:32] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:32] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:32] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:36] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:37] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:37] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:37] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:37] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:41] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:42] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:42] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:42] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:42] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:46] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:47] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:47] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:47] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:47] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:51] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:52] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:52] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:52] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:52] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:22:56] ConnectionRefusedError
+[Debug] [2026-12-16 10:22:57] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:22:57] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:22:57] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:22:57] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:01] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:02] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:02] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:02] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:02] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:06] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:07] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:07] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:07] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:07] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:11] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:12] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:12] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:12] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:12] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:16] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:17] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:17] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:17] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:17] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:22] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:23] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:23] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:23] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:23] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:27] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:28] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:28] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:28] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:28] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:32] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:33] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:33] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:33] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:33] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:37] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:38] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:38] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:38] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:38] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:42] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:43] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:43] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:43] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:43] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:47] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:48] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:48] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:48] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:48] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:52] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:53] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:53] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:53] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:53] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:23:57] ConnectionRefusedError
+[Debug] [2026-12-16 10:23:58] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:23:58] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:23:58] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:23:58] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:02] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:03] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:03] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:03] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:03] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:07] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:08] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:08] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:08] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:08] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:12] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:13] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:13] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:13] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:13] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:17] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:18] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:18] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:18] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:18] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:23] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:24] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:24] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:24] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:24] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:28] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:29] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:29] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:29] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:29] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:33] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:34] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:34] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:34] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:34] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:38] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:39] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:39] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:39] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:39] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:43] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:44] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:44] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:44] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:44] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:48] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:49] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:49] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:49] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:49] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:53] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:54] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:24:54] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:24:54] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:24:54] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:24:58] ConnectionRefusedError
+[Debug] [2026-12-16 10:24:58] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:24:58] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:24:58] begin remove user device...
+[Debug] [2026-12-16 10:24:58] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:24:58] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:24:58] end remove user device.
+[Debug] [2026-12-16 10:24:58] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:24:58] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:24:58] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:24:58] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:24:58] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:25:25] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:25:25] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:25:25] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:25:25] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:25:25] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:25:29] ConnectionRefusedError
+[Debug] [2026-12-16 10:25:30] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:25:30] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:25:30] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:25:30] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:25:34] ConnectionRefusedError
+[Debug] [2026-12-16 10:25:35] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:25:35] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:25:35] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:25:35] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:25:39] ConnectionRefusedError
+[Debug] [2026-12-16 10:25:40] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:25:40] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:25:40] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:25:40] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:25:44] ConnectionRefusedError
+[Debug] [2026-12-16 10:25:45] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:25:45] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:25:45] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:25:45] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:25:50] ConnectionRefusedError
+[Debug] [2026-12-16 10:25:51] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:25:51] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:25:51] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:25:51] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:25:55] ConnectionRefusedError
+[Debug] [2026-12-16 10:25:56] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:25:56] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:25:56] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:25:56] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:00] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:00] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:26:00] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:26:00] begin remove user device...
+[Debug] [2026-12-16 10:26:00] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:00] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:00] end remove user device.
+[Debug] [2026-12-16 10:26:00] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:26:00] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:00] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:00] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:26:00] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:26:09] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:26:09] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:09] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:09] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:09] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:13] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:14] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:14] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:14] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:14] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:18] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:19] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:19] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:19] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:19] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:23] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:24] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:24] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:24] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:24] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:28] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:29] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:29] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:29] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:29] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:33] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:33] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:26:33] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:26:33] begin remove user device...
+[Debug] [2026-12-16 10:26:33] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:33] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:33] end remove user device.
+[Debug] [2026-12-16 10:26:33] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:26:33] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:33] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:26:33] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:26:33] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:26:35] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:26:35] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:35] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:35] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:35] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:39] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:40] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:40] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:40] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:40] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:44] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:45] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:45] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:45] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:45] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:49] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:50] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:50] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:50] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:50] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:26:54] ConnectionRefusedError
+[Debug] [2026-12-16 10:26:55] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:26:55] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:26:55] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:26:55] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:00] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:01] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:01] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:01] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:01] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:05] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:06] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:06] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:06] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:06] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:10] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:11] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:11] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:11] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:11] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:15] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:16] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:16] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:16] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:16] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:20] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:21] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:21] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:21] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:21] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:25] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:26] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:26] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:26] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:26] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:30] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:31] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:31] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:31] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:31] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:35] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:36] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:36] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:36] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:36] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:40] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:41] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:41] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:41] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:41] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:45] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:46] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:46] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:46] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:46] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:50] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:51] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:51] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:51] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:51] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:27:56] ConnectionRefusedError
+[Debug] [2026-12-16 10:27:57] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:27:57] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:27:57] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:27:57] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:01] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:02] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:02] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:02] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:02] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:06] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:07] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:07] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:07] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:07] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:11] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:12] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:12] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:12] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:12] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:16] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:17] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:17] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:17] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:17] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:21] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:22] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:22] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:22] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:22] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:26] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:27] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:27] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:27] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:27] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:31] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:32] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:32] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:32] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:32] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:36] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:37] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:37] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:37] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:37] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:41] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:42] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:42] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:42] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:42] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:46] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:47] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:47] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:47] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:47] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:52] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:53] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:53] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:53] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:53] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:28:57] ConnectionRefusedError
+[Debug] [2026-12-16 10:28:58] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:28:58] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:28:58] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:28:58] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:29:02] ConnectionRefusedError
+[Debug] [2026-12-16 10:29:03] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:29:03] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:29:03] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:29:03] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:29:07] ConnectionRefusedError
+[Debug] [2026-12-16 10:29:08] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:29:08] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:29:08] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:29:08] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:29:12] ConnectionRefusedError
+[Debug] [2026-12-16 10:29:12] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:29:12] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:29:12] begin remove user device...
+[Debug] [2026-12-16 10:29:12] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:29:12] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:29:12] end remove user device.
+[Debug] [2026-12-16 10:29:12] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:29:12] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:29:12] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:29:12] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:29:12] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:30:53] /***************************Start Configuration***************************/
+[Info] [2026-12-16 10:30:53] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:30:53] Version: 146967
+[Info] [2026-12-16 10:30:54] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:30:54] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:30:56] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:30:56] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:30:56] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:30:56] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:30:56] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:00] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:01] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:01] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:01] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:01] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:05] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:06] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:06] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:06] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:06] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:10] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:10] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:31:10] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:31:10] begin remove user device...
+[Debug] [2026-12-16 10:31:10] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:31:10] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:31:10] end remove user device.
+[Debug] [2026-12-16 10:31:10] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:31:10] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:31:10] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:31:10] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:31:11] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:31:17] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:31:17] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:17] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:17] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:17] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:21] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:22] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:22] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:22] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:22] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:27] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:28] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:28] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:28] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:28] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:32] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:33] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:33] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:33] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:33] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:37] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:38] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:38] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:38] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:38] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:42] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:43] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:43] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:43] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:43] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:47] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:48] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:48] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:48] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:48] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:52] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:53] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:53] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:53] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:53] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:31:57] ConnectionRefusedError
+[Debug] [2026-12-16 10:31:58] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:31:58] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:31:58] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:31:58] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:02] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:03] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:03] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:03] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:03] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:07] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:08] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:08] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:08] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:08] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:12] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:13] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:13] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:13] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:13] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:17] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:18] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:18] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:18] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:18] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:23] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:24] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:24] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:24] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:24] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:28] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:29] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:29] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:29] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:29] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:33] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:34] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:34] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:34] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:34] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:38] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:39] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:39] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:39] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:39] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:43] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:44] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:44] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:44] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:44] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:48] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:49] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:49] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:49] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:49] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:53] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:54] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:54] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:54] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:54] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:32:58] ConnectionRefusedError
+[Debug] [2026-12-16 10:32:59] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:32:59] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:32:59] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:32:59] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:33:03] ConnectionRefusedError
+[Debug] [2026-12-16 10:33:04] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:33:04] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:33:04] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:33:04] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:33:08] ConnectionRefusedError
+[Debug] [2026-12-16 10:33:09] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:33:09] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:33:09] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:33:09] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:33:13] ConnectionRefusedError
+[Debug] [2026-12-16 10:33:13] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:33:13] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:33:13] begin remove user device...
+[Debug] [2026-12-16 10:33:13] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:13] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:13] end remove user device.
+[Debug] [2026-12-16 10:33:13] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:33:13] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:13] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:13] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:33:13] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:33:15] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:33:15] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:33:15] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:33:15] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:33:15] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:33:19] ConnectionRefusedError
+[Debug] [2026-12-16 10:33:20] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:33:20] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:33:20] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:33:20] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Error] [2026-12-16 10:33:24] ConnectionRefusedError
+[Debug] [2026-12-16 10:33:24] Begin to delete graphic item and tree item ...
+[Debug] [2026-12-16 10:33:24] Begin to remove all device in BS mode...
+[Debug] [2026-12-16 10:33:24] begin remove user device...
+[Debug] [2026-12-16 10:33:24] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:24] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:24] end remove user device.
+[Debug] [2026-12-16 10:33:24] End to remove devices in BS mode...
+[Debug] [2026-12-16 10:33:24] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:24] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:33:24] End to delete graphic item and tree item ...
+[Error] [2026-12-16 10:33:24] MsgOut: CdtCommon-0402: Fail to connect to server. The connection was refused by the peer (or timed out). Make sure the Data server is running, and check that the host name and port settings are correct.
+[Info] [2026-12-16 10:35:31] /***************************End Configration***************************/
+[Info] [2026-12-16 10:37:38] /***************************Start Configuration***************************/
+[Info] [2026-12-16 10:37:38] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 10:37:38] Version: 146967
+[Info] [2026-12-16 10:37:39] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:37:39] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 10:37:40] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 10:37:40] Client Local host name:Vagrant
+[Debug] [2026-12-16 10:37:40] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 10:37:40] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 10:37:40] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-16 10:37:41] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-16 10:37:41] Finish.
+[Info] [2026-12-16 10:37:41] Connect server succeeded
+[Debug] [2026-12-16 10:37:41] Send RPC:1
+[Debug] [2026-12-16 10:37:41] Send cmd [check version information:40004] OK
+[Debug] [2026-12-16 10:37:41] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-16 10:37:41] Send RPC:2
+[Debug] [2026-12-16 10:37:41] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-16 10:37:41] Begin to send initialize chain cmd...
+[Debug] [2026-12-16 10:37:41] Send RPC:3
+[Debug] [2026-12-16 10:37:41] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-16 10:37:41] End to send initialize chain cmd.
+[Debug] [2026-12-16 10:37:41] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2026-12-16 10:37:41] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2026-12-16 10:37:42] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 10:37:42] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-16 10:37:42] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 10:37:42] begin the exec of open cable cmd...
+[Debug] [2026-12-16 10:37:42] Begin to deal with chain from server...
+[Debug] [2026-12-16 10:37:42] Begin to set user chain...
+[Debug] [2026-12-16 10:37:42] End to set user chain.
+[Debug] [2026-12-16 10:37:42] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:37:42] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:37:43] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-16 10:37:43] Log::Print : PGL22G
+[Debug] [2026-12-16 10:37:43] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-16 10:37:44] set OpenLastPath: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit
+[Debug] [2026-12-16 10:37:44] begin to get device info from CFG file...
+[Debug] [2026-12-16 10:37:44] end to get device info from CFG file...
+[Debug] [2026-12-16 10:37:44] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:37:44] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:37:44] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 10:37:44] End to update graphic item and tree item ...
+[Debug] [2026-12-16 10:37:44] End to deal wiht chain from server.
+[Debug] [2026-12-16 10:37:44] end the exec of open cable cmd.
+[Debug] [2026-12-16 10:37:44] COMMAND[Open config cable] execute successfully, takes 3.4 secs.
+[Debug] [2026-12-16 10:37:44] Log::Print : COMMAND[Open config cable] execute successfully, takes 3.4 secs.
+[Debug] [2026-12-16 10:37:46] Begin to send programming cmd...
+[Debug] [2026-12-16 10:37:46] Send RPC:4
+[Debug] [2026-12-16 10:37:46] Begin to send program data.
+[Debug] [2026-12-16 10:37:46] End to send program data.
+[Debug] [2026-12-16 10:37:46] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 10:37:46] The value of Progress is 6
+[Debug] [2026-12-16 10:37:46] The value of Progress is 10
+[Debug] [2026-12-16 10:37:47] The value of Progress is 15
+[Debug] [2026-12-16 10:37:47] The value of Progress is 20
+[Debug] [2026-12-16 10:37:47] The value of Progress is 25
+[Debug] [2026-12-16 10:37:47] The value of Progress is 30
+[Debug] [2026-12-16 10:37:47] The value of Progress is 35
+[Debug] [2026-12-16 10:37:47] The value of Progress is 40
+[Debug] [2026-12-16 10:37:47] The value of Progress is 45
+[Debug] [2026-12-16 10:37:47] The value of Progress is 50
+[Debug] [2026-12-16 10:37:47] The value of Progress is 55
+[Debug] [2026-12-16 10:37:47] The value of Progress is 60
+[Debug] [2026-12-16 10:37:47] The value of Progress is 65
+[Debug] [2026-12-16 10:37:47] The value of Progress is 70
+[Debug] [2026-12-16 10:37:47] The value of Progress is 75
+[Debug] [2026-12-16 10:37:47] The value of Progress is 80
+[Debug] [2026-12-16 10:37:47] The value of Progress is 85
+[Debug] [2026-12-16 10:37:47] The value of Progress is 90
+[Debug] [2026-12-16 10:37:47] The value of Progress is 95
+[Debug] [2026-12-16 10:37:47] The value of Progress is 100
+[Debug] [2026-12-16 10:37:47] COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 10:37:47] End to send programming cmd.
+[Debug] [2026-12-16 10:37:47] Log::Print : The done bit is 1
+[Debug] [2026-12-16 10:37:47] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 14:28:24] Begin to send programming cmd...
+[Debug] [2026-12-16 14:28:24] Send RPC:5
+[Debug] [2026-12-16 14:28:24] Begin to send program data.
+[Debug] [2026-12-16 14:28:24] End to send program data.
+[Debug] [2026-12-16 14:28:24] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 14:28:24] The value of Progress is 6
+[Debug] [2026-12-16 14:28:24] The value of Progress is 10
+[Debug] [2026-12-16 14:28:24] The value of Progress is 15
+[Debug] [2026-12-16 14:28:24] The value of Progress is 20
+[Debug] [2026-12-16 14:28:24] The value of Progress is 25
+[Debug] [2026-12-16 14:28:24] The value of Progress is 30
+[Debug] [2026-12-16 14:28:24] The value of Progress is 35
+[Debug] [2026-12-16 14:28:24] The value of Progress is 40
+[Debug] [2026-12-16 14:28:24] The value of Progress is 45
+[Debug] [2026-12-16 14:28:24] The value of Progress is 50
+[Debug] [2026-12-16 14:28:25] The value of Progress is 55
+[Debug] [2026-12-16 14:28:25] The value of Progress is 60
+[Debug] [2026-12-16 14:28:25] The value of Progress is 65
+[Debug] [2026-12-16 14:28:25] The value of Progress is 70
+[Debug] [2026-12-16 14:28:25] The value of Progress is 75
+[Debug] [2026-12-16 14:28:25] The value of Progress is 80
+[Debug] [2026-12-16 14:28:25] The value of Progress is 85
+[Debug] [2026-12-16 14:28:25] The value of Progress is 90
+[Debug] [2026-12-16 14:28:25] The value of Progress is 95
+[Debug] [2026-12-16 14:28:25] The value of Progress is 100
+[Debug] [2026-12-16 14:28:25] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-16 14:28:25] End to send programming cmd.
+[Debug] [2026-12-16 14:28:25] Log::Print : The done bit is 1
+[Debug] [2026-12-16 14:28:25] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-16 14:28:43] Begin to send programming cmd...
+[Debug] [2026-12-16 14:28:43] Send RPC:6
+[Debug] [2026-12-16 14:28:43] Begin to send program data.
+[Debug] [2026-12-16 14:28:43] End to send program data.
+[Debug] [2026-12-16 14:28:43] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 14:28:43] The value of Progress is 6
+[Debug] [2026-12-16 14:28:43] The value of Progress is 10
+[Debug] [2026-12-16 14:28:43] The value of Progress is 15
+[Debug] [2026-12-16 14:28:43] The value of Progress is 20
+[Debug] [2026-12-16 14:28:43] The value of Progress is 25
+[Debug] [2026-12-16 14:28:43] The value of Progress is 30
+[Debug] [2026-12-16 14:28:43] The value of Progress is 35
+[Debug] [2026-12-16 14:28:43] The value of Progress is 40
+[Debug] [2026-12-16 14:28:43] The value of Progress is 45
+[Debug] [2026-12-16 14:28:43] The value of Progress is 50
+[Debug] [2026-12-16 14:28:43] The value of Progress is 55
+[Debug] [2026-12-16 14:28:43] The value of Progress is 60
+[Debug] [2026-12-16 14:28:43] The value of Progress is 65
+[Debug] [2026-12-16 14:28:43] The value of Progress is 70
+[Debug] [2026-12-16 14:28:43] The value of Progress is 75
+[Debug] [2026-12-16 14:28:43] The value of Progress is 80
+[Debug] [2026-12-16 14:28:43] The value of Progress is 85
+[Debug] [2026-12-16 14:28:43] The value of Progress is 90
+[Debug] [2026-12-16 14:28:43] The value of Progress is 95
+[Debug] [2026-12-16 14:28:43] The value of Progress is 100
+[Debug] [2026-12-16 14:28:44] COMMAND[Program] execute successfully, takes 1.0 secs.
+[Debug] [2026-12-16 14:28:44] End to send programming cmd.
+[Debug] [2026-12-16 14:28:44] Log::Print : The done bit is 1
+[Debug] [2026-12-16 14:28:44] Log::Print : COMMAND[Program] execute successfully, takes 1.0 secs.
+[Info] [2026-12-16 14:29:16] /***************************End Configration***************************/
+[Info] [2026-12-16 15:50:11] /***************************Start Configuration***************************/
+[Info] [2026-12-16 15:50:11] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 15:50:11] Version: 146967
+[Info] [2026-12-16 15:50:12] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 15:50:12] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 15:50:15] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 15:50:16] Client Local host name:Vagrant
+[Debug] [2026-12-16 15:50:16] Client Local Address:10.15.6.39
+[Debug] [2026-12-16 15:50:16] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 15:50:16] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-16 15:50:16] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-16 15:50:16] Finish.
+[Info] [2026-12-16 15:50:16] Connect server succeeded
+[Debug] [2026-12-16 15:50:16] Send RPC:1
+[Debug] [2026-12-16 15:50:16] Send cmd [check version information:40004] OK
+[Debug] [2026-12-16 15:50:16] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-16 15:50:17] Send RPC:2
+[Debug] [2026-12-16 15:50:17] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-16 15:50:17] Begin to send initialize chain cmd...
+[Debug] [2026-12-16 15:50:17] Send RPC:3
+[Debug] [2026-12-16 15:50:17] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-16 15:50:17] End to send initialize chain cmd.
+[Debug] [2026-12-16 15:50:17] COMMAND[check version information] execute successfully, takes 0.6 secs.
+[Debug] [2026-12-16 15:50:17] Log::Print : COMMAND[check version information] execute successfully, takes 0.6 secs.
+[Debug] [2026-12-16 15:50:18] COMMAND[get_cable_paras] execute successfully, takes 1.2 secs.
+[Debug] [2026-12-16 15:50:18] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-16 15:50:18] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.2 secs.
+[Debug] [2026-12-16 15:50:18] begin the exec of open cable cmd...
+[Debug] [2026-12-16 15:50:18] Begin to deal with chain from server...
+[Debug] [2026-12-16 15:50:18] Begin to set user chain...
+[Debug] [2026-12-16 15:50:18] End to set user chain.
+[Debug] [2026-12-16 15:50:18] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 15:50:18] End to update graphic item and tree item ...
+[Debug] [2026-12-16 15:50:18] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-16 15:50:18] Log::Print : PGL22G
+[Debug] [2026-12-16 15:50:18] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-16 15:50:20] set OpenLastPath: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit
+[Debug] [2026-12-16 15:50:20] begin to get device info from CFG file...
+[Debug] [2026-12-16 15:50:20] end to get device info from CFG file...
+[Debug] [2026-12-16 15:50:20] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 15:50:20] End to update graphic item and tree item ...
+[Debug] [2026-12-16 15:50:20] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 15:50:21] End to update graphic item and tree item ...
+[Debug] [2026-12-16 15:50:21] End to deal wiht chain from server.
+[Debug] [2026-12-16 15:50:21] end the exec of open cable cmd.
+[Debug] [2026-12-16 15:50:21] COMMAND[Open config cable] execute successfully, takes 3.8 secs.
+[Debug] [2026-12-16 15:50:21] Log::Print : COMMAND[Open config cable] execute successfully, takes 3.8 secs.
+[Debug] [2026-12-16 15:50:22] Begin to send programming cmd...
+[Debug] [2026-12-16 15:50:22] Send RPC:4
+[Debug] [2026-12-16 15:50:22] Begin to send program data.
+[Debug] [2026-12-16 15:50:22] End to send program data.
+[Debug] [2026-12-16 15:50:22] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 15:50:22] The value of Progress is 6
+[Debug] [2026-12-16 15:50:22] The value of Progress is 10
+[Debug] [2026-12-16 15:50:23] The value of Progress is 15
+[Debug] [2026-12-16 15:50:23] The value of Progress is 20
+[Debug] [2026-12-16 15:50:23] The value of Progress is 25
+[Debug] [2026-12-16 15:50:23] The value of Progress is 30
+[Debug] [2026-12-16 15:50:23] The value of Progress is 35
+[Debug] [2026-12-16 15:50:23] The value of Progress is 40
+[Debug] [2026-12-16 15:50:23] The value of Progress is 45
+[Debug] [2026-12-16 15:50:23] The value of Progress is 50
+[Debug] [2026-12-16 15:50:23] The value of Progress is 55
+[Debug] [2026-12-16 15:50:23] The value of Progress is 60
+[Debug] [2026-12-16 15:50:23] The value of Progress is 65
+[Debug] [2026-12-16 15:50:23] The value of Progress is 70
+[Debug] [2026-12-16 15:50:23] The value of Progress is 75
+[Debug] [2026-12-16 15:50:23] The value of Progress is 80
+[Debug] [2026-12-16 15:50:23] The value of Progress is 85
+[Debug] [2026-12-16 15:50:23] The value of Progress is 90
+[Debug] [2026-12-16 15:50:23] The value of Progress is 95
+[Debug] [2026-12-16 15:50:23] The value of Progress is 100
+[Debug] [2026-12-16 15:50:23] COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 15:50:23] End to send programming cmd.
+[Debug] [2026-12-16 15:50:23] Log::Print : The done bit is 1
+[Debug] [2026-12-16 15:50:23] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 15:50:30] Begin to send programming cmd...
+[Debug] [2026-12-16 15:50:30] Send RPC:5
+[Debug] [2026-12-16 15:50:30] Begin to send program data.
+[Debug] [2026-12-16 15:50:30] End to send program data.
+[Debug] [2026-12-16 15:50:30] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 15:50:32] The value of Progress is 6
+[Debug] [2026-12-16 15:50:32] The value of Progress is 10
+[Debug] [2026-12-16 15:50:32] The value of Progress is 15
+[Debug] [2026-12-16 15:50:32] The value of Progress is 20
+[Debug] [2026-12-16 15:50:32] The value of Progress is 25
+[Debug] [2026-12-16 15:50:32] The value of Progress is 30
+[Debug] [2026-12-16 15:50:32] The value of Progress is 35
+[Debug] [2026-12-16 15:50:32] The value of Progress is 40
+[Debug] [2026-12-16 15:50:32] The value of Progress is 45
+[Debug] [2026-12-16 15:50:32] The value of Progress is 50
+[Debug] [2026-12-16 15:50:32] The value of Progress is 55
+[Debug] [2026-12-16 15:50:32] The value of Progress is 60
+[Debug] [2026-12-16 15:50:32] The value of Progress is 65
+[Debug] [2026-12-16 15:50:32] The value of Progress is 70
+[Debug] [2026-12-16 15:50:32] The value of Progress is 75
+[Debug] [2026-12-16 15:50:32] The value of Progress is 80
+[Debug] [2026-12-16 15:50:32] The value of Progress is 85
+[Debug] [2026-12-16 15:50:32] The value of Progress is 90
+[Debug] [2026-12-16 15:50:32] The value of Progress is 95
+[Debug] [2026-12-16 15:50:32] The value of Progress is 100
+[Error] [2026-12-16 15:50:35] fail to exec Program cmd...
+[Debug] [2026-12-16 15:50:35] End to send programming cmd.
+[Error] [2026-12-16 15:50:35] MsgOut: JtagServer-0312: DONE pin did not go high.
+[Error] [2026-12-16 15:50:35] MsgOut: Configuration-0008: The command 'Program' execute fail.
+[Debug] [2026-12-16 15:50:41] Begin to send programming cmd...
+[Debug] [2026-12-16 15:50:41] Send RPC:6
+[Debug] [2026-12-16 15:50:41] Begin to send program data.
+[Debug] [2026-12-16 15:50:41] End to send program data.
+[Debug] [2026-12-16 15:50:41] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 15:50:41] The value of Progress is 6
+[Debug] [2026-12-16 15:50:41] The value of Progress is 10
+[Debug] [2026-12-16 15:50:41] The value of Progress is 15
+[Debug] [2026-12-16 15:50:41] The value of Progress is 20
+[Debug] [2026-12-16 15:50:41] The value of Progress is 25
+[Debug] [2026-12-16 15:50:41] The value of Progress is 30
+[Debug] [2026-12-16 15:50:41] The value of Progress is 35
+[Debug] [2026-12-16 15:50:41] The value of Progress is 40
+[Debug] [2026-12-16 15:50:41] The value of Progress is 45
+[Debug] [2026-12-16 15:50:41] The value of Progress is 50
+[Debug] [2026-12-16 15:50:41] The value of Progress is 55
+[Debug] [2026-12-16 15:50:41] The value of Progress is 60
+[Debug] [2026-12-16 15:50:42] The value of Progress is 65
+[Debug] [2026-12-16 15:50:42] The value of Progress is 70
+[Debug] [2026-12-16 15:50:42] The value of Progress is 75
+[Debug] [2026-12-16 15:50:42] The value of Progress is 80
+[Debug] [2026-12-16 15:50:42] The value of Progress is 85
+[Debug] [2026-12-16 15:50:42] The value of Progress is 90
+[Debug] [2026-12-16 15:50:42] The value of Progress is 95
+[Debug] [2026-12-16 15:50:42] The value of Progress is 100
+[Debug] [2026-12-16 15:50:42] COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 15:50:42] End to send programming cmd.
+[Debug] [2026-12-16 15:50:42] Log::Print : The done bit is 1
+[Debug] [2026-12-16 15:50:42] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 15:50:47] Begin to send programming cmd...
+[Debug] [2026-12-16 15:50:47] Send RPC:7
+[Debug] [2026-12-16 15:50:47] Begin to send program data.
+[Debug] [2026-12-16 15:50:47] End to send program data.
+[Debug] [2026-12-16 15:50:47] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 15:50:47] The value of Progress is 6
+[Debug] [2026-12-16 15:50:47] The value of Progress is 10
+[Debug] [2026-12-16 15:50:47] The value of Progress is 15
+[Debug] [2026-12-16 15:50:47] The value of Progress is 20
+[Debug] [2026-12-16 15:50:47] The value of Progress is 25
+[Debug] [2026-12-16 15:50:47] The value of Progress is 30
+[Debug] [2026-12-16 15:50:47] The value of Progress is 35
+[Debug] [2026-12-16 15:50:47] The value of Progress is 40
+[Debug] [2026-12-16 15:50:47] The value of Progress is 45
+[Debug] [2026-12-16 15:50:47] The value of Progress is 50
+[Debug] [2026-12-16 15:50:47] The value of Progress is 55
+[Debug] [2026-12-16 15:50:47] The value of Progress is 60
+[Debug] [2026-12-16 15:50:47] The value of Progress is 65
+[Debug] [2026-12-16 15:50:47] The value of Progress is 70
+[Debug] [2026-12-16 15:50:47] The value of Progress is 75
+[Debug] [2026-12-16 15:50:47] The value of Progress is 80
+[Debug] [2026-12-16 15:50:47] The value of Progress is 85
+[Debug] [2026-12-16 15:50:48] The value of Progress is 90
+[Debug] [2026-12-16 15:50:48] The value of Progress is 95
+[Debug] [2026-12-16 15:50:48] The value of Progress is 100
+[Debug] [2026-12-16 15:50:48] COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 15:50:48] End to send programming cmd.
+[Debug] [2026-12-16 15:50:48] Log::Print : The done bit is 1
+[Debug] [2026-12-16 15:50:48] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
+[Info] [2026-12-16 15:51:24] /***************************End Configration***************************/
+[Info] [2026-12-16 16:19:41] /***************************Start Configuration***************************/
+[Info] [2026-12-16 16:19:41] Path: C:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2026-12-16 16:19:41] Version: 146967
+[Info] [2026-12-16 16:19:42] Current Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 16:19:42] PDS Dir Path: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F
+[Info] [2026-12-16 16:19:44] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-12-16 16:19:44] Client Local host name:Vagrant
+[Debug] [2026-12-16 16:19:44] Client Local Address:10.25.105.228
+[Debug] [2026-12-16 16:19:44] Server Address:127.0.0.1, Port:65420
+[Debug] [2026-12-16 16:19:44] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2026-12-16 16:19:44] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-12-16 16:19:44] Finish.
+[Info] [2026-12-16 16:19:44] Connect server succeeded
+[Debug] [2026-12-16 16:19:44] Send RPC:1
+[Debug] [2026-12-16 16:19:44] Send cmd [check version information:40004] OK
+[Debug] [2026-12-16 16:19:44] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2026-12-16 16:19:45] Send RPC:2
+[Debug] [2026-12-16 16:19:45] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-12-16 16:19:45] Begin to send initialize chain cmd...
+[Debug] [2026-12-16 16:19:45] Send RPC:3
+[Debug] [2026-12-16 16:19:45] Send cmd [Open config cable:20001] OK
+[Debug] [2026-12-16 16:19:45] End to send initialize chain cmd.
+[Debug] [2026-12-16 16:19:45] COMMAND[check version information] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 16:19:45] Log::Print : COMMAND[check version information] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 16:19:47] COMMAND[get_cable_paras] execute successfully, takes 1.4 secs.
+[Debug] [2026-12-16 16:19:47] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2026-12-16 16:19:47] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.4 secs.
+[Debug] [2026-12-16 16:19:47] begin the exec of open cable cmd...
+[Debug] [2026-12-16 16:19:47] Begin to deal with chain from server...
+[Debug] [2026-12-16 16:19:47] Begin to set user chain...
+[Debug] [2026-12-16 16:19:47] End to set user chain.
+[Debug] [2026-12-16 16:19:47] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 16:19:47] End to update graphic item and tree item ...
+[Debug] [2026-12-16 16:19:47] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2026-12-16 16:19:47] Log::Print : PGL22G
+[Debug] [2026-12-16 16:19:47] Log::Print : This device configure situation (done bit): 0
+[Info] [2026-12-16 16:19:49] set OpenLastPath: C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/generate_bitstream/Top.sbit
+[Debug] [2026-12-16 16:19:49] begin to get device info from CFG file...
+[Debug] [2026-12-16 16:19:49] end to get device info from CFG file...
+[Debug] [2026-12-16 16:19:49] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 16:19:49] End to update graphic item and tree item ...
+[Debug] [2026-12-16 16:19:49] Begin to update graphic item and tree item ...
+[Debug] [2026-12-16 16:19:49] End to update graphic item and tree item ...
+[Debug] [2026-12-16 16:19:49] End to deal wiht chain from server.
+[Debug] [2026-12-16 16:19:49] end the exec of open cable cmd.
+[Debug] [2026-12-16 16:19:49] COMMAND[Open config cable] execute successfully, takes 3.7 secs.
+[Debug] [2026-12-16 16:19:49] Log::Print : COMMAND[Open config cable] execute successfully, takes 3.7 secs.
+[Debug] [2026-12-16 16:19:50] Begin to send programming cmd...
+[Debug] [2026-12-16 16:19:50] Send RPC:4
+[Debug] [2026-12-16 16:19:50] Begin to send program data.
+[Debug] [2026-12-16 16:19:50] End to send program data.
+[Debug] [2026-12-16 16:19:50] Send cmd [Program:20002] OK
+[Debug] [2026-12-16 16:19:50] The value of Progress is 6
+[Debug] [2026-12-16 16:19:50] The value of Progress is 10
+[Debug] [2026-12-16 16:19:50] The value of Progress is 15
+[Debug] [2026-12-16 16:19:50] The value of Progress is 20
+[Debug] [2026-12-16 16:19:50] The value of Progress is 25
+[Debug] [2026-12-16 16:19:50] The value of Progress is 30
+[Debug] [2026-12-16 16:19:51] The value of Progress is 35
+[Debug] [2026-12-16 16:19:51] The value of Progress is 40
+[Debug] [2026-12-16 16:19:51] The value of Progress is 45
+[Debug] [2026-12-16 16:19:51] The value of Progress is 50
+[Debug] [2026-12-16 16:19:51] The value of Progress is 55
+[Debug] [2026-12-16 16:19:51] The value of Progress is 60
+[Debug] [2026-12-16 16:19:51] The value of Progress is 65
+[Debug] [2026-12-16 16:19:51] The value of Progress is 70
+[Debug] [2026-12-16 16:19:51] The value of Progress is 75
+[Debug] [2026-12-16 16:19:51] The value of Progress is 80
+[Debug] [2026-12-16 16:19:51] The value of Progress is 85
+[Debug] [2026-12-16 16:19:51] The value of Progress is 90
+[Debug] [2026-12-16 16:19:51] The value of Progress is 95
+[Debug] [2026-12-16 16:19:51] The value of Progress is 100
+[Debug] [2026-12-16 16:19:51] COMMAND[Program] execute successfully, takes 0.9 secs.
+[Debug] [2026-12-16 16:19:51] End to send programming cmd.
+[Debug] [2026-12-16 16:19:51] Log::Print : The done bit is 1
+[Debug] [2026-12-16 16:19:51] Log::Print : COMMAND[Program] execute successfully, takes 0.9 secs.
+[Info] [2026-12-16 17:55:00] /***************************End Configration***************************/

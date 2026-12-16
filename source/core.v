@@ -41,25 +41,36 @@ module goertzel_core #(
     localparam integer COUNT_WIDTH =  $clog2(FRAME_LEN);
     localparam [COUNT_WIDTH-1:0] LAST_SAMPLE = FRAME_LEN - 1;
     reg [COUNT_WIDTH-1:0] sample_count;
-    reg signed [32:0] s1;
-    reg signed [32:0] s2;
+    reg signed [34:0] s1;
+    reg signed [34:0] s2;
     reg signed [17:0] coeff_reg;
-    reg calc_pending;
+    reg               calc_pending;
+    assign state1 = s1 >>> 2;
+    assign state2 = s2 >>> 2;
 
-    assign state1 = s1;
-    assign state2 = s2;
+    localparam integer COEFF_FRAC_BITS = 16;
+    localparam signed [52:0] ROUND_POS = 
+        51'sd1 <<< (COEFF_FRAC_BITS - 1);
+    localparam signed [52:0] ROUND_NEG = 
+        ROUND_POS - 51'sd1;
+    wire signed [52:0] coeff_s1 = coeff_reg * s1;
+    wire signed [52:0] coeff_s1_rounded = 
+        coeff_s1 + (coeff_s1[52] ? ROUND_NEG : ROUND_POS);
 
-    wire signed [50:0] coeff_s1 = coeff_reg * s1;
-    wire signed [15:0] sample_q4 = sample_data >>> 2;
-    wire signed [34:0] feedback_q4 = coeff_s1 >>> 16;
-    wire signed [34:0] s_wide = sample_q4 + feedback_q4 - s2;
-    wire state_overflow = (s_wide[34:33] != {2{s_wide[32]}});
+    wire signed [36:0] feedback_q6 = coeff_s1_rounded >>> COEFF_FRAC_BITS;
+    wire signed [36:0] s_wide = sample_data + feedback_q6 - s2;
+    wire state_overflow = (s_wide[36:35] != {2{s_wide[34]}});
 
-    wire signed [65:0] s1_sq = s1 * s1;  
-    wire signed [65:0] s2_sq = s2 * s2;
-    wire signed [83:0] coeff_s1_s2 = coeff_s1 * s2;
-    wire signed [83:0] power_wide = s1_sq + s2_sq - (coeff_s1_s2 >>> 16);
-    wire power_out_of_range = |power_wide[83:66];
+    wire signed [69:0] s1_sq = s1 * s1;  
+    wire signed [69:0] s2_sq = s2 * s2;
+    wire signed [87:0] coeff_s1_s2 = coeff_s1 * s2;
+    wire signed [87:0] coeff_s1_s2_rounded = 
+        coeff_s1_s2 + (coeff_s1_s2[87] ? ROUND_NEG : ROUND_POS);
+    wire signed [87:0] cross_term_q12 = 
+        coeff_s1_s2_rounded >>> COEFF_FRAC_BITS;
+    wire signed [87:0] power_wide = s1_sq + s2_sq - cross_term_q12;
+    wire signed [87:0] power_q8 = (power_wide + 88'sd8) >>> 4;
+    wire               power_out_of_range = |power_wide[87] || power_q8[87:66];
     
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
@@ -75,8 +86,8 @@ module goertzel_core #(
         end else begin
             done <= 1'b0;
             if (start) begin
-                s1           <= 33'sd0;
-                s2           <= 33'sd0;
+                s1           <= 35'sd0;
+                s2           <= 35'sd0;
                 coeff_reg    <= coefficient;
                 sample_count <= 0;
                 calc_pending <= 1'b0;
@@ -91,7 +102,7 @@ module goertzel_core #(
                     if(power_out_of_range) begin
                         error <= 1'b1;
                     end else begin
-                        power <= power_wide[65:0];
+                        power <= power_q8[65:0];
                         done  <= 1'b1;
                     end
                 end else if(sample_valid) begin
@@ -100,7 +111,7 @@ module goertzel_core #(
                         busy  <= 1'b0;
                     end else begin
                         s2 <= s1;
-                        s1 <= s_wide[32:0];
+                        s1 <= s_wide[34:0];
 
                         if(sample_count == LAST_SAMPLE) begin
                             calc_pending <= 1'b1;

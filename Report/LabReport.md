@@ -80,28 +80,23 @@
 
 ## Part III. 代码修改说明
 
-### 3.1 修改点一：[例如：优化 Measure 模块的时序对齐]
+### 1.SegWrapper
+用计数器clk_cnt按SEG_FLASH_DUR计数，并据此生成scan_next；随后通过循环移位寄存器seg_sel <= {seg_sel[2:0], seg_sel[3]}实现四位数码管轮询。在50MHz、SEG_FLASH_DUR=49999时，刷新周期约为1ms。对于MODE_SIGNED、MODE_UNSIGNED两种模式，先根据mode==MODE_SIGNED && value[12]判断符号并求绝对值，再通过 Double Dabble将绝对值转换为 4 位 BCD 码，分别赋给seg_num_0~seg_num_3，完成四位十进制数字的拆分，从而避免直接使用除法和取模；有符号模式由小数点段指示负号，MODE_HEX 模式直接按四位十六进制拆分。最后用sel_num 选择当前位数字，经case映射为低有效的七段码，由seg_sel、seg_data输出。
 
-* **原有问题**：[简述原代码的逻辑缺陷，如：数据采样存在一个周期的延迟，导致测量偏差。]
-* **修改思路**：[简述新代码的改进逻辑，如：利用状态机提前一个周期拉高使能信号，满足建立保持时间。]
-* **核心代码对比**：
-  ```verilog
-  // --- 修改前逻辑 ---
-  always @(posedge clk) begin
-      // 原逻辑伪代码
-  end
+### 2.KeyDebounce
+对Top传入的keys[6:0]消抖。用keys_prev保存上一拍输入，并以keys_change = keys ^ keys_prev检测输入跳变：只要keys_change非零，就将计数器清零；按键保持稳定时key_clk_cnt递增，达到DEBOUNCE_CNT_MAX = CLK_FREQ×20/1000后才把当前keys写入keys_out并清零计数器；输出keys_stable表示低有效的稳定按键状态。
 
-  // --- 修改后逻辑 ---
-  always @(posedge clk or negedge rst_n) begin
-      // 优化后逻辑伪代码（请确认删除注释）
-  end
-  ```
+### 3.Control
+key3的脉冲使signal_select按0→1→2→3→0 循环，用于切换显示的Top信号，查看滤波数据时display_signal_idx强制为0，由于signal_select为2-bit，每次加一即可循环；
+LED6在每次measure_done时翻转，LED3根据display_signal_idx实现熄灭、常亮、每1s翻转和每0.5 s翻转，通过trigger500ms，trigger1s，cnt1s实现0.5s，1s时间间隔
 
-### 3.2 修改点二：[例如：FIR 模块的乘累加结构重构]
+### 4.Measure
+补全了goertzel_measurement的主状态机、频点扫描与结果发布逻辑。状态机按 S_LOAD→S_RUN0→S_RUN→S_DRAIN→S_PUBLISH→S_PUB_WAIT→S_DONE 运行：S_LOAD从 goertzel_2cos_q16.mem 取当前频点系数并启动 Core，S_RUN 接收 4096 个FIR样本并计数，S_DRAIN 等待Core完成后送入功率流水线，对内部频点及BIN_MAX边界做局部峰值检测并更新Top-3，S_PUBLISH用Pmax/16（−24 dB）门限清零弱峰并计算频率，S_PUB_WAIT顺序启动三次开方得到三个幅值，S_DONE 输出 done 脉冲和 ready 标志并清空峰值缓存；busy 仅在 S_RUN 有效，start 为低时模块复位。
 
-*(按上述相同结构撰写)*
+为降低非整周期采样造成的频谱泄漏，在 FIR 数据送入 Core 前增加 Hann 加窗：hann_rom 根据当前 cnt 取出 Q1.16 窗系数，与 Q11.6 的 filter_data 相乘，按乘积符号做四舍五入后右移 16 位得到 Q11.6 的 windowed_data；同时寄存 core_data、hann_coeff、core_valid，使有效标志与送入 Core 的数据在时序上对齐。由于 Hann 窗的相干增益为 0.5，设置 AMP_COMP=2 并对 AMP_SHIFT 进行调整，以补偿幅度。sqrt 模块按 sqrt_idx 依次对 Top-3 功率开方；core_error 为高时按功率 0 处理。
 
----
+### 5.fir_decimator
+将初始版本的4倍抽取直通改为带64抽头对称低通滤波的4倍抽取实现。输入样本为11位有符号 Q11.0，系数为Q0.17；模块在sample_valid有效时移位保存最近 64 点，在decim_cnt计满 4点时对窗口做对称预加，把64个抽头折叠成32组，再利用4个并行乘法器分8拍完成乘累加。累加结果加1024后右移11位，并饱和到18位有符号 Q11.6，最后在S_OUT输出一个周期的 output_valid。卷积期间用pair_snap锁存预加结果，避免后续样本到来改变窗口；输出每4 个输入样本产生一次，采样间隔为4个clk时卷积延迟小于采样间隔。
 
 ## Part IV. 子模块 Testbench 与仿真验证
 
