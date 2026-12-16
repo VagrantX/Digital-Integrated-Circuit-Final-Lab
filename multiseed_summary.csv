@@ -3,8 +3,8 @@ project name,SME212_PROJ.LITE.pds
 
 Single Seed:
 Seed,State,Convergence,Setup(Slow),Setup(Fast),Hold(Slow),Hold(Fast),Recovery(Slow),Recovery(Fast),Removal(Slow),Removal(Fast),PBM-GP,PBM-PreGP,PBM-PostGP,LP,Total Placement Cpu Time,Detailed routing,Total Routing Cpu Time,Wire Length After Post-GP,Wire Length After LP,Wire Length After DP,Routing Arc Length,Worst Slack After GP Timing,Worst Slack After LP Timing,Worst Slack Before RP,Worst Slack Before DP,Worst Slack After DP,Worst Slack After Placement,Worst Slack After TA By Preroute,TNS After DP,TNS Before Route,Setup(Slow) Total Failing TNS,Setup(Slow) Total Failing Endpoints,Hold(Slow) Total Failing THS,Hold(Slow) Total Failing Endpoints,Power
-single,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-Pass Rate/Convergence Rate,0.00%,0.00%
+single,OK,OK,6.629,6.993,0.115,0.140,14.980,15.367,0.543,0.489,NA,NA,NA,0.28,20.39,32.42,42.33,NA,NA,NA,123666,NA,NA,6724,NA,NA,6939,NA,NA,0,0.000,0,0.000,0,NA
+Pass Rate/Convergence Rate,100.00%,100.00%
 
 Synthesize:
 control_set,116

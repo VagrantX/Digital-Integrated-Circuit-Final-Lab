@@ -182,3 +182,25 @@ Device Utilization Summary Of Each Module:
 |   + U_ipml_sdpram_BRAM      | 0        | 0        | 0                   | 0       | 10      | 0       | 0           | 0       | 0        | 0         | 0            | 0         | 0      | 0           | 0           | 0            | 0        | 0       | 0       | 0        | 0          | 0             | 0         | 0        | 0        
 +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
+
+Inputs and Outputs :
++------------------------------------------------------------------------------------------------------+
+| Type       | File Name                                                                              
++------------------------------------------------------------------------------------------------------+
+| Input      | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/device_map/Top_map.adf                
+|            | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/device_map/Top.pcf                    
+| Output     | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/place_route/Top_pnr.adf               
+|            | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/place_route/clock_utilization.txt     
+|            | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/place_route/Top_plc.adf               
+|            | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/place_route/Top.prr                   
+|            | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/place_route/Top_prr.prt               
+|            | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/place_route/Top_pnr.netlist           
+|            | C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/place_route/prr.db                    
++------------------------------------------------------------------------------------------------------+
+
+
+Flow Command: pnr 
+Peak memory: 1,008 MB
+Total CPU time to pnr completion : 0h:1m:33s
+Process Total CPU time to pnr completion : 0h:2m:0s
+Total real time to pnr completion : 0h:1m:42s
