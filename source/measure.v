@@ -315,15 +315,6 @@ module goertzel_measurement #(
     end
 endmodule
 
-//   Timing   : start is a 1-cycle pulse; the module is busy for 33 cycles
-//              (one root bit per cycle) and then emits a 1-cycle done pulse.
-//              ans is valid in the same cycle that done is high.
-//
-//     rem  = partial remainder, root = partial result
-//     each step : rem' = 4*rem + next 2 radicand bits
-//                 trial = 4*root + 1
-//                 if rem' >= trial : rem = rem' - trial, root = 2*root + 1
-//                 else             : rem = rem',          root = 2*root
 module sqrt(
     input  wire        clk,
     input  wire        rst_n,
@@ -334,15 +325,13 @@ module sqrt(
 );
     localparam integer ITER = 33;
 
-    reg [65:0] rad_sh;              // remaining radicand, MSB pair consumed first
-    reg [35:0] rem;                 // partial remainder (never exceeds 36 bits)
-    reg [32:0] root;                // partial root
-    reg [5:0]  cnt;                 // iterations remaining
+    reg [65:0] rad_sh;
+    reg [35:0] rem;
+    reg [32:0] root;
+    reg [5:0]  cnt;
     reg        busy;
 
-    // bring in the next two radicand bits (4*rem + pair)
     wire [35:0] rem_ext = {rem[33:0], rad_sh[65:64]};
-    // trial divisor for this digit = 4*root + 1
     wire [35:0] trial   = {1'b0, root, 2'b01};
     wire        ge      = (rem_ext >= trial);
 
