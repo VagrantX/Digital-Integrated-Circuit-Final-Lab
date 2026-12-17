@@ -101,10 +101,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:1s</data>
-            <data>0h:0m:1s</data>
-            <data>0h:0m:4s</data>
-            <data>149</data>
+            <data>0h:0m:6s</data>
+            <data>0h:0m:6s</data>
+            <data>0h:0m:11s</data>
+            <data>182</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>31</data>
@@ -125,13 +125,13 @@
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v(line number: 24)] Analyzing module goertzel_core (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v(line number: 23)] Analyzing module goertzel_core (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v(line number: 2)] Analyzing module fir_decimator_x4 (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v(line number: 1)] Analyzing module fir_decimator_x4 (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/KeyDebounce.v</data>
@@ -146,10 +146,10 @@
             <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 24)] Analyzing module goertzel_measurement (library work)</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 327)] Analyzing module sqrt (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 318)] Analyzing module sqrt (library work)</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 390)] Analyzing module div3 (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 379)] Analyzing module div3 (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/pulse_sync.v</data>
@@ -161,7 +161,7 @@
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v(line number: 1)] Analyzing module SegWrapper (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v(line number: 6)] Analyzing module SegWrapper (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.v</data>
@@ -2295,7 +2295,11 @@
             <data message="4">Verilog-0004: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.v(line number: 559)] Elaborating instance u_fir</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v(line number: 2)] Elaborating module fir_decimator_x4</data>
+            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v(line number: 1)] Elaborating module fir_decimator_x4</data>
+        </row>
+        <row>
+            <data message="4">Module instance {Top/u_fir} parameter value:
+    LANES = 32'b00000000000000000000000000000100</data>
         </row>
         <row>
             <data message="4">Verilog-0004: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.v(line number: 580)] Elaborating instance u_filtered_data</data>
@@ -17589,7 +17593,7 @@
             <data message="4">Verilog-0004: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 93)] Elaborating instance u_core</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v(line number: 24)] Elaborating module goertzel_core</data>
+            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/core.v(line number: 23)] Elaborating module goertzel_core</data>
         </row>
         <row>
             <data message="4">Module instance {Top/u_measure/u_core} parameter value:
@@ -17599,10 +17603,770 @@
             <data message="4">Verilog-0004: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 153)] Elaborating instance u_div3</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 390)] Elaborating module div3</data>
+            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 379)] Elaborating module div3</data>
         </row>
         <row>
-            <data message="7">Verilog-4133: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 153)] Connection div_busy for output of module instantiation is not wire</data>
+            <data message="4">Verilog-0004: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 173)] Elaborating instance u_sqrt</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 318)] Elaborating module sqrt</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/Top.v(line number: 660)] Elaborating instance u_seg</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/SegWrapper.v(line number: 6)] Elaborating module SegWrapper</data>
+        </row>
+        <row>
+            <data message="4">Module instance {Top/u_seg} parameter value:
+    CLK_FREQ = 32'b00000010111110101111000010000000
+    SEG_FLASH_DUR = 32'b00000000000000001100001101001111</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Removed inst pcpi_wr that is redundant to pcpi_ready.</data>
+        </row>
+        <row>
+            <data message="4">Removed inst pcpi_wr that is redundant to pcpi_ready.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/ipml_sdpram_v1_6_BRAM.v(line number: 559)] Removed register node u_source_data/U_ipml_sdpram_BRAM/wr_cs_bit2_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/ipml_sdpram_v1_6_BRAM.v(line number: 559)] Removed register node u_source_data/U_ipml_sdpram_BRAM/wr_cs_bit0_ff that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/ipml_sdpram_v1_6_BRAM.v(line number: 559)] Removed register node u_source_data/U_ipml_sdpram_BRAM/wr_cs_bit1_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/ipml_sdpram_v1_6_BRAM.v(line number: 754)] Removed register node u_source_data/U_ipml_sdpram_BRAM/rd_cs_bit0_ff that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/ipml_sdpram_v1_6_BRAM.v(line number: 754)] Removed register node u_source_data/U_ipml_sdpram_BRAM/rd_cs_bit1_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM/rtl/ipml_sdpram_v1_6_BRAM.v(line number: 754)] Removed register node u_source_data/U_ipml_sdpram_BRAM/rd_cs_bit2_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM2/rtl/ipml_sdpram_v1_6_BRAM2.v(line number: 557)] Removed register node u_filtered_data/U_ipml_sdpram_BRAM2/wr_cs_bit2_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM2/rtl/ipml_sdpram_v1_6_BRAM2.v(line number: 557)] Removed register node u_filtered_data/U_ipml_sdpram_BRAM2/wr_cs_bit0_ff that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM2/rtl/ipml_sdpram_v1_6_BRAM2.v(line number: 557)] Removed register node u_filtered_data/U_ipml_sdpram_BRAM2/wr_cs_bit1_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM2/rtl/ipml_sdpram_v1_6_BRAM2.v(line number: 752)] Removed register node u_filtered_data/U_ipml_sdpram_BRAM2/rd_cs_bit0_ff that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM2/rtl/ipml_sdpram_v1_6_BRAM2.v(line number: 752)] Removed register node u_filtered_data/U_ipml_sdpram_BRAM2/rd_cs_bit1_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/ipcore/BRAM2/rtl/ipml_sdpram_v1_6_BRAM2.v(line number: 752)] Removed register node u_filtered_data/U_ipml_sdpram_BRAM2/rd_cs_bit2_bus_ff[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 860)] Removed register node u_soc/cpu/picorv32_core/decoded_imm_j[0] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 860)] Removed register node u_soc/cpu/picorv32_core/compressed_instr that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/latched_compr that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[35] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[34] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[33] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[32] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[31] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[30] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[29] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[28] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[27] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[26] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[25] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[24] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[23] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[22] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[21] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[20] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[19] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[18] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[17] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[16] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[15] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[14] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[13] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[12] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[11] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[10] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[9] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[8] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[7] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[6] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[5] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[4] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[3] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[2] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[1] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_data[0] that is stuck at constant x.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picorv32.v(line number: 1404)] Removed register node u_soc/cpu/picorv32_core/trace_valid that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Sdm-0001: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_bram.v(line number: 47)] Found Ram BRAM0, depth=4096, width=8.</data>
+        </row>
+        <row>
+            <data message="4">Sdm-0001: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_bram.v(line number: 47)] Found Ram BRAM2, depth=4096, width=8.</data>
+        </row>
+        <row>
+            <data message="4">Sdm-0001: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_bram.v(line number: 47)] Found Ram BRAM1, depth=4096, width=8.</data>
+        </row>
+        <row>
+            <data message="4">Sdm-0001: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_bram.v(line number: 47)] Found Ram BRAM3, depth=4096, width=8.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Sdm-0001: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_regs.v(line number: 35)] Found Ram regs, depth=64, width=32.</data>
+        </row>
+        <row>
+            <data message="4">Sdm-0001: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/picorv32/picosoc_regs.v(line number: 35)] Found Ram regs, depth=64, width=32.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[20] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[21] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[22] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[23] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[24] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[25] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[26] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[27] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[28] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[29] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[30] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp0[31] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[20] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[21] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[22] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[23] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[24] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[25] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[26] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[27] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[28] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[29] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[30] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/measure.v(line number: 209)] Removed register node u_measure/amp1[31] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">FSM state_fsm[1:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM state_fsm[2:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM seg_sel_fsm[3:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM irq_state_fsm[1:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM state_fsm[1:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM tx_state_fsm[2:0] inferred.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N111 (bmsPMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N465 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N9 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N204 (bmsPMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N258 (bmsPMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N32 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N267 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N239 (bmsPMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N56 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N19 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
         </row>
     </table>
+    <general_container id="compile_settings">
+        <table_container>
+            <table id="compile_settings" title="Compile Settings" column_number="2">
+                <column_headers>
+                    <data>Name</data>
+                    <data>Value</data>
+                </column_headers>
+                <row>
+                    <data>Part</data>
+                    <data>PGL22G-6MBG324</data>
+                </row>
+                <row>
+                    <data>Top Module</data>
+                    <data>Top</data>
+                </row>
+            </table>
+        </table_container>
+        <general_container align="3">
+            <table_container>
+                <data>Verilog</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>SystemVerilog</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Allow Duplicate Modules</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Multiple File Compilation Unit</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Include Path Order: 
+ (Relative to Verilog File)</data>
+                        <data>C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F	</data>
+                    </row>
+                    <row>
+                        <data>Parameters/Generics</data>
+                        <data></data>
+                    </row>
+                    <row>
+                        <data>Compiler Directives</data>
+                        <data></data>
+                    </row>
+                    <row>
+                        <data>Loop Limit</data>
+                        <data>2000</data>
+                    </row>
+                </table>
+            </table_container>
+            <table_container>
+                <data>Options</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>FSM Compiler</data>
+                        <data>auto</data>
+                    </row>
+                </table>
+            </table_container>
+        </general_container>
+    </general_container>
 </tables>

@@ -201,7 +201,7 @@ module goertzel_measurement #(
             end
             S_PUBLISH:  next_state = S_PUB_WAIT;
             S_PUB_WAIT: next_state = sqrt_finished ? S_DONE : state;
-            S_DONE:     next_state = S_LOAD;
+            S_DONE:     next_state = S_DONE;
             default:    next_state = S_LOAD;
         endcase
     end

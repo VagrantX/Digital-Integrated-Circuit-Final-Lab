@@ -3271,48 +3271,48 @@
         </row>
         <row>
             <data>Use of CLMA</data>
-            <data>1924</data>
+            <data>2056</data>
             <data>3274</data>
-            <data>59</data>
+            <data>63</data>
             <row>
                 <data>  FF</data>
-                <data>3401</data>
+                <data>3551</data>
                 <data>19644</data>
-                <data>18</data>
+                <data>19</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>5460</data>
+                <data>5551</data>
                 <data>13096</data>
-                <data>42</data>
+                <data>43</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>1515</data>
+                <data>1563</data>
                 <data>13096</data>
                 <data>12</data>
             </row>
         </row>
         <row>
             <data>Use of CLMS</data>
-            <data>666</data>
+            <data>677</data>
             <data>1110</data>
-            <data>60</data>
+            <data>61</data>
             <row>
                 <data>  FF</data>
-                <data>1022</data>
+                <data>951</data>
                 <data>6660</data>
-                <data>16</data>
+                <data>15</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>1659</data>
+                <data>1595</data>
                 <data>4440</data>
-                <data>38</data>
+                <data>36</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>415</data>
+                <data>434</data>
                 <data>4440</data>
                 <data>10</data>
             </row>
@@ -3457,14 +3457,14 @@
         </row>
         <row>
             <data>Use of RCKB</data>
-            <data>1</data>
+            <data>0</data>
             <data>24</data>
-            <data>5</data>
+            <data>0</data>
             <row>
                 <data> RCKB dataused</data>
-                <data>1</data>
+                <data>0</data>
                 <data>24</data>
-                <data>5</data>
+                <data>0</data>
             </row>
         </row>
         <row>
@@ -3553,8 +3553,8 @@
         </column_headers>
         <row>
             <data>Top</data>
-            <data>6997</data>
-            <data>4423</data>
+            <data>7004</data>
+            <data>4502</data>
             <data>192</data>
             <data>24</data>
             <data>28</data>
@@ -3572,7 +3572,7 @@
             <data>0</data>
             <data>0</data>
             <data>1</data>
-            <data>1</data>
+            <data>0</data>
             <data>0</data>
             <data>0</data>
             <data>0</data>
@@ -3581,7 +3581,7 @@
             <row>
                 <data>u_control</data>
                 <data>67</data>
-                <data>45</data>
+                <data>44</data>
                 <data>0</data>
                 <data>0</data>
                 <data>0</data>
@@ -3692,7 +3692,7 @@
             </row>
             <row>
                 <data>u_fir</data>
-                <data>649</data>
+                <data>644</data>
                 <data>1169</data>
                 <data>0</data>
                 <data>4</data>
@@ -3748,8 +3748,8 @@
             </row>
             <row>
                 <data>u_measure</data>
-                <data>2287</data>
-                <data>1158</data>
+                <data>2303</data>
+                <data>1238</data>
                 <data>0</data>
                 <data>20</data>
                 <data>5</data>
@@ -3779,6 +3779,34 @@
                     <data>152</data>
                     <data>0</data>
                     <data>16</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+                <row>
+                    <data>u_div3</data>
+                    <data>83</data>
+                    <data>80</data>
+                    <data>0</data>
+                    <data>0</data>
                     <data>0</data>
                     <data>0</data>
                     <data>0</data>
@@ -3916,7 +3944,7 @@
             </row>
             <row>
                 <data>u_seg</data>
-                <data>112</data>
+                <data>109</data>
                 <data>20</data>
                 <data>0</data>
                 <data>0</data>
@@ -3944,7 +3972,7 @@
             </row>
             <row>
                 <data>u_soc</data>
-                <data>3234</data>
+                <data>3233</data>
                 <data>1603</data>
                 <data>192</data>
                 <data>0</data>
@@ -3971,7 +3999,7 @@
                 <data>0</data>
                 <row>
                     <data>cpu</data>
-                    <data>2721</data>
+                    <data>2722</data>
                     <data>1140</data>
                     <data>192</data>
                     <data>0</data>
@@ -4026,7 +4054,7 @@
                     </row>
                     <row>
                         <data>picorv32_core</data>
-                        <data>2708</data>
+                        <data>2709</data>
                         <data>1136</data>
                         <data>192</data>
                         <data>0</data>
@@ -4109,7 +4137,7 @@
                         </row>
                         <row>
                             <data>genblk2.pcpi_div</data>
-                            <data>381</data>
+                            <data>382</data>
                             <data>200</data>
                             <data>0</data>
                             <data>0</data>
@@ -4223,7 +4251,7 @@
                 </row>
                 <row>
                     <data>uart</data>
-                    <data>344</data>
+                    <data>343</data>
                     <data>203</data>
                     <data>0</data>
                     <data>0</data>
@@ -4250,7 +4278,7 @@
                     <data>0</data>
                     <row>
                         <data>u_uart_rx</data>
-                        <data>254</data>
+                        <data>253</data>
                         <data>122</data>
                         <data>0</data>
                         <data>0</data>
@@ -4307,7 +4335,7 @@
                 </row>
                 <row>
                     <data>uart_bridge</data>
-                    <data>50</data>
+                    <data>49</data>
                     <data>75</data>
                     <data>0</data>
                     <data>0</data>
@@ -4403,10 +4431,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:1m:29s</data>
-            <data>0h:2m:7s</data>
-            <data>0h:1m:37s</data>
-            <data>1,003</data>
+            <data>0h:2m:1s</data>
+            <data>0h:2m:35s</data>
+            <data>0h:2m:10s</data>
+            <data>1,006</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>31</data>
@@ -4731,7 +4759,7 @@
                     <data>clkbufg_0/gopclkbufg</data>
                     <data>USCM_74_104</data>
                     <data>ntclkbufg_0</data>
-                    <data>2176</data>
+                    <data>2253</data>
                     <data>0</data>
                     <data>u_pll/u_pll_e1/goppll</data>
                     <data>CLKOUT0</data>
@@ -4741,7 +4769,7 @@
                     <data>clkbufg_1/gopclkbufg</data>
                     <data>USCM_74_105</data>
                     <data>ntclkbufg_1</data>
-                    <data>2027</data>
+                    <data>2022</data>
                     <data>0</data>
                     <data>clk_ibuf/opit_1</data>
                     <data>INCK</data>
@@ -4789,10 +4817,10 @@
                     <data>u_pll/u_pll_e1/goppll</data>
                     <data>PLL_82_195</data>
                     <data>CLKIN2</data>
-                    <data>ntR895</data>
+                    <data>ntR871</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_43</data>
+                    <data>GND_46</data>
                     <data>Z</data>
                     <data>CLMA_78_208</data>
                 </row>
@@ -4801,7 +4829,7 @@
                     <data>PLL_82_195</data>
                     <data>CLKOUT0</data>
                     <data>core_clk</data>
-                    <data>2176</data>
+                    <data>2253</data>
                     <data>0</data>
                     <data> ... </data>
                     <data> ... </data>
