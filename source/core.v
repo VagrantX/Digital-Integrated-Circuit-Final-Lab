@@ -1,4 +1,3 @@
-`timescale 1ns/1ps
 //=====================================================================
 // goertzel_core
 //   Bare Goertzel single-bin core (no window). Completes recursion and
@@ -22,7 +21,7 @@
 //   until next start.
 //=====================================================================
 module goertzel_core #(
-    parameter integer FRAME_LEN = 8192
+    parameter integer FRAME_LEN = 4096
 ) (
     input  wire               clk,
     input  wire               rst_n,
@@ -38,7 +37,7 @@ module goertzel_core #(
     output reg                done
 );
 
-    localparam integer COUNT_WIDTH =  $clog2(FRAME_LEN);
+    localparam integer COUNT_WIDTH = (FRAME_LEN > 1) ? $clog2(FRAME_LEN) : 1;
     localparam [COUNT_WIDTH-1:0] LAST_SAMPLE = FRAME_LEN - 1;
     reg [COUNT_WIDTH-1:0] sample_count;
     reg signed [34:0] s1;

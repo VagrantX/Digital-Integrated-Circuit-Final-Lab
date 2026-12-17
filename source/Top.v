@@ -655,7 +655,9 @@ module Top #(
     reg [1:0] seg_display_mode = SEG_MODE_SIGNED;
     reg [12:0] seg_display_value = 13'd0;
 
-    SegWrapper u_seg (
+    SegWrapper #(
+    .CLK_FREQ(CLK_FREQ)
+    ) u_seg (
         .clk(clk),
         .rstn(sys_rstn),
         .mode(seg_display_mode),

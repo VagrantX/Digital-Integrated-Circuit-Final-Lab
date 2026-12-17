@@ -1,6 +1,11 @@
+`define SEG_SEL_NULL  4'b0000
+`define SEG_SEL_0     4'b0001
+`define SEG_SEL_1     4'b0010
+`define SEG_SEL_2     4'b0100
+`define SEG_SEL_3     4'b1000
 module SegWrapper #(
    parameter CLK_FREQ = 50_000_000,
-   parameter SEG_FLASH_DUR = 49_999
+   parameter SEG_FLASH_DUR = CLK_FREQ / 1000 - 1
 ) (
    input                            clk,
    input                            rstn,
@@ -14,21 +19,31 @@ localparam [1:0] MODE_UNSIGNED = 2'b00;
 localparam [1:0] MODE_SIGNED = 2'b01;
 localparam [1:0] MODE_HEX = 2'b10;
 
-reg [0:$clog2(SEG_FLASH_DUR) - 1] clk_cnt = 0;
+localparam integer CNT_W = $clog2(SEG_FLASH_DUR + 1);
+reg [CNT_W-1:0] clk_cnt = 0;
 wire scan_next = (clk_cnt == SEG_FLASH_DUR);
 
 always @(posedge clk) begin
    if(~rstn) 
       clk_cnt <=  0;
-   else 
-      clk_cnt <= scan_next ? 0 : clk_cnt + 1;
+   else if (scan_next)
+      clk_cnt <= 0;
+   else
+      clk_cnt <= clk_cnt + 1;
 end
 
 always @(posedge clk) begin
    if(~rstn) 
-      seg_sel <= 4'b0001;
-   else if(scan_next)
-      seg_sel <= {seg_sel[2:0], seg_sel[3]};
+      seg_sel <= `SEG_SEL_0;
+   else if (scan_next) begin
+      case (seg_sel)
+         `SEG_SEL_0: seg_sel <= `SEG_SEL_1;
+         `SEG_SEL_1: seg_sel <= `SEG_SEL_2;
+         `SEG_SEL_2: seg_sel <= `SEG_SEL_3;
+         `SEG_SEL_3: seg_sel <= `SEG_SEL_0;
+         default:    seg_sel <= `SEG_SEL_0;
+      endcase
+   end
 end
 
 reg  [3:0]  seg_num_0 = 4'b0;
@@ -51,10 +66,10 @@ reg [3:0] sel_num = 4'b0;
 
 always @(*) begin
     case(seg_sel)
-        4'b0001:sel_num = seg_num_0;
-        4'b0010:sel_num = seg_num_1;
-        4'b0100:sel_num = seg_num_2;
-        4'b1000:sel_num = seg_num_3;
+        `SEG_SEL_0: sel_num = seg_num_0;
+        `SEG_SEL_1: sel_num = seg_num_1;
+        `SEG_SEL_2: sel_num = seg_num_2;
+        `SEG_SEL_3: sel_num = seg_num_3;
         default:sel_num = seg_num_0;
     endcase
 end
@@ -107,3 +122,9 @@ function [15:0] bin_to_bcd;
    end
 endfunction
 endmodule
+
+`undef SEG_SEL_NULL
+`undef SEG_SEL_0
+`undef SEG_SEL_1
+`undef SEG_SEL_2
+`undef SEG_SEL_3

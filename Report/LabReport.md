@@ -79,7 +79,7 @@
 
 ### 1.SegWrapper
 1.用计数器clk_cnt按SEG_FLASH_DUR计数，并据此生成scan_next；
-2.通过循环移位寄存器seg_sel <= {seg_sel[2:0], seg_sel[3]}实现四位数码管轮询；
+2.通过case判断实现四位数码管轮询；
 3.对于MODE_SIGNED、MODE_UNSIGNED两种模式，先根据mode==MODE_SIGNED && value[12]判断符号并求绝对值，再通过 Double Dabble将绝对值转换为 4 位 BCD 码，分别赋给seg_num_0~seg_num_3，完成四位十进制数字的拆分，从而避免直接使用除法和取模；MODE_HEX 模式直接按四位十六进制拆分；
 4.用sel_num 选择当前位数字，经case映射为低有效的七段码，由seg_sel、seg_data输出；
 5.有符号模式由小数点段指示负号，
@@ -91,7 +91,7 @@
 ### 3.Control
 1.key3的脉冲使signal_select按0→1→2→3→0 循环，由于signal_select为2-bit，每次加一即可循环；
 2.LED6在每次measure_done时翻转；
-3.通过trigger500ms，trigger1s，cnt1s实现0.5s，1s时间间隔，LED3根据display_signal_idx实现熄灭、常亮、每1s翻转和每0.5s翻转
+3.通过tick500ms，tick1s，half_sec实现0.5s，1s时间间隔，LED3根据display_signal_idx实现熄灭、常亮、每1s翻转和每0.5s翻转。
 
 ### 4.Measure
 1.补全状态机，改为三段式状态机写法，S_LOAD从系数ROM读取当前频点的Goertzel系数并启动Core，S_RUN0初始化样本计数器，S_RUN接收4096个有效FIR样本，S_DRAIN等待Core完成计算并进行峰值检测。全部频点扫描结束后，依次进入S_PUBLISH、S_PUB_WAIT和S_DONE，完成频率换算、幅度计算及结果发布
@@ -99,13 +99,13 @@
 3.为了降低栅栏效应造成的幅度误差，将峰值频点及其左右相邻频点的功率相加，使用68位寄存器保存功率和。根据周期型Hann窗的等效噪声带宽进行功率修正
 4.为了解决功率修正中x2/3的除以3计算较慢的问题，引入div3模块，通过移位除法加速计算
 5.引入sqrt模块，移位计算，实现开根，div3的done信号直接传入sqrt的start
-6.添加了左右两个保护频点，使BIN_MIN、BIN_MAX可以正常寻峰
-7.通过wire实现组合逻辑，
+6.添加了左右两个保护频点，使BIN_MIN、BIN_MAX可以正常寻峰；
+7.通过wire实现组合逻辑；
 8.根据2.5 MHz的抽取后采样频率及4096点帧长度计算频率，并采用四舍五入保留整数。开方结果根据定点小数位数及Hann窗补偿系数右移14位，通过最高舍弃位进行幅度舍入。S_DONE输出单周期done脉冲并置位ready，同时清空峰值缓存，准备下一轮测量
 
 ### 5.fir_decimator
 1.在sample_valid有效时移位保存最近 64 点，在decim_cnt计满 4点时对窗口做对称预加，把64个抽头折叠成32组，再利用4个并行乘法器分8拍完成乘累加。累加结果加1024后右移11位，并饱和到18位有符号Q11.6，最后在S_OUT输出一个周期的output_valid；
-2.卷积期间用pair_snap锁存预加结果，避免后续样本到来改变窗口；输出每4个输入样本产生一次，采样间隔为4个clk时卷积延迟小于采样间隔。
+2.卷积期间用pair_snap锁存预加结果，避免后续样本到来改变窗口；输出每4个输入样本产生一次，采样间隔为4个clk时卷积延迟小于采样间隔，
 
 ## Part IV. 子模块 Testbench 与仿真验证
 

@@ -1,5 +1,6 @@
-`timescale 1ns/1ps
-module fir_decimator_x4 (
+module fir_decimator_x4 #(
+    parameter integer LANES = 4
+) (
     input  wire               clk,
     input  wire               rst_n,
     input  wire               sample_valid,
@@ -7,40 +8,60 @@ module fir_decimator_x4 (
     output reg                output_valid,
     output reg  signed [17:0] output_data
 );
-    //----------------------------------------------------------------
-    // 64-tap symmetric low-pass FIR + 1/4 decimation
-    //   input  : 11-bit signed integer samples (Q11.0), one per
-    //            sample_valid pulse
-    //   taps   : 64 symmetric taps folded to 32 coefficients (Q0.17,
-    //            sum of all 64 taps = 1.0, unity DC gain)
-    //   output : 18-bit Q11.6 = filtered integer value * 2^6, computed
-    //            with round-half-up (+2^10) and then saturated
-    //   phase  : one output every DECIM sample_valid pulses, same
-    //            decimation phase (decim_cnt == DECIM-1) as passthrough
-    //   timing : the convolution runs only at the decimation instant;
-    //            it is spread over STEPS (=8) MAC cycles with LANES (=4)
-    //            folded taps per cycle.  From the triggering sample to
-    //            output_valid is 11 clk, which is less than 4 * the
-    //            sample interval for an interval >= 3 clk (16 clk in Top)
-    //----------------------------------------------------------------
+//----------------------------------------------------------------
+// 64-tap symmetric FIR low-pass filter with 4x decimation
+//
+// Input:
+//   11-bit signed Q10.0 samples, accepted on sample_valid.
+//
+// Output:
+//   18-bit signed Q11.6 samples.
+//   One output per 4 valid input samples, provided the minimum
+//   initiation interval is satisfied.
+//
+// Coefficients:
+//   64 symmetric taps folded into 32 unique coefficients.
+//   18-bit signed Q0.17, unity DC gain.
+//
+// Datapath:
+//   Symmetric pre-addition followed by LANES parallel multipliers.
+//   STEPS = FOLD / LANES.
+//   LANES must be a positive divisor of FOLD.
+//   Accumulation uses 32-bit signed Q14.17.
+//
+// Rounding and saturation:
+//   Add 2^10 and shift right by 11 bits.
+//   Saturate to the 18-bit signed output range.
+//
+// Timing:
+//   Latency             = STEPS + 2 clock cycles.
+//   Initiation interval = STEPS + 3 clock cycles.
+//
+// Default configuration (LANES = 4):
+//   8 MAC steps, 10-cycle latency, 11-cycle minimum interval.
+//   Top provides one input every 4 clock cycles, resulting in
+//   one decimation trigger every 16 clock cycles.
+//----------------------------------------------------------------
     localparam DECIM   = 4;
     localparam OUT_W   = 18;
 
     localparam TAP_N   = 64;
-    localparam FOLD    = TAP_N / 2;     // 32 folded (symmetric) taps
-    localparam COEFF_W = 18;            // Q0.17 coefficient
-    localparam PROD_W  = 30;            // 12-bit pair sum x 18-bit coeff
-    localparam LANES   = 4;             // multipliers per cycle
-    localparam STEPS   = FOLD / LANES;  // 8 MAC steps
-    localparam RND_SH  = 11;            // acc >> 11 -> Q11.6 code
-    localparam signed [31:0] RND_HALF = 32'sd1024;   // 2^(RND_SH-1)
+    localparam FOLD    = TAP_N / 2;
+    localparam COEFF_W = 18;
+    localparam PROD_W  = 30;
+    localparam STEPS   = FOLD / LANES; 
+    localparam integer STEP_W = (STEPS > 1) ? $clog2(STEPS) : 1;
+    localparam [STEP_W-1:0] LAST_STEP = STEPS - 1;
+    reg [STEP_W-1:0] step;
 
-    localparam [2:0] LAST_STEP = STEPS - 1;
+    localparam RND_SH = 11;
+    localparam signed [31:0] RND_HALF = 32'sd1024;
 
     localparam signed [OUT_W-1:0] SAT_MAX = {1'b0, {(OUT_W-1){1'b1}}};
     localparam signed [OUT_W-1:0] SAT_MIN = {1'b1, {(OUT_W-1){1'b0}}};
 
     reg [1:0] decim_cnt;
+    wire decim_trigger = sample_valid && (decim_cnt == DECIM - 1);
 
     function signed [COEFF_W-1:0] coeff;
         input [5:0] idx;
@@ -67,123 +88,95 @@ module fir_decimator_x4 (
         end
     endfunction
 
-    //================================================================
-    // 1. Sample delay line: win[0] holds the newest sample x[n]
-    //    The line shifts only on sample_valid, so 64 11-bit registers
-    //    keep the full 64-tap window.
-    //================================================================
     reg signed [10:0] win [0:TAP_N-1];
-
-    //================================================================
-    // 2. Folded-tap snapshot, captured at the decimation instant
-    //    pair_snap[k] = x[n-k] + x[n-(TAP_N-1-k)] is the symmetric
-    //    pre-add that halves the multiplier count.  It is written
-    //    together with the shift from sample_data plus win[], so the
-    //    operands stay frozen for the whole convolution and their
-    //    alignment does not depend on when the following samples come.
-    //================================================================
     reg signed [11:0] pair_snap [0:FOLD-1];
 
-    //================================================================
-    // 3. Folded MAC datapath (LANES parallel multipliers, STEPS steps)
-    //================================================================
-    localparam [1:0] S_IDLE = 2'd0;   // waiting for the decimation instant
-    localparam [1:0] S_MAC  = 2'd1;   // 8 pipelined multiply-accumulate
-    localparam [1:0] S_LAST = 2'd2;   // fold the last product into acc
-    localparam [1:0] S_OUT  = 2'd3;   // round + saturate, emit valid
+    localparam [1:0] S_IDLE = 2'd0; 
+    localparam [1:0] S_MAC  = 2'd1; 
+    localparam [1:0] S_LAST = 2'd2;
+    localparam [1:0] S_OUT  = 2'd3; 
 
     reg [1:0]         state;
-    reg [2:0]         step;
-    reg signed [31:0] prod_r;         // registered partial product sum
+    reg signed [31:0] prod_r;
     reg signed [31:0] acc;
 
-    wire [4:0] tap_base = {step, 2'b00};
+    localparam integer TAP_W = $clog2(FOLD);
+    wire [TAP_W-1:0] tap_base = step * LANES;
 
-    wire signed [COEFF_W-1:0] c0 = coeff(tap_base);
-    wire signed [COEFF_W-1:0] c1 = coeff(tap_base + 5'd1);
-    wire signed [COEFF_W-1:0] c2 = coeff(tap_base + 5'd2);
-    wire signed [COEFF_W-1:0] c3 = coeff(tap_base + 5'd3);
+    wire signed [PROD_W-1:0] products [0:LANES-1];
+    genvar g;
+    generate
+        for (g = 0; g < LANES; g = g + 1) begin : GEN_MAC
+            wire [TAP_W-1:0] tap_idx = tap_base + g;
+            wire signed [COEFF_W-1:0] c = coeff(tap_idx);
+            assign products[g] = pair_snap[tap_idx] * c;
+        end
+    endgenerate
 
-    wire signed [PROD_W-1:0] p0 = pair_snap[tap_base]     * c0;
-    wire signed [PROD_W-1:0] p1 = pair_snap[tap_base + 5'd1] * c1;
-    wire signed [PROD_W-1:0] p2 = pair_snap[tap_base + 5'd2] * c2;
-    wire signed [PROD_W-1:0] p3 = pair_snap[tap_base + 5'd3] * c3;
+    reg signed [31:0] mac_sum;
 
-    wire signed [31:0] mac_sum = p0 + p1 + p2 + p3;
+    integer lane;
+    always @(*) begin
+        mac_sum = 32'sd0;
+        for (lane = 0; lane < LANES; lane = lane + 1)
+            mac_sum = mac_sum + products[lane];
+    end
 
-    //----------------------------------------------------------------
-    // 4. Output scaling: acc = sum(pair * coeff) = value * 2^17,
-    //    Q11.6 code = acc / 2^11 (round half up), then saturate to
-    //    the 18-bit signed range [-2^17, 2^17-1].
-    //----------------------------------------------------------------
     wire signed [31:0] acc_rnd = acc + RND_HALF;
     wire signed [31:0] acc_shr = acc_rnd >>> RND_SH;
     wire               ovf     = (acc_shr[31:OUT_W] !=
                                   {(32-OUT_W){acc_shr[OUT_W-1]}});
     wire signed [17:0] out_sat = ovf ? (acc_shr[31] ? SAT_MIN : SAT_MAX)
-                                     : acc_shr[OUT_W-1:0];
+                                     : $signed(acc_shr[OUT_W-1:0]);
 
     integer iw, ik;
-
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
             decim_cnt    <= 2'd0;
             output_valid <= 1'b0;
             output_data  <= {OUT_W{1'b0}};
             state        <= S_IDLE;
-            step         <= 3'd0;
+            step         <= 0;
             prod_r       <= 32'sd0;
             acc          <= 32'sd0;
             for (iw = 0; iw < TAP_N; iw = iw + 1) win[iw] <= 11'sd0;
             for (ik = 0; ik < FOLD;  ik = ik + 1) pair_snap[ik] <= 12'sd0;
         end else begin
-            output_valid <= 1'b0;   // default idle; 1-cycle pulse when needed
-
-            //--------------------------------------------------------
-            // Shift the delay line, run the decimation phase counter
-            // and snapshot the folded window at the decimation instant
-            //--------------------------------------------------------
+            output_valid <= 1'b0; 
             if (sample_valid) begin
                 win[0] <= sample_data;
-                for (iw = 1; iw < TAP_N; iw = iw + 1) win[iw] <= win[iw-1];
+                for (iw = 1; iw < TAP_N; iw = iw + 1)
+                    win[iw] <= win[iw-1];
 
-                if (decim_cnt == DECIM - 1) begin
+                if (decim_trigger)
                     decim_cnt <= 2'd0;
-                    // pair k of the window that includes this sample:
-                    //   x[n-k] + x[n-(TAP_N-1-k)]
-                    // Both terms are read before win[] shifts, so
-                    // x[n-k] is sample_data (k=0) or win[k-1], and
-                    // x[n-(TAP_N-1-k)] is win[TAP_N-2-k].
-                    pair_snap[0] <= sample_data + win[TAP_N-2];
-                    for (ik = 1; ik < FOLD; ik = ik + 1) begin
-                        pair_snap[ik] <= win[ik-1] + win[TAP_N-2-ik];
-                    end
-                    step   <= 3'd0;
-                    prod_r <= 32'sd0;
-                    acc    <= 32'sd0;
-                    state  <= S_MAC;
-                end else begin
+                else
                     decim_cnt <= decim_cnt + 2'd1;
-                end
             end
 
-            //--------------------------------------------------------
-            // Decimation-point convolution FSM
-            //--------------------------------------------------------
             case (state)
                 S_IDLE: begin
-                    // convolution start is issued with the sample trigger
+                    if(decim_trigger) begin
+                        pair_snap[0] <= sample_data + win[TAP_N-2];
+                        for (ik = 1; ik < FOLD; ik = ik + 1) begin
+                            pair_snap[ik] <= win[ik-1] + win[TAP_N-2-ik];
+                        end
+                        step   <= 0;
+                        prod_r <= 32'sd0;
+                        acc    <= 32'sd0;
+                        state  <= S_MAC;
+                    end
                 end
                 S_MAC: begin
-                    acc    <= acc + prod_r;   // previous step's products
-                    prod_r <= mac_sum;        // current step's products
-                    step   <= step + 3'd1;
+                    acc    <= acc + prod_r;
+                    prod_r <= mac_sum;
+                    step   <= step + 1;
                     if (step == LAST_STEP) begin
                         state <= S_LAST;
                     end
                 end
                 S_LAST: begin
-                    acc   <= acc + prod_r;    // products of the last step
+                    acc   <= acc + prod_r;
                     state <= S_OUT;
                 end
                 S_OUT: begin

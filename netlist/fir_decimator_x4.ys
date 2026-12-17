@@ -1,0 +1,4 @@
+read_verilog -sv -formal -overwrite "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/source/fir_decimator_x4.v"
+hierarchy -check -top fir_decimator_x4
+design -reset-vlog; proc; opt_clean;
+write_json "C:/Users/35193/Desktop/Final Lab/SME212_PROJ_26F/netlist/fir_decimator_x4.json"

@@ -75,11 +75,11 @@ module Control #(
    
 
     always @(posedge clk or negedge rst_n) begin
-        if(!rst_n) begin
+        if(!rst_n)
             signal_select <= 2'd0;
-        end else begin
-            signal_select <= key3_pressdown ? signal_select + 1 : signal_select;
-        end
+        else
+            if(key3_pressdown)
+                signal_select <= signal_select + 1;
     end
 
     assign display_signal_idx = display_mode ? 0 : signal_select;
@@ -94,34 +94,33 @@ module Control #(
         if (!rst_n)
             measure_start_r <= 1'b0;
         else 
-            measure_start_r <= key1_pressdown ? ~measure_start_r : measure_start_r;
+            if(key1_pressdown)
+                measure_start_r <= ~measure_start_r;
     end
 
     assign measure_start = measure_start_r;
 
     localparam integer CYCLES_500MS = CLK_FREQ / 2;
     localparam integer CNT_W = $clog2(CYCLES_500MS);
-    localparam [CNT_W-1:0] COUNT_500MS = CYCLES_500MS - 1;
-    reg [CNT_W-1:0] cnt;
-    reg cnt1s;
-    reg trigger500ms;
-    wire trigger1s = trigger500ms && cnt1s;
+    localparam [CNT_W-1:0] CNT_MAX = CYCLES_500MS - 1;
+    reg [CNT_W-1:0] cnt_500ms;
+    reg             half_sec;
+   
+    wire tick_500ms = (cnt_500ms == CNT_MAX);
+    wire tick_1s    = tick_500ms && half_sec;
 
     always @(posedge clk or negedge rst_n) begin
         if(~rst_n) begin
-            cnt <= 0;
-            cnt1s <= 1'b0;
-            trigger500ms <= 1'b0;
-        end else begin
-            if(cnt == COUNT_500MS) begin
-                trigger500ms <= 1;
-                cnt <= 0;
-            end else begin
-                trigger500ms <= 0;
-                cnt <= cnt + 1;
-            end
-            if(trigger500ms) cnt1s <= ~cnt1s;
+            cnt_500ms <= 0;
+            half_sec  <= 1'b0;
         end
+        else if (tick_500ms) begin
+            cnt_500ms <= 0;
+            half_sec  <= ~half_sec;
+        end
+        else begin
+            cnt_500ms <= cnt_500ms + 1'b1;
+        end   
     end
 
     reg led3_state, led6_state;
@@ -133,11 +132,19 @@ module Control #(
             led3_state <= 0;
             led6_state <= 0;
         end else begin
-            led6_state <= measure_done ? ~led6_state : led6_state;
+            if (measure_done)
+                led6_state <= ~led6_state;
+
             case (display_signal_idx)
                 2'b01: led3_state <= 1;
-                2'b10: led3_state <= trigger1s ? ~led3_state : led3_state;
-                2'b11: led3_state <= trigger500ms ? ~led3_state : led3_state;
+                2'b10: begin
+                    if (tick_1s)
+                        led3_state <= ~led3_state;
+                end
+                2'b11: begin
+                    if (tick_500ms)
+                        led3_state <= ~led3_state;
+                end
                 default: led3_state <= 0;
             endcase
         end
