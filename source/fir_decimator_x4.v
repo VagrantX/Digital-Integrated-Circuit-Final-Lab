@@ -64,7 +64,7 @@ module fir_decimator_x4 #(
     wire decim_trigger = sample_valid && (decim_cnt == DECIM - 1);
 
     function signed [COEFF_W-1:0] coeff;
-        input [5:0] idx;
+        input [4:0] idx;
         begin
             case (idx)
                  0: coeff =     44;  1: coeff =     81;
