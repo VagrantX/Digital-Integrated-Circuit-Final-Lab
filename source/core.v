@@ -60,9 +60,13 @@ module goertzel_core #(
     wire signed [36:0] s_wide = sample_data + feedback_q6 - s2;
     wire state_overflow = (s_wide[36:35] != {2{s_wide[34]}});
 
-    wire signed [69:0] s1_sq = s1 * s1;  
-    wire signed [69:0] s2_sq = s2 * s2;
-    wire signed [87:0] coeff_s1_s2 = coeff_s1 * s2;
+    wire signed [34:0] power_s1 = calc_pending ? s1 : 35'sd0;
+    wire signed [34:0] power_s2 = calc_pending ? s2 : 35'sd0;
+    wire signed [52:0] power_coeff_s1 = calc_pending ? coeff_s1 : 53'sd0;
+    
+    wire signed [69:0] s1_sq = power_s1 * power_s1;
+    wire signed [69:0] s2_sq = power_s2 * power_s2;
+    wire signed [87:0] coeff_s1_s2 = power_coeff_s1 * power_s2;
     wire signed [87:0] coeff_s1_s2_rounded = 
         coeff_s1_s2 + (coeff_s1_s2[87] ? ROUND_NEG : ROUND_POS);
     wire signed [87:0] cross_term_q12 = 

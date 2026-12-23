@@ -79,10 +79,10 @@ module tb_measure;
         end
     endtask
 
-    // 喂一轮完整检测：SCAN_MIN..SCAN_MAX 个 bin，每 bin 平铺 4096 样本
+    // 两侧各多喂一个 bin，供边界峰值比较。
     task feed_detection;
         begin
-            for (b = SCAN_MIN; b <= SCAN_MAX; b = b + 1) begin
+            for (b = SCAN_MIN - 1; b <= SCAN_MAX + 1; b = b + 1) begin
                 while (~busy) @(negedge clk);   // 等本 bin 进入喂样阶段
                 for (k = 0; k < 4096; k = k + 1) begin
                     @(negedge clk);
@@ -116,8 +116,13 @@ module tb_measure;
         @(posedge clk);
 
         feed_detection;
-        while (~done) @(negedge clk); 
-        @(negedge clk);
+        while (done !== 1'b1) @(negedge clk);
+        if (ready !== 1'b1) $fatal(1, "ready must be high with done");
+        repeat (8) begin
+            @(negedge clk);
+            if (done !== 1'b0 || ready !== 1'b1)
+                $fatal(1, "done must pulse once and ready must stay high");
+        end
 
         $display("--------------------------------------------------");
         $display("RESULT (done, ready=%b):", ready);
@@ -129,8 +134,6 @@ module tb_measure;
                  freq2, freq2 / 1000, freq2 % 1000, amp2);
         $display("--------------------------------------------------");
 
-        if (!ready)
-            $display("WARNING: ready not set");
         $display("tb_measure finished, waveform -> tb_measure.vcd");
         $finish;
     end

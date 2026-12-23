@@ -61,7 +61,9 @@ module goertzel_measurement #(
     reg signed [17:0] coeff_rom [0:ROM_DEPTH-1];
     initial $readmemh("../source/goertzel_2cos_q16.mem", coeff_rom);
 
-    reg signed [17:0] hann_rom [0:FRAME_LEN-1];
+    localparam integer HANN_DEPTH = (FRAME_LEN + 1) / 2;
+    localparam integer HANN_ADDR_W = (HANN_DEPTH > 1) ? $clog2(HANN_DEPTH) : 1;
+    reg [16:0] hann_rom [0:HANN_DEPTH-1];
     initial $readmemh("../source/hann_q16.mem", hann_rom);
 
     reg  [9:0]         bin; 
@@ -82,9 +84,21 @@ module goertzel_measurement #(
 
     wire sample_accept = busy && filter_valid;
     wire last_sample = sample_accept && (cnt == LAST_SAMPLE);
-    reg signed [17:0] hann_coeff;
+    wire hann_mid = (FRAME_LEN % 2 == 0) && (cnt == FRAME_LEN / 2);
+    wire [HANN_ADDR_W-1:0] hann_addr = hann_mid ? 0 :
+        (cnt > FRAME_LEN / 2) ? FRAME_LEN - cnt : cnt;
+    reg [16:0] hann_rom_q;
+    reg hann_mid_q;
 
-    // Q11.6 * Q1.16 -> Q13.22. Round ties away from zero back to Q11.6.
+    always @(posedge clk) begin
+        if (sample_accept) begin
+            hann_rom_q <= hann_rom[hann_addr];
+            hann_mid_q <= hann_mid;
+        end
+    end
+
+    wire signed [17:0] hann_coeff = hann_mid_q ? 18'sd65536 : {1'b0, hann_rom_q};
+
     wire signed [35:0] hann_product = core_data * hann_coeff;
     wire signed [35:0] hann_rounded = hann_product +
                                       (hann_product[35] ? 36'sd32767 : 36'sd32768);
@@ -241,7 +255,6 @@ module goertzel_measurement #(
                 S_RUN: begin
                      if (sample_accept) begin
                         core_data  <= filter_data;
-                        hann_coeff <= hann_rom[cnt];
                         if(!last_sample) cnt <= cnt + 1'b1;
                     end
                 end
@@ -301,7 +314,7 @@ module goertzel_measurement #(
                     end
                 end
                 S_DONE: begin
-                    done  <= 1'b1;
+                    done  <= !ready;
                     ready <= 1'b1;
                     bin   <= SCAN_MIN;
 
